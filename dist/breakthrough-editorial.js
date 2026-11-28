@@ -20,20 +20,19 @@ window.editorialBreakthroughs = [
   },
   {
     id:'nobel-524',qid:'Q8027',en:'Martin Luther King Jr.',name:'马丁·路德·金',field:'社会',
-    age:26,year:1955,birth:'1929年1月15日',date:'1955年12月5日',
-    before:'金刚到蒙哥马利一年多，在德克斯特大道浸信会教堂担任牧师。当地妇女政治委员会与其他组织者已经为反对公交种族隔离工作多年。',
-    title:'被推选领导蒙哥马利公交抵制运动',
-    story:'罗莎·帕克斯被捕后，当地居民发起抵制。12 月 5 日，新成立的蒙哥马利改进协会选出金作为主席。当天晚上，他在霍尔特街浸信会教堂向参加抵制的居民发表演说。',
-    breakthroughEvidence:'此后十三个月，数千名居民坚持抵制。随着报道传到全国，这位年轻牧师成为美国民权运动中广为人知的领袖。诺贝尔和平奖是在九年后颁发的。',
-    beforeEn:'King had been a pastor in Montgomery for just over a year. Local organizers, including the Women’s Political Council, had already spent years challenging segregation on the buses.',
-    titleEn:'Elected to lead the Montgomery bus boycott',
-    storyEn:'After Rosa Parks’s arrest, residents stayed off the buses. On December 5 the new Montgomery Improvement Association elected King president. That evening he addressed boycott supporters at Holt Street Baptist Church.',
-    evidenceEn:'Thousands sustained the boycott for thirteen months. National coverage brought the young minister to prominence as a civil rights leader. His Nobel Peace Prize followed nine years later.',
-    sources:[
-      {label:'斯坦福大学金研究所 · 蒙哥马利改进协会',labelEn:'Stanford King Institute · Montgomery Improvement Association',url:'https://kinginstitute.stanford.edu/montgomery-improvement-association-mia'},
-      {label:'斯坦福大学金研究所 · 抵制运动',labelEn:'Stanford King Institute · Montgomery bus boycott',url:'https://kinginstitute.stanford.edu/montgomery-bus-boycott'},
-      {label:'斯坦福大学金研究所 · 生平年表',labelEn:'Stanford King Institute · Chronology',url:'https://kinginstitute.stanford.edu/king-resources/major-king-events-chronology-1929-1968'}
-    ]
+    age:15,
+    year:1944,
+    date:"1944年4月13日",
+    title:"被选为校代表，赴佐治亚州赛场演讲公民权利",
+    titleEn:"Chosen to represent his school with a speech on civil rights",
+    before:"他在亚特兰大的布克·T·华盛顿高中读书，父亲是当地教堂的牧师。",
+    beforeEn:"He attended Booker T. Washington High School in Atlanta, where his father was a Baptist minister.",
+    story:"4 月 13 日，他赢得代表学校参加州级演讲比赛的资格。四天后，他到佐治亚州都柏林发表演说，谈美国宪法承诺的权利和黑人所经历的待遇。",
+    storyEn:"On April 13 he won the right to speak for his school at a state oratorical contest. Four days later in Dublin, Georgia, he spoke about the rights promised by the Constitution and the treatment Black Americans faced.",
+    breakthroughEvidence:"他没有赢得州赛，但学校把演讲稿收入年鉴。这是他以文字和声音参与民权议题的早期公开记录。十一年后，他被推选领导蒙哥马利公交抵制运动。",
+    evidenceEn:"He did not win the state contest. His school printed the speech in its yearbook, preserving an early public record of his words on civil rights. Eleven years later he was elected to lead the Montgomery bus boycott.",
+    sources:[{"label": "斯坦福大学金研究所 · 生平年表与校内选拔", "labelEn": "Stanford King Institute · Chronology and school selection", "url": "https://kinginstitute.stanford.edu/publications/papers-martin-luther-king-jr-volume-i"}, {"label": "斯坦福大学金研究所 · 演讲与校刊收录", "labelEn": "Stanford King Institute · Speech and subsequent publication", "url": "https://kinginstitute.stanford.edu/king-delivers-negro-and-constitution-oratorical-contest"}],
+    birth:"1929年1月15日"
   }
 ];
 window.editorialBreakthroughs.push(
@@ -66,17 +65,21 @@ window.editorialBreakthroughs.push(
 );
 window.editorialBreakthroughs.push(
   {
-    id:'haruki-murakami',en:'Haruki Murakami',name:'村上春树',field:'文学',qid:'Q134798',
-    age:30,year:1979,birth:'1949年1月12日',date:'1979年',
-    before:'村上在东京经营爵士酒吧，白天采购，晚上照看生意。快到三十岁时，他才在打烊后的空当里写第一部小说。',
-    title:'《且听风吟》获群像新人文学奖',
-    story:'他把唯一一份手稿寄给《群像》。翌年春天，杂志编辑来电告知作品进入候选；获奖后，读者第一次在文学杂志上读到了他的小说。',
-    breakthroughEvidence:'这是面向新作者的评选。村上在回忆中把编辑的来电写作成为小说家的起点，当时酒吧仍在营业。',
-    beforeEn:'Murakami ran a jazz bar in Tokyo. Near the end of his twenties he began fitting his first novel into the hours after the bar closed.',
-    titleEn:'Hear the Wind Sing won the Gunzo Prize for New Writers',
-    storyEn:'He mailed his only manuscript to Gunzo. The following spring an editor called about the shortlist. The prize brought his fiction into print and to its first readers.',
-    evidenceEn:'The competition was for new writers. Murakami recalled the editor’s call as the beginning of his life as a novelist, while he was still running his bar.',
-    sources:[{label:'村上春树自述 · 第一部小说',labelEn:'Haruki Murakami · His account of writing his first novel',url:'https://lithub.com/haruki-murakami-the-moment-i-became-a-novelist/'},{label:'新潮社 · 作者年表',labelEn:'Shinchosha · Author chronology',url:'https://www.shinchosha.co.jp/harukimurakami/author.html'},{label:'加州大学伯克利分校 · 访谈',labelEn:'UC Berkeley · Interview',url:'https://newsarchive.berkeley.edu/news/berkeleyan/2008/10/15_murakami.shtml'}]
+    id:'haruki-murakami',en:'Haruki Murakami',name:'村上春树',qid:'Q134798',birth:'1949年1月12日',
+    field:"文学",
+    age:30,
+    year:1979,
+    date:"1979年春",
+    dateEn:"Spring 1979",
+    before:"二十五岁时他和妻子开了一家爵士咖啡馆。二十九岁开始写小说，打烊后伏在厨房桌前写，把唯一一份手稿寄给了《群像》。",
+    beforeEn:"At twenty-five he and his wife opened a jazz café. At twenty-nine he began a novel at their kitchen table after closing time. He mailed his only manuscript to Gunzo.",
+    title:"《群像》编辑打来电话，说《且听风吟》进了新人奖短名单",
+    titleEn:"An editor called to say Hear the Wind Sing had made Gunzo’s shortlist",
+    story:"一个春日的星期天，编辑来电时他还没起床。按他自己的回忆，小说交出去之后，他几乎忘了投稿这件事。",
+    storyEn:"The editor rang on a Sunday morning in spring before he had got out of bed. In his own account, he had all but forgotten entering the manuscript.",
+    breakthroughEvidence:"小说随后获得群像新人文学奖并发表。在继续经营咖啡馆的几年里，他写了第二本小说，才决心卖掉店，成为专职作家。",
+    evidenceEn:"The novel went on to win Gunzo’s new writers’ prize and appeared in print. He wrote his second novel while still running the café, then sold the business to write full-time.",
+    sources:[{"label": "村上春树自述 · 入围电话和写作的头几年", "labelEn": "Haruki Murakami in The New Yorker · The shortlist call and his early writing years", "url": "https://www.newyorker.com/magazine/2008/06/09/haruki-murakami-the-running-novelist"},{label:'新潮社 · 开店年月、迁址与首作年表',labelEn:'Shinchosha · Café opening, relocation and publications',url:'https://www.shinchosha.co.jp/harukimurakami/author.html'},{label:'早稻田大学村上春树图书馆 · 爵士与早期生活',labelEn:'Waseda University Haruki Murakami Library · Jazz and early life',url:'https://www.waseda.jp/culture/wihl/other-en/2090'},{label:'村上春树 · 回忆创业与写作',labelEn:'Haruki Murakami · Opening the café and beginning to write',url:'https://lithub.com/haruki-murakami-the-moment-i-became-a-novelist/'}]
   },
   {
     id:'harper-lee',en:'Harper Lee',name:'哈珀·李',field:'文学',
@@ -109,16 +112,16 @@ window.editorialBreakthroughs.push(
   },
   {
     id:'edgar-rice-burroughs',en:'Edgar Rice Burroughs',name:'埃德加·赖斯·巴勒斯',field:'文学',
-    age:36,year:1911,birth:'1875年9月1日',date:'1911年11月4日',
-    before:'他做过多种工作，生意几次失败。代理铅笔刀时，他在等待推销员回来的空当写下第一篇小说。35 岁那年，编辑看过半部手稿，表示愿意看完稿。',
-    title:'《全故事》杂志愿出 400 美元购买第一篇小说的连载权',
-    story:'36 岁生日过后，编辑托马斯·梅特卡夫在 11 月 4 日的信中为完整稿件正式出价。巴勒斯接受了条件，作品次年以《在火星的月亮下》为题连载。',
-    breakthroughEvidence:'这是他卖出的第一篇小说。他后来回忆，收到这张支票时的兴奋难以再现。同一本杂志随后又买下了他的《人猿泰山》。',
-    beforeEn:'After a string of unsuccessful ventures, he wrote his first fiction while running a pencil-sharpener agency. At 35 an editor read half the manuscript and expressed interest in seeing it finished.',
-    titleEn:'All-Story offered $400 for the serial rights to his first story',
-    storyEn:'On November 4, after his 36th birthday, editor Thomas Metcalf made a firm offer for the completed manuscript. Burroughs accepted. It ran the following year as Under the Moons of Mars.',
-    evidenceEn:'This was his first fiction sale. He later recalled the excitement of receiving that check. The same magazine went on to buy Tarzan of the Apes.',
-    sources:[{label:'巴勒斯与编辑 · 往来书信目录及原文',labelEn:'Burroughs–Metcalf correspondence · Letters and chronology',url:'https://www.erbzine.com/mag28/2833.html'},{label:'埃德加·赖斯·巴勒斯公司 · 作者自述与生平',labelEn:'Edgar Rice Burroughs, Inc. · Author’s account and biography',url:'https://www.erbzine.com/mag13/1371.html'}]
+    age:35,year:1911,birth:'1875年9月1日',date:'1911年8月24日',
+    before:'他在芝加哥代理铅笔刀，等推销员回来时写小说。此前几次生意都没做成，他把写到一半的火星冒险故事寄给了杂志。',
+    title:'收到《全故事》编辑写给半部手稿的回信',
+    story:'36 岁生日前八天，编辑托马斯·梅特卡夫给他回信，指出故事的想象力和有待修改的地方，表示想看接下来的情节。两人很快开始讨论如何改稿。',
+    breakthroughEvidence:'他按意见修改，9 月寄出完稿。11 月 4 日，编辑出价 400 美元购买连载权；同一本杂志后来也刊登了他的《人猿泰山》。',
+    beforeEn:'He sold pencil sharpeners in Chicago and wrote while waiting for his salesmen to return. After several unsuccessful ventures he mailed a half-finished Martian adventure to a magazine.',
+    titleEn:'An All-Story editor wrote back about his half-finished manuscript',
+    storyEn:'Eight days before his thirty-sixth birthday, Thomas Metcalf wrote about the imagination in the story, the problems he saw, and his interest in what came next. They began exchanging ideas for revisions.',
+    evidenceEn:'Burroughs revised the story and sent the completed manuscript in September. On November 4 Metcalf offered $400 for serial rights. The magazine later published Tarzan of the Apes too.',
+    sources:[{label:'巴勒斯与编辑 · 1911 年 8 至 11 月信件原件',labelEn:'Burroughs and his editor · Facsimiles of the 1911 letters',url:'https://www.erbzine.com/mag28/2832.html'},{label:'巴勒斯公司 · 作者自述',labelEn:'Edgar Rice Burroughs, Inc. · The author’s account',url:'https://www.edgarriceburroughs.com/erb-biography/'}]
   }
 );
 window.editorialBreakthroughs.push(...[

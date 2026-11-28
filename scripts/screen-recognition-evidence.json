@@ -5,18 +5,42 @@
   "commonsFile": "\"Hidden Figures\" Screening at the White House (NHQ201612150008) (cropped).jpg",
   "name": "奥克塔维娅·斯宾塞",
   "en": "Octavia Spencer",
-  "when": "1995",
+  "when": "1989",
   "copy": {
-   "before": "她在阿拉巴马州一带为电影挑选群众演员。有导演问她想不想试镜，她担心自己没受过表演训练，始终没有迈出这一步。",
-   "beforeEn": "She worked in extras casting on films in and around Alabama. Directors had invited her to audition, but she felt unprepared and had held back.",
-   "title": "在《杀戮时刻》片场主动要求试镜，得到第一个电影角色",
-   "titleEn": "Asked to audition on A Time to Kill and landed her first film role",
-   "story": "1995 年，斯宾塞正在密西西比州参与选角。她向导演乔尔·舒马赫争取一个角色，他建议她改试护士一角，随后把这个角色给了她。",
-   "storyEn": "In 1995 Spencer was working in casting in Mississippi. She approached director Joel Schumacher about a part. He suggested she read for the nurse instead and gave her the role.",
-   "breakthroughEvidence": "她回忆，与桑德拉·布洛克拍那场戏让她有了以表演为业的信心。后来她持续获邀演出，2005 年已有行业刊物为她做专访。到《相助》上映，她入行已有十多年。",
-   "evidenceEn": "She credited that first scene with Sandra Bullock with giving her the confidence to pursue acting. More casting work followed in front of the camera, and in 2005 she was profiled in the trade press. The Help reached cinemas well over a decade after her start."
+   "name": "奥克塔维娅·斯宾塞",
+   "en": "Octavia Spencer",
+   "field": "娱乐",
+   "age": 18,
+   "year": 1989,
+   "date": "1989年",
+   "before": "她在阿拉巴马州蒙哥马利长大，喜欢电影。家乡来了剧组时，她还是个十几岁的学生。",
+   "beforeEn": "She grew up loving movies in Montgomery, Alabama. She was still a teenager when a film crew came to town.",
+   "title": "在家乡拍摄的《漫长的回家路》给了她第一份片场工作",
+   "titleEn": "Got her first film job on The Long Walk Home in her home town",
+   "story": "她以实习生身份进入剧组，接触到专业电影拍摄。拍摄在她十九岁生日前三天开机，档案没有记下她哪天报到。",
+   "storyEn": "She joined the production as an intern. Principal photography began three days before her nineteenth birthday, but the record does not date her first day on set.",
+   "breakthroughEvidence": "她后来为剧组挑群众演员，又在《杀戮时刻》得到银幕角色。她本人把第一次在片场遇见乌比·戈德堡的经历追溯到这份实习。",
+   "evidenceEn": "She went on to cast extras and later acted in A Time to Kill. She recalls meeting Whoopi Goldberg on the set of this first internship.",
+   "ageMax": 19,
+   "dateEn": "1989",
+   "portraitKey": "Octavia Spencer"
   },
   "sources": [
+   {
+    "label": "阿拉巴马百科 · 第一份片场工作",
+    "labelEn": "Encyclopedia of Alabama · First film job",
+    "url": "https://encyclopediaofalabama.org/article/spencer-octavia/"
+   },
+   {
+    "label": "美国电影学会 · 开机日期",
+    "labelEn": "American Film Institute · Production date",
+    "url": "https://catalog.afi.com/Film/58597-THE-LONG-WALK-HOME"
+   },
+   {
+    "label": "本人访谈 · 片场实习",
+    "labelEn": "AARP interview · Working as a teenage intern",
+    "url": "https://www.aarp.org/entertainment/celebrities/octavia-spencer-interview-2017/"
+   },
    {
     "label": "《Backstage》· 斯宾塞回忆首个角色与此后十年",
     "labelEn": "Backstage · Spencer on her first part and the following decade",
@@ -63,10 +87,7 @@
     "url": "https://www.wikidata.org/wiki/Q172678#P569"
    }
   ],
-  "withdrawn": {
-   "reason": "The AFI documents his first credited feature in 1972 and contemporary reviews naming him. His stage work and organizing in Atlanta predate that appearance. The 1991 Cannes award cannot serve as his starting point.",
-   "url": "https://catalog.afi.com/Film/55063-TOGETHER-FORDAYS"
-  }
+  "withdrawn": true
  },
  {
   "qid": "Q206659",
@@ -102,15 +123,7 @@
     "url": "https://www.wikidata.org/wiki/Q206659#P569"
    }
   ],
-  "withdrawn": {
-   "reason": "Irish national television covered his central role in Wasters in 1985 and broadcast a profile devoted to his one-man show The Double Bass in February 1990, before The Treaty. In his Irish Times interview he recalled collaborating on earlier productions with Paul Mercier. The earliest personal theatrical recognition cannot be securely dated.",
-   "url": "https://www.rte.ie/archives/2020/0131/1112139-the-double-bass/",
-   "sources": [
-    "https://www.rte.ie/archives/2015/1127/749678-wasters-at-the-sfx/",
-    "https://gaeilge.irishplayography.com/play/wasters",
-    "https://www.irishtimes.com/culture/brendan-gleeson-is-no-stranger-to-low-budget-irish-films-1.1026572"
-   ]
-  }
+  "withdrawn": true
  },
  {
   "qid": "Q228852",
@@ -145,7 +158,8 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q228852#P569"
    }
-  ]
+  ],
+  "withdrawn": true
  },
  {
   "qid": "Q232511",
@@ -181,10 +195,7 @@
     "url": "https://www.wikidata.org/wiki/Q232511#P569"
    }
   ],
-  "withdrawn": {
-   "reason": "Joosten describes rising to head nurse of her hospital’s largest psychiatric unit, then winning a stage part in Gypsy in 1980. The West Wing in 1999 was a later television breakthrough.",
-   "url": "https://www.forbes.com/2009/02/11/starting-acting-career-leadership_0211_kathryn_joosten.html"
-  }
+  "withdrawn": true
  },
  {
   "qid": "Q106481",
@@ -225,10 +236,7 @@
     "url": "https://www.wikidata.org/wiki/Q106481#P569"
    }
   ],
-  "withdrawn": {
-   "reason": "The BFI records earlier professional success in his graphic-design partnership before his acting career. The later screen role cannot establish his first breakthrough.",
-   "url": "https://www.bfi.org.uk/sight-and-sound/news/alan-rickman-1946-2016"
-  }
+  "withdrawn": true
  },
  {
   "qid": "Q10359323",
@@ -237,14 +245,22 @@
   "en": "Renato Côrte Real",
   "when": "1953",
   "copy": {
-   "title": "在电视台新人比赛中获胜，一周后受聘演喜剧",
-   "titleEn": "A talent-show win led to a television contract a week later",
+   "name": "雷纳托·科尔特·雷亚尔",
+   "en": "Renato Côrte Real",
+   "field": "娱乐",
+   "age": 28,
+   "year": "1953–1954",
+   "date": "1953–1954年",
    "before": "他做过翻译和速记员，用化名报名参加哥哥主持的圣保罗电视台新人节目。",
    "beforeEn": "He had worked as a translator and stenographer. He entered a TV Paulista talent show run by his brother, using an assumed name.",
+   "title": "在电视台新人比赛中获胜，一周后受聘演喜剧",
+   "titleEn": "A talent-show win led to a television contract a week later",
    "story": "他模仿电视广告里的女主持人赢得比赛。据环球电视档案记载，一周后，电视台就聘他在连续剧里出演一位科学家。",
    "storyEn": "His impersonation of an advertising presenter won the contest. According to the Globo archive, the station hired him within a week to play a scientist in a serial.",
    "breakthroughEvidence": "环球电视档案把这次转折定在 1953 年，巴西广播电视博物馆把同一次新人演出定在 1954 年，合计可能为 28 至 30 岁。他在 1960 年走红时，已经演了多年电视。",
-   "evidenceEn": "Globo dates his start to 1953, while the Brazilian Museum of Radio and Television dates the same talent-show act to 1954. Together the accounts place him between 28 and 30. He had years of television work behind him by his popular success in 1960."
+   "evidenceEn": "Globo dates his start to 1953, while the Brazilian Museum of Radio and Television dates the same talent-show act to 1954. Together the accounts place him between 28 and 30. He had years of television work behind him by his popular success in 1960.",
+   "ageMax": 30,
+   "portraitKey": "Renato Côrte Real"
   },
   "sources": [
    {
@@ -308,7 +324,8 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q412342#P569"
    }
-  ]
+  ],
+  "withdrawn": true
  },
  {
   "qid": "Q228766",
@@ -318,25 +335,39 @@
   "en": "Rooney Mara",
   "when": "2009-07-15",
   "copy": {
-   "title": "入选《Filmmaker》独立电影新人名单",
-   "titleEn": "Named a new face of independent film",
-   "story": "2009 年夏，《Filmmaker》向业内人士打听值得关注的新演员，玛拉的名字被反复提起。编辑把她选进当年的 25 位独立电影新人。",
-   "storyEn": "When Filmmaker’s editors asked industry professionals which emerging actors stood out, Mara’s name kept coming up. They selected her for the summer issue’s 25 New Faces of Independent Film.",
-   "before": "此前她在《The Winning Season》《Dare》等独立电影中出演配角，尚未为大众所熟悉。",
-   "beforeEn": "She had worked in supporting roles in independent features including The Winning Season and Dare, while remaining little known to the wider public.",
-   "breakthroughEvidence": "提名她的期刊保留了当年的征询过程、选人说明和发布日期。她次年才在《社交网络》中亮相。",
-   "evidenceEn": "The original magazine describes its survey, explains the selection and records the announcement date. Her appearance in The Social Network followed a year later."
+   "name": "鲁妮·玛拉",
+   "en": "Rooney Mara",
+   "field": "娱乐",
+   "age": 15,
+   "year": 2000,
+   "date": "约2000年至2001年（九年级末试镜，演出照片摄于2001年）",
+   "before": "她来自纽约州，姐姐凯特已经做职业演员。鲁妮自己害羞，虽然上过表演课，一直没参加学校的戏。",
+   "beforeEn": "Her older sister Kate was already working as an actor. Rooney had taken acting classes but was shy and held back from the school plays.",
+   "title": "第一次试镜，就被选为校园剧的朱丽叶",
+   "titleEn": "Won Juliet at her first school-play audition",
+   "story": "九年级末，她参加《罗密欧与朱丽叶》的试镜，念完独白便往外走。担任选角评委的英语老师追到走廊夸她，她获得了朱丽叶这个主角。",
+   "storyEn": "At the end of ninth grade she read a monologue for Romeo and Juliet and left. Her English teacher, who helped judge the auditions, followed her into the hall to praise her. She was cast as Juliet.",
+   "breakthroughEvidence": "她亲自讲述了这次选角，并辨认过自己在2001年演出时的照片。后来，她才在大学期间取得第一个商业电视剧角色。",
+   "evidenceEn": "She recalled the audition herself and later identified a photograph from the 2001 production. Her first professional television booking came while she was at university.",
+   "ageMax": 16,
+   "dateEn": "About 2000–01 (audition at the end of ninth grade, production photographed in 2001)",
+   "portraitKey": "Rooney Mara"
   },
   "sources": [
    {
-    "label": "《Filmmaker》· 2009年新人专题",
-    "labelEn": "Filmmaker · Original 2009 profile",
-    "url": "https://filmmakermagazine.com/archives/issues/summer2009/25faces_5.php"
+    "label": "《爱尔兰观察家报》· 玛拉回忆九年级末首次试镜",
+    "labelEn": "Irish Examiner · Mara on the ninth-grade audition",
+    "url": "https://www.irishexaminer.com/lifestyle/arid-20224086.html"
    },
    {
-    "label": "《Filmmaker》· 7月15日公布名单",
-    "labelEn": "Filmmaker · July 15 announcement",
-    "url": "https://filmmakermagazine.com/4262-filmmakers-25-new-faces/"
+    "label": "《Allure》· 玛拉辨认2001年剧照",
+    "labelEn": "Allure · Mara identifies a photograph of the 2001 production",
+    "url": "https://www.allure.com/gallery/rooney-mara-style"
+   },
+   {
+    "label": "《Backstage》· 本人谈首个商业电视剧角色",
+    "labelEn": "Backstage · Mara on her first professional screen booking",
+    "url": "https://www.backstage.com/magazine/article/girl-rising-career-54109/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -378,7 +409,8 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q8064709#P569"
    }
-  ]
+  ],
+  "withdrawn": true
  },
  {
   "qid": "Q95068",
@@ -413,7 +445,8 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q95068#P569"
    }
-  ]
+  ],
+  "withdrawn": true
  },
  {
   "qid": "Q472053",
@@ -453,7 +486,8 @@
    "beforeEn": "He worked as a bank teller. A guest part on Freddy’s Nightmares in 1990 was his first professional acting credit.",
    "breakthroughEvidence": "人物传记把《街区男孩》列在摩里斯·切斯塔特首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Boyz n the Hood when tracing the first public notice of Morris Chestnut’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q2153305",
@@ -487,7 +521,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Not Quite Human, released in 1987.",
    "breakthroughEvidence": "人物传记把《鹰冠庄园》列在Brandon Douglas首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Falcon Crest when tracing the first public notice of Brandon Douglas’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q15242150",
@@ -517,7 +552,8 @@
    "beforeEn": "He studied English and philosophy at University College Dublin, trained at London’s Drama Centre and started out in theatre.",
    "breakthroughEvidence": "人物传记把《爱尔兰黑帮》列在基利安·斯科特首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Love/Hate when tracing the first public notice of Killian Scott’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q13817318",
@@ -557,7 +593,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Black Out, released in 2012.",
    "breakthroughEvidence": "人物传记把《狼》列在马尔万·肯扎里首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Wolf when tracing the first public notice of Marwan Kenzari’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q188018",
@@ -597,7 +634,8 @@
    "beforeEn": "He spent years in regional theatre before taking small television parts.",
    "breakthroughEvidence": "人物传记把《富人，穷人》列在尼克·诺尔蒂首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Rich Man, Poor Man when tracing the first public notice of Nick Nolte’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q561067",
@@ -627,7 +665,8 @@
    "beforeEn": "Before he began working in film, he worked as a florist.",
    "breakthroughEvidence": "人物传记把《飞越疯人院》列在迈克尔·贝里曼首次引起关注的作品之中。",
    "evidenceEn": "The career biography names One Flew Over the Cuckoo's Nest when tracing the first public notice of Michael Berryman’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q57147",
@@ -638,24 +677,19 @@
   "when": "2008-05",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388430654"
+    "label": "《Backstage》· 法斯宾德谈17岁获选的角色",
+    "labelEn": "Backstage · Fassbender on being cast at 17",
+    "url": "https://www.backstage.com/magazine/article/fassbender-fire-59574/"
    },
    {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q532064"
+    "label": "The Arts Desk · 当事人谈剧团与早期演出",
+    "labelEn": "The Arts Desk · Fassbender on the workshops and theatre company",
+    "url": "https://theartsdesk.com/film/theartsdesk-qa-actor-michael-fassbender"
    },
    {
-    "label": "转折作品 · 作品档案",
-    "labelEn": "Breakthrough work · Production record",
-    "url": "https://www.wikidata.org/wiki/Q1637811"
-   },
-   {
-    "label": "戛纳电影节 · 《饥饿》放映档案",
-    "labelEn": "Festival de Cannes · Hunger screening record",
-    "url": "https://www.festival-cannes.com/en/f/hunger/"
+    "label": "Irish America · 当事人谈剧团与家乡生活",
+    "labelEn": "Irish America · Fassbender on the company and his upbringing",
+    "url": "https://www.irishamerica.com/2012/07/the-year-of-michael-fassbender/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -664,14 +698,22 @@
    }
   ],
   "copy": {
-   "title": "因出演《饥饿》初获关注",
-   "titleEn": "First public recognition for Hunger",
-   "story": "2008 年，迈克尔·法斯宾德在《饥饿》中饰演 Bobby Sands。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2008, Michael Fassbender became known to audiences as Bobby Sands in Hunger.",
-   "before": "早在 2007 年上映的《Angel》里，演职员表就有迈克尔·法斯宾德的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of Angel, released in 2007.",
-   "breakthroughEvidence": "人物传记把《饥饿》列在迈克尔·法斯宾德首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Hunger when tracing the first public notice of Michael Fassbender’s work."
+   "name": "迈克尔·法斯宾德",
+   "en": "Michael Fassbender",
+   "field": "娱乐",
+   "age": 17,
+   "year": 1994,
+   "date": "约1994至1995年（本人回忆当时17岁）",
+   "before": "他在爱尔兰基拉尼上中学，父母经营一家餐馆。学校过去没有戏剧课，一位返乡的校友开办了表演工作坊。",
+   "beforeEn": "He was at secondary school in Killarney, Ireland, where his parents ran a restaurant. His school had no drama classes until a former pupil came back to run workshops.",
+   "title": "17岁获当地剧团导演选中，开始在家乡演戏",
+   "titleEn": "A local director cast him in a play at 17",
+   "story": "导演多尼·考特尼看中了来上课的法斯宾德，给他一个角色。他在考特尼的职业剧团演起哑剧和酒馆戏剧，跟着老师观察了半年。",
+   "storyEn": "Director Donie Courtney cast the workshop student in a play. Fassbender went on to work in Courtney’s professional company, performing pantomime and pub theatre and spending six months watching him work.",
+   "breakthroughEvidence": "法斯宾德向《Backstage》回忆被选中时17岁。次年，他已经能召集朋友，自导自演舞台版《落水狗》。",
+   "evidenceEn": "Fassbender told Backstage he was 17 when Courtney cast him. At 18 he gathered friends and staged his own version of Reservoir Dogs.",
+   "dateEn": "About 1994–95 (aged 17 in his recollection)",
+   "portraitKey": "Michael Fassbender"
   }
  },
  {
@@ -701,7 +743,8 @@
    "beforeEn": "He graduated from Australia’s National Institute of Dramatic Art in Sydney in 1992.",
    "breakthroughEvidence": "人物传记把《穆丽尔的婚礼》列在丹尼尔·莱派恩首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Muriel's Wedding when tracing the first public notice of Daniel Lapaine’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q3265596",
@@ -731,7 +774,8 @@
    "beforeEn": "As a child, he learned to perform at Carol Godby’s Theatre Workshop in Bury, England.",
    "breakthroughEvidence": "人物传记把《格兰其山》列在卢西安·拉维斯考特首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Grange Hill when tracing the first public notice of Lucien Laviscount’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q481860",
@@ -760,7 +804,8 @@
    "beforeEn": "She had appeared in the 1988 television film Mutts.",
    "breakthroughEvidence": "人物传记把《我的两个爸爸》列在Amy Hathaway首次引起关注的作品之中。",
    "evidenceEn": "The career biography names My Two Dads when tracing the first public notice of Amy Hathaway’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q2734945",
@@ -795,7 +840,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Murder, She Said, released in 1961.",
    "breakthroughEvidence": "人物传记把《Marriage Lines》列在李察·布莱尔斯首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Marriage Lines when tracing the first public notice of Richard Briers’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q623933",
@@ -825,7 +871,8 @@
    "beforeEn": "His early stage experience included a non-singing part with Scottish Opera while he was a child.",
    "breakthroughEvidence": "人物传记把《Popstars》列在大流士·坎贝尔·达内什首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Popstars when tracing the first public notice of Darius Campbell Danesh’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q2637984",
@@ -859,7 +906,8 @@
    "beforeEn": "She trained at the Academy Drama School and the Central School of Speech and Drama in London.",
    "breakthroughEvidence": "人物传记把《舞台丽人》列在佐伊·塔珀首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Stage Beauty when tracing the first public notice of Zoë Tapper’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q229651",
@@ -870,9 +918,19 @@
   "when": "2007",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1386314709"
+    "label": "《Wonderland》· 斯考达里奥回忆六年级的角色",
+    "labelEn": "Wonderland · Scodelario on her Year 6 part",
+    "url": "https://eu.wonderlandmagazine.com/2024/03/09/kaya-scodelario-2/"
+   },
+   {
+    "label": "《卫报》· 舞台与电视的两次选角",
+    "labelEn": "The Guardian · The school role and later television audition",
+    "url": "https://www.theguardian.com/film/2024/nov/25/kaya-scodelario-on-skins-scares-and-sex-scenes-i-was-called-an-english-rose-it-really-pissed-me-off"
+   },
+   {
+    "label": "《星期日泰晤士报》访谈摘要 · 十岁演《雾都孤儿》",
+    "labelEn": "Sunday Times interview extract · Oliver at ten",
+    "url": "https://www.westendtheatre.com/276226/inthepress/kaya-scodelario-interview-east-is-south-the-sunday-times/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -881,14 +939,23 @@
    }
   ],
   "copy": {
-   "title": "因出演《皮囊》初获关注",
-   "titleEn": "First public recognition for Skins",
-   "story": "2007 年，卡雅·斯考达里奥在《皮囊》中饰演 Effy Stonem。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2007, Kaya Scodelario became known to audiences as Effy Stonem in Skins.",
-   "before": "十四岁时，她没有任何表演经验，却在试镜后拿到了艾菲的角色。",
-   "beforeEn": "She was fourteen and had no acting experience when she was cast as Effy.",
-   "breakthroughEvidence": "人物传记把《皮囊》列在卡雅·斯考达里奥首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Skins when tracing the first public notice of Kaya Scodelario’s work."
+   "name": "卡雅·斯考达里奥",
+   "en": "Kaya Scodelario",
+   "field": "娱乐",
+   "age": 10,
+   "year": 2002,
+   "date": "约2002至2003学年（英国小学六年级）",
+   "before": "她和巴西籍母亲住在伦敦伊斯灵顿的公营住宅。她喜欢表演，家里没有人从事演艺工作。",
+   "beforeEn": "She lived with her Brazilian mother in a council flat in Islington, London. She loved performing and had no family connection to the industry.",
+   "title": "小学六年级被选为奥利弗·特威斯特",
+   "titleEn": "Won the part of Oliver Twist in her primary-school play",
+   "story": "小学六年级排演《雾都孤儿》时，她和班上的男孩竞争主角，最后由她来演奥利弗。",
+   "storyEn": "In Year 6 she went up against the boys in her class for the lead in the school’s production of Oliver Twist. The part went to her.",
+   "breakthroughEvidence": "她在访问中亲自确认这是小学六年级的戏。不同报道记为10岁或11岁。她在14岁时才去试镜电视剧《皮囊》。",
+   "evidenceEn": "She remembered it as her Year 6 play. Accounts give her age as ten or eleven. She was 14 when she later auditioned for Skins.",
+   "ageMax": 11,
+   "dateEn": "About the 2002–03 school year (Year 6 in England)",
+   "portraitKey": "Kaya Scodelario"
   }
  },
  {
@@ -919,7 +986,8 @@
    "beforeEn": "An acting coach encouraged her to move to New York, where she studied at the Circle in the Square Theatre School.",
    "breakthroughEvidence": "人物传记把《我的孩子们》列在亚历克莎·哈文斯首次引起关注的作品之中。",
    "evidenceEn": "The career biography names All My Children when tracing the first public notice of Alexa Havins’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q229465",
@@ -949,7 +1017,8 @@
    "beforeEn": "She played viola in the school orchestra and completed a semester as a music student at Adelphi University.",
    "breakthroughEvidence": "人物传记把《Fame Story》列在卡罗米拉首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Fame Story when tracing the first public notice of Kalomira’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q701930",
@@ -957,7 +1026,7 @@
   "commonsFile": "20220717—Nick Cheung 張家輝, 40th Hong Kong Film Awards (00m05s) 01.jpg",
   "name": "张家辉",
   "en": "Nick Cheung",
-  "when": "1989-08-19",
+  "when": "1988",
   "sources": [
    {
     "label": "香港电影资料馆 · 张家辉生平",
@@ -981,14 +1050,23 @@
    }
   ],
   "copy": {
-   "title": "从警员、场记到《壮志雄心》的男主角",
-   "titleEn": "A former police officer and script supervisor landed a lead role in Thank You, Sir",
-   "before": "他离开香港警队后曾经失业。旧同学把他介绍到李修贤的电影公司，最初做场记。",
-   "beforeEn": "After leaving the Hong Kong police, Cheung was out of work. A former classmate introduced him to Danny Lee’s production company, where he initially worked as a script supervisor.",
-   "story": "李修贤筹拍讲警校学员的电影《壮志雄心》时，让还在电影公司做幕后的张家辉演男主角。1989年8月19日，这部电影在香港上映，他24岁。",
-   "storyEn": "When Danny Lee was making Thank You, Sir, a film about police cadets, he picked Cheung for a lead role. Cheung was 24 when the film opened in Hong Kong on 19 August 1989.",
-   "breakthroughEvidence": "他在采访中回忆了失业、入行和被选为主演的经过。香港电影资料馆将此片列为他的银幕处女作。之后才有亚视的戏约和让更多人认识他的《天地豪情》。",
-   "evidenceEn": "Cheung recounted the move from unemployment to work behind the camera and then a lead role. The Hong Kong Film Archive identifies it as his first film. Television work and wider recognition for Secret of the Heart followed."
+   "name": "张家辉",
+   "en": "Nick Cheung",
+   "field": "娱乐",
+   "age": 23,
+   "year": 1988,
+   "date": "1988年",
+   "before": "初中毕业后他加入香港警队，执勤四年。此前他没有拍电影的经历。",
+   "beforeEn": "He joined the Hong Kong police after junior secondary school and served for four years before working in film.",
+   "title": "离开警队后，李修贤的电影公司聘他做场记",
+   "titleEn": "Left the police and was hired as a script holder at Magnum Films",
+   "story": "1988年，他离开警队，进入李修贤的万能影业做场记，从片场的幕后工作学起。电影资料馆记录了入行的年份。",
+   "storyEn": "In 1988 he left the police and joined Danny Lee’s Magnum Films as a script holder, learning the work behind the scenes. The film archive dates his hiring to that year.",
+   "breakthroughEvidence": "第二年，李修贤让他出演讲述警校生活的《壮志雄心》，给了他从幕后走到银幕的机会。",
+   "evidenceEn": "The next year Lee cast him in Thank You, Sir, a film about police training. His move onto the screen came through the company that had hired him.",
+   "ageMax": 24,
+   "dateEn": "1988",
+   "portraitKey": "Nick Cheung"
   }
  },
  {
@@ -1000,9 +1078,14 @@
   "when": "1990",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383090948"
+    "label": "《卫报》· 欧文谈学校及《雾都孤儿》角色",
+    "labelEn": "The Guardian · Owen on his schooling and Oliver!",
+    "url": "https://www.theguardian.com/lifeandstyle/2009/feb/12/clive-owen-closer-hollywood-film-elizabeth-day"
+   },
+   {
+    "label": "Eye for Film · 欧文亲述13岁首次登台",
+    "labelEn": "Eye for Film · Owen on his first role at 13",
+    "url": "https://www.eyeforfilm.co.uk/feature/2009-11-11-interview-with-clive-owen-about-his-career-feature-story-by-kate-carter"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1011,14 +1094,22 @@
    }
   ],
   "copy": {
-   "title": "因出演《Chancer》初获关注",
-   "titleEn": "First public recognition for Chancer",
-   "story": "克里夫·欧文在 1990 年因出演《Chancer》开始受到关注。",
-   "storyEn": "In 1990, Clive Owen began to gain public recognition for appearing in Chancer.",
-   "before": "离开皇家戏剧艺术学院后，他在青年维克剧院演过几部莎士比亚作品。",
-   "beforeEn": "After leaving the Royal Academy of Dramatic Art, he acted in Shakespeare productions at the Young Vic.",
-   "breakthroughEvidence": "人物传记把《Chancer》列在克里夫·欧文首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Chancer when tracing the first public notice of Clive Owen’s work."
+   "name": "克里夫·欧文",
+   "en": "Clive Owen",
+   "field": "娱乐",
+   "age": 13,
+   "year": 1977,
+   "date": "约1977至1978年（本人回忆当时13岁）",
+   "before": "他在英国考文垂长大，是家里五个男孩之一。老师给他分在成绩好的班级，他还没有职业舞台经验。",
+   "beforeEn": "He grew up in Coventry, England, one of five boys. He was in the top sets at school and had no professional stage experience.",
+   "title": "在学校的《雾都孤儿》中获选扮演“机灵鬼”",
+   "titleEn": "Was cast as the Artful Dodger in his school’s Oliver!",
+   "story": "13岁时，他在学校排演的音乐剧《雾都孤儿》中得到“机灵鬼”这个角色。此后他参加青年剧场演出，并决定以演戏为业。",
+   "storyEn": "His school cast him as the Artful Dodger in Oliver! at 13. He took up youth theatre and decided to pursue acting as a career.",
+   "breakthroughEvidence": "欧文记得自己在这个角色中第一次登台。他后来失业过两年，考进皇家戏剧艺术学院后才开始走职业演员的路。",
+   "evidenceEn": "Owen recalled stepping on stage in this role for the first time. Two years of unemployment followed school before he won a place at the Royal Academy of Dramatic Art.",
+   "dateEn": "About 1977–78 (aged 13 in his recollection)",
+   "portraitKey": "Clive Owen"
   }
  },
  {
@@ -1030,9 +1121,14 @@
   "when": "2000",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1381700244"
+    "label": "Female.com.au · 保罗·菲舍尔访谈及生平",
+    "labelEn": "Female.com.au · Paul Fischer’s interview and biographical introduction",
+    "url": "https://www.female.com.au/emilie-de-raven-hills-have-eyes.htm"
+   },
+   {
+    "label": "Tribute · 舞蹈与演艺履历",
+    "labelEn": "Tribute · Ballet training and early career",
+    "url": "https://www.tribute.ca/people/biography/emilie-de-ravin/16041/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1041,14 +1137,22 @@
    }
   ],
   "copy": {
-   "title": "因出演《罗斯维尔》初获关注",
-   "titleEn": "First public recognition for Roswell",
-   "story": "2000 年，艾蜜莉·迪瑞文在《罗斯维尔》中饰演 Tess Harding。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2000, Emilie de Ravin became known to audiences as Tess Harding in Roswell.",
-   "before": "她九岁开始学芭蕾，十五岁进入澳大利亚芭蕾舞学校，之后才转向表演。",
-   "beforeEn": "She began studying ballet at nine and entered the Australian Ballet School at fifteen before pursuing acting.",
-   "breakthroughEvidence": "人物传记把《罗斯维尔》列在艾蜜莉·迪瑞文首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Roswell when tracing the first public notice of Emilie de Ravin’s work."
+   "name": "艾蜜莉·迪瑞文",
+   "en": "Emilie de Ravin",
+   "field": "娱乐",
+   "age": 15,
+   "year": 1996,
+   "date": "约1996至1997年（15岁）",
+   "before": "她在墨尔本长大，九岁开始学芭蕾。",
+   "beforeEn": "She grew up in Melbourne and started studying ballet at nine.",
+   "title": "15岁获澳大利亚芭蕾舞学校录取",
+   "titleEn": "Earned a place at the Australian Ballet School at 15",
+   "story": "澳大利亚芭蕾舞学校在她15岁时录取了她。她此后随澳大利亚芭蕾舞团及 Danceworld 301 演出，后来才转向影视表演。",
+   "storyEn": "She was accepted into the Australian Ballet School at 15. She subsequently performed with the Australian Ballet Company and Danceworld 301 before turning to acting.",
+   "breakthroughEvidence": "记者保罗·菲舍尔在采访她时记下这段舞蹈经历。她的第一个电视角色是《兽王伏魔》中的库鲁皮拉。",
+   "evidenceEn": "Paul Fischer documented her training in the introduction to his interview with her. Her first television role was Curupira in Beastmaster.",
+   "dateEn": "About 1996–97 (aged 15)",
+   "portraitKey": "Emilie de Ravin"
   }
  },
  {
@@ -1089,7 +1193,8 @@
    "beforeEn": "At twelve, she joined the Académie de Musique et des Arts de la Parole in Saint-Ghislain, Belgium.",
    "breakthroughEvidence": "人物传记把《罗塞塔》列在爱蜜丽·德奎恩首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Rosetta when tracing the first public notice of Émilie Dequenne’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q314659",
@@ -1124,7 +1229,8 @@
    "beforeEn": "In his third year at drama school he played small parts in The Laramie Project, where a casting director spotted him.",
    "breakthroughEvidence": "人物传记把《浪荡子》列在鲁珀特·弗兰德首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Libertine when tracing the first public notice of Rupert Friend’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q470244",
@@ -1159,7 +1265,8 @@
    "beforeEn": "She studied directing at the Central Academy of Drama in Beijing.",
    "breakthroughEvidence": "人物传记把《孔雀》列在张静初首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Peacock when tracing the first public notice of Zhang Jingchu’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q2995800",
@@ -1194,7 +1301,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of The Bypass, released in 2003.",
    "breakthroughEvidence": "人物传记把《黑色星期五》列在纳瓦祖丁·席迪圭首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Black Friday when tracing the first public notice of Nawazuddin Siddiqui’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q42574",
@@ -1205,14 +1313,14 @@
   "when": "1984",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1387770910"
+    "label": "XPRIZE基金会 · 首笔外部资助及后续聘用",
+    "labelEn": "XPRIZE Foundation · Outside funding and ensuing film work",
+    "url": "https://www.xprize.org/people/james-cameron"
    },
    {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q1576981"
+    "label": "麻省理工学院勒梅尔森项目 · 首部短片",
+    "labelEn": "Lemelson–MIT · Cameron’s first movie",
+    "url": "https://lemelson.mit.edu/resources/james-cameron"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1221,14 +1329,23 @@
    }
   ],
   "copy": {
-   "title": "因执导《终结者》初获关注",
-   "titleEn": "First public recognition for The Terminator",
-   "story": "詹姆斯·卡梅伦在 1984 年因执导《终结者》开始受到关注。",
-   "storyEn": "In 1984, James Cameron began to gain public recognition for directing The Terminator.",
-   "before": "在此之前，詹姆斯·卡梅伦已执导过 1981 年上映的《Piranha II: The Spawning》。",
-   "beforeEn": "An earlier directing credit was Piranha II: The Spawning, released in 1981.",
-   "breakthroughEvidence": "人物传记把《终结者》列在詹姆斯·卡梅伦首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names The Terminator when tracing the first public notice of James Cameron’s work."
+   "name": "詹姆斯·卡梅伦",
+   "en": "James Cameron",
+   "field": "娱乐",
+   "age": 23,
+   "year": 1978,
+   "date": "1978年",
+   "before": "他曾在社区学院读物理，做过机械工和卡车司机。想学电影特效时，他自己到图书馆找资料。",
+   "beforeEn": "He studied physics at a community college and worked as a machinist and a truck driver. He used libraries to learn about filmmaking and visual effects.",
+   "title": "获得牙医们的出资，拍成科幻短片《异种起源》",
+   "titleEn": "Raised outside funding to make the science-fiction short Xenogenesis",
+   "story": "1978年，他离开卡车司机的工作，筹得当地牙医们的投资，用35毫米胶片拍摄科幻短片《异种起源》。",
+   "storyEn": "In 1978 he left his trucking job, raised money from local dentists and made Xenogenesis, a science-fiction short shot on 35 mm film.",
+   "breakthroughEvidence": "投资人让他得以拍成首部电影，片中的特效随后替他赢得罗杰·科曼制作团队的工作。",
+   "evidenceEn": "Outside backing enabled him to make his first film. Its visual effects subsequently led to work on a Roger Corman production.",
+   "ageMax": 24,
+   "dateEn": "1978",
+   "portraitKey": "James Cameron"
   }
  },
  {
@@ -1269,7 +1386,8 @@
    "beforeEn": "At five she performed in plays in Woodstock, Georgia. One early professional job was a television commercial for Tide.",
    "breakthroughEvidence": "人物传记把《我是山姆》列在达科塔·范宁首次引起关注的作品之中。",
    "evidenceEn": "The career biography names I Am Sam when tracing the first public notice of Dakota Fanning’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q348066",
@@ -1304,7 +1422,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Eden Lake, released in 2008.",
    "breakthroughEvidence": "人物传记把《皮囊》列在杰克·奥康奈尔首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Skins when tracing the first public notice of Jack O'Connell’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q439314",
@@ -1341,16 +1460,22 @@
    }
   ],
   "copy": {
-   "title": "七岁时被哥德堡歌剧院选去演音乐剧",
-   "titleEn": "At seven she earned a part in a Gothenburg Opera musical",
+   "name": "艾丽西亚·维坎德",
+   "en": "Alicia Vikander",
+   "field": "娱乐",
+   "age": 7,
+   "year": 1996,
+   "date": "1996年（7岁时）",
    "before": "她在瑞典哥德堡长大，母亲是舞台演员。小时候跟母亲去剧场，随后自己参加了儿童角色试演。",
    "beforeEn": "Vikander grew up in Gothenburg, Sweden, spending time around the theatre where her mother worked as an actress. She went to an audition for a child’s part.",
+   "title": "七岁时被哥德堡歌剧院选去演音乐剧",
+   "titleEn": "At seven she earned a part in a Gothenburg Opera musical",
    "story": "她被选进比约恩·乌尔瓦厄斯与本尼·安德松创作的音乐剧《来自杜维马拉的克里斯蒂娜》，和职业演员同台。她母亲记得，七岁的女儿会指着歌剧院说那是她工作的地方。",
    "storyEn": "She won a part alongside professionals in Björn Ulvaeus and Benny Andersson’s Kristina från Duvemåla. Her mother remembers the seven-year-old pointing to the opera house as her workplace.",
    "breakthroughEvidence": "瑞典电影学院确认她参演时的年龄，哥德堡市博物馆的演出档案记录了1996年的演期和她的角色。1997年，她又赢得了瑞典电视台儿童才艺比赛的一场分赛。",
    "evidenceEn": "The Swedish Film Institute gives her age. The city museum records the 1996 run and her roles. A year later she also won a heat of a televised Swedish children’s talent contest.",
-   "date": "1996年（7岁时）",
-   "dateEn": "1996 (at age seven)"
+   "dateEn": "1996 (at age seven)",
+   "portraitKey": "Alicia Vikander"
   },
   "until": "1996-10-02"
  },
@@ -1382,7 +1507,8 @@
    "beforeEn": "An early television job was an appearance in the ABC sitcom My Wife and Kids in 2002.",
    "breakthroughEvidence": "人物传记把《邻居大战2》列在比妮·费尔德斯坦首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Neighbors 2: Sorority Rising when tracing the first public notice of Beanie Feldstein’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q20965633",
@@ -1427,7 +1553,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of The Smurfs 2, released in 2013.",
    "breakthroughEvidence": "人物传记把《房间》列在雅各布·特伦布莱首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Room when tracing the first public notice of Jacob Tremblay’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q18328857",
@@ -1462,7 +1589,8 @@
    "beforeEn": "He had previously played a student in Hong Sang-soo’s film The Day He Arrives.",
    "breakthroughEvidence": "人物传记把《藤球王》列在安宰弘首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The King of Jokgu when tracing the first public notice of Ahn Jae-hong’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q867813",
@@ -1492,7 +1620,8 @@
    "beforeEn": "She performed in children’s stage productions in New York and choreographed one of her own dances.",
    "breakthroughEvidence": "人物传记把《我所谓的生活》列在克莱尔·丹尼斯首次引起关注的作品之中。",
    "evidenceEn": "The career biography names My So-Called Life when tracing the first public notice of Claire Danes’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q263149",
@@ -1527,7 +1656,8 @@
    "beforeEn": "She studied at Boston University’s College of Fine Arts.",
    "breakthroughEvidence": "人物传记把《女巫布莱尔2》列在埃丽卡·李尔森首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Book of Shadows: Blair Witch 2 when tracing the first public notice of Erica Leerhsen’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q484400",
@@ -1567,7 +1697,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of The Day a Pig Fell into the Well, released in 1996.",
    "breakthroughEvidence": "人物传记把《黑帮3号》列在宋康昊首次引起关注的作品之中。",
    "evidenceEn": "The career biography names No. 3 when tracing the first public notice of Song Kang-ho’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q490635",
@@ -1597,7 +1728,8 @@
    "beforeEn": "He trained for the stage at the Seoul Institute of the Arts and performed in plays by Jang Jin.",
    "breakthroughEvidence": "人物传记把《共同警备区》列在申河均首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Joint Security Area when tracing the first public notice of Shin Ha-kyun’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q490365",
@@ -1627,7 +1759,8 @@
    "beforeEn": "She grew up near Chicago and attended Glenbrook South High School before beginning her career in South Korea.",
    "breakthroughEvidence": "人物传记把《蓝色生死恋》列在韩彩英首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Autumn in My Heart when tracing the first public notice of Han Chae-young’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q727730",
@@ -1662,7 +1795,8 @@
    "storyEn": "The 1981 Presidential Scholars class included the teenage Louisiana actor. The national ceremony took place in June, when he was 17.",
    "breakthroughEvidence": "基金会档案保留了他的入选记录。他接连两年回去指导新学者，随后从茱莉亚学院走上职业舞台。出演《火线》是在这次认可的二十多年以后。",
    "evidenceEn": "The foundation records his selection and his return as an adviser to the next two classes. Training at Juilliard and professional theatre followed. The Wire came more than twenty years after this recognition."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q36767",
@@ -1702,7 +1836,8 @@
    "beforeEn": "He played in Our Town with a local amateur theatre group in Barnes, London, and appeared in the television film Ring of the Nibelungs.",
    "breakthroughEvidence": "人物传记把《哈利·波特与火焰杯》列在罗伯特·帕廷森首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Harry Potter and the Goblet of Fire when tracing the first public notice of Robert Pattinson’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q7422787",
@@ -1732,7 +1867,8 @@
    "beforeEn": "Her first paid job was playing a fairy at children’s birthday parties. She graduated from Australia’s National Institute of Dramatic Art in 2008.",
    "breakthroughEvidence": "人物传记把《战争姐妹》列在莎拉·史努克首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Sisters of War when tracing the first public notice of Sarah Snook’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q1699385",
@@ -1772,7 +1908,8 @@
    "beforeEn": "He grew up in Peckham, London, and took part in school productions at Westminster City School.",
    "breakthroughEvidence": "人物传记把《街区大作战》列在约翰·波义加首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Attack the Block when tracing the first public notice of John Boyega’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q106275",
@@ -1812,7 +1949,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Liberty Belle, released in 1983.",
    "breakthroughEvidence": "人物传记把《万福玛丽》列在朱丽叶·比诺什首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Hail Mary when tracing the first public notice of Juliette Binoche’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q201927",
@@ -1842,7 +1980,8 @@
    "beforeEn": "He appeared in a stage production of Peter Pan at seven and grew up wanting to work on Broadway.",
    "breakthroughEvidence": "人物传记把《年轻和骚动不安的一族》列在大卫·哈塞尔霍夫首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Young and the Restless when tracing the first public notice of David Hasselhoff’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q342549",
@@ -1872,7 +2011,8 @@
    "beforeEn": "He attended the University of Alberta in Canada and left before completing a degree.",
    "breakthroughEvidence": "人物传记把《只此一生》列在内森·菲利安首次引起关注的作品之中。",
    "evidenceEn": "The career biography names One Life to Live when tracing the first public notice of Nathan Fillion’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q41422",
@@ -1907,7 +2047,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of There Goes My Baby, released in 1994.",
    "breakthroughEvidence": "人物传记把《我们的青春》列在马克·鲁弗洛首次引起关注的作品之中。",
    "evidenceEn": "The career biography names This Is Our Youth when tracing the first public notice of Mark Ruffalo’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q24000700",
@@ -1947,7 +2088,8 @@
    "beforeEn": "He had a minor television part in Oh My Ghost in 2015.",
    "breakthroughEvidence": "人物传记把《太阳的后裔》列在朴勋首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Descendants of the Sun when tracing the first public notice of Park Hoon’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q66737132",
@@ -1977,7 +2119,8 @@
    "beforeEn": "His acting debut came in Prison Playbook in 2017 as the younger version of Jung Kyung-ho’s character.",
    "breakthroughEvidence": "人物传记把《德鲁纳酒店》列在李到晛首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Hotel del Luna when tracing the first public notice of Lee Do-hyun’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q59378341",
@@ -2007,7 +2150,8 @@
    "beforeEn": "He started out in the 2017 web drama Secret Crushes: Special Edition.",
    "breakthroughEvidence": "人物传记把《偶然发现的一天》列在金永大首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Extraordinary You when tracing the first public notice of Kim Young-dae’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q35332",
@@ -2042,7 +2186,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of A Stoning in Fulham County, released in 1988.",
    "breakthroughEvidence": "人物传记把《末路狂花》列在布拉德·皮特首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Thelma & Louise when tracing the first public notice of Brad Pitt’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q484575",
@@ -2077,7 +2222,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Our Twisted Hero, released in 1992.",
    "breakthroughEvidence": "人物传记把《汉城之月》列在崔岷植首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Moon of Seoul when tracing the first public notice of Choi Min-sik’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q492701",
@@ -2112,7 +2258,8 @@
    "beforeEn": "He began acting in the 2011 television period drama The Duo.",
    "breakthroughEvidence": "人物传记把《巨人》列在崔宇植首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Set Me Free when tracing the first public notice of Choi Woo-shik’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q492243",
@@ -2149,14 +2296,22 @@
    }
   ],
   "copy": {
-   "title": "从给剧团扫地到演《阿拉丁》，孩子们的掌声让他留了下来",
-   "titleEn": "A three-minute part in Aladdin persuaded him to stay with the theatre",
+   "name": "李熙俊",
+   "en": "Lee Hee-jun",
+   "field": "娱乐",
+   "age": 18,
+   "year": "1998–1999",
+   "date": "1998–1999年",
    "before": "他在韩国大邱读化学工程。大学一年级的冬天，他循着一张招人海报找到当地剧团。起初的工作是扫地。",
    "beforeEn": "Lee was studying chemical engineering in Daegu, South Korea. In the winter of his first university year he followed a recruitment poster to a local theatre troupe. His first task was to clean.",
+   "title": "从给剧团扫地到演《阿拉丁》，孩子们的掌声让他留了下来",
+   "titleEn": "A three-minute part in Aladdin persuaded him to stay with the theatre",
    "story": "剧团让他在儿童剧《阿拉丁与神灯》中演一个傻王子，只在台上待三分钟。听见孩子们的掌声，他决定继续演下去。几个月后，他已经在儿童剧里演主角。",
    "storyEn": "The troupe gave him three minutes on stage as a foolish prince in Aladdin and the Magic Lamp. The children’s applause made him want to continue. Within months he was playing leading parts in the troupe’s children’s shows.",
    "breakthroughEvidence": "他和剧团负责人分别回忆了这段经历。《体育东亚》年表记载他在1998年加入儿童剧团；他记得扫地一两个月后才登台，故首演保留1998至1999年的范围。",
-   "evidenceEn": "Lee and the troupe’s director recalled his early work. Sports Dong-A dates his entry into children’s theatre to 1998. Lee recalled cleaning for a month or two before going on stage, leaving 1998–99 as the window for the performance."
+   "evidenceEn": "Lee and the troupe’s director recalled his early work. Sports Dong-A dates his entry into children’s theatre to 1998. Lee recalled cleaning for a month or two before going on stage, leaving 1998–99 as the window for the performance.",
+   "ageMax": 20,
+   "portraitKey": "Lee Hee-jun"
   },
   "until": "1999"
  },
@@ -2188,7 +2343,8 @@
    "beforeEn": "She played Niki in the Polish series Klasa na obcasach in 2000 and went on to take guest parts on television.",
    "breakthroughEvidence": "人物传记把《M jak miłość》列在维罗妮卡·罗萨蒂首次引起关注的作品之中。",
    "evidenceEn": "The career biography names L for Love when tracing the first public notice of Weronika Rosati’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q17504174",
@@ -2218,7 +2374,8 @@
    "beforeEn": "He first tried acting in a college musical and decided to pursue it professionally during military service.",
    "breakthroughEvidence": "人物传记把《当你沉睡时》列在丁海寅首次引起关注的作品之中。",
    "evidenceEn": "The career biography names While You Were Sleeping when tracing the first public notice of Jung Hae-in’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q497785",
@@ -2248,7 +2405,8 @@
    "beforeEn": "She auditioned for a Lee Seung-hwan music video in 2001 and trained in singing, dance and acting at his agency.",
    "breakthroughEvidence": "人物传记把《天国的阶梯》列在朴信惠首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Stairway to Heaven when tracing the first public notice of Park Shin-hye’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q80563990",
@@ -2278,7 +2436,8 @@
    "beforeEn": "She started out in musical theatre while at college, appearing in the 2012 production of The Sorrows of Young Werther.",
    "breakthroughEvidence": "人物传记把《机智医生生活》列在安恩珍首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Hospital Playlist when tracing the first public notice of Ahn Eun-jin’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q33240",
@@ -2305,14 +2464,22 @@
    }
   ],
   "copy": {
-   "title": "八九岁时就接到了多家品牌的平面广告",
-   "titleEn": "He booked print advertising work at eight or nine",
+   "name": "德雷克",
+   "en": "Drake",
+   "field": "娱乐",
+   "age": 8,
+   "year": "1994–1996",
+   "date": "1994–1996年",
    "before": "奥布里·格雷厄姆在多伦多上小学。父亲是音乐人，也做过广告演员，家里会带他去试镜。",
    "beforeEn": "Aubrey Graham was a Toronto schoolboy. His father was a musician who had acted in commercials, and the family took him to auditions.",
+   "title": "八九岁时就接到了多家品牌的平面广告",
+   "titleEn": "He booked print advertising work at eight or nine",
    "story": "父亲丹尼斯回忆，他最早做的是平面模特。八九岁时，他已给玩具反斗城、西尔斯百货、加拿大皇家银行和埃索做过广告。后来他才获得《迪格拉丝中学》中的吉米一角。",
    "storyEn": "His father Dennis recalled that the first work was print modelling, with clients including Toys “R” Us, Sears, Royal Bank and Esso when Aubrey was eight or nine. The role of Jimmy Brooks on Degrassi followed.",
    "breakthroughEvidence": "父亲的口述给出最早的职业、具体客户和大致年龄，但没有说明哪一家先找他。年代按八至九岁推算。",
-   "evidenceEn": "Dennis Graham identified the early work, named the clients and gave his son’s approximate age. He did not specify which client came first. The years are inferred from the age range."
+   "evidenceEn": "Dennis Graham identified the early work, named the clients and gave his son’s approximate age. He did not specify which client came first. The years are inferred from the age range.",
+   "ageMax": 9,
+   "portraitKey": "Drake"
   },
   "until": "1996-10-23"
  },
@@ -2354,7 +2521,8 @@
    "beforeEn": "At about five she moved to Beijing with her mother to make commercials. She later played Xiao Niuzi in the television drama Dragon Beard Ditch.",
    "breakthroughEvidence": "人物传记把《唐山大地震》列在张子枫首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Aftershock when tracing the first public notice of Zhang Zifeng’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q113510433",
@@ -2384,7 +2552,8 @@
    "beforeEn": "She worked as a commercial model while studying and appeared in a music video before her television breakthrough.",
    "breakthroughEvidence": "人物传记把《两小无拆》列在潘萨·沃斯毕恩首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Bad Buddy when tracing the first public notice of Pansa Vosbein’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q125156936",
@@ -2414,7 +2583,8 @@
    "beforeEn": "She first auditioned for a school musical when she was ten.",
    "breakthroughEvidence": "人物传记把《无罪的罪人》列在雀丝·茵菲妮蒂首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Presumed Innocent when tracing the first public notice of Chase Infiniti’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q189415",
@@ -2454,7 +2624,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of 8 Million Ways to Die, released in 1986.",
    "breakthroughEvidence": "人物传记把《铁面无私》列在安迪·加西亚首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Untouchables when tracing the first public notice of Andy Garcia’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q525065",
@@ -2489,7 +2660,8 @@
    "beforeEn": "He grew up in Chicago and studied at the Goodman School of Drama at DePaul University.",
    "breakthroughEvidence": "人物传记把《杀手的肖像》列在迈克尔·鲁克首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Henry: Portrait of a Serial Killer when tracing the first public notice of Michael Rooker’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q816565",
@@ -2524,7 +2696,8 @@
    "beforeEn": "He had acted on Australian television, including in The Henderson Kids, before this film.",
    "breakthroughEvidence": "人物传记把《青春年少时》列在本·门德尔森首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Year My Voice Broke when tracing the first public notice of Ben Mendelsohn’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q11036795",
@@ -2554,7 +2727,8 @@
    "beforeEn": "An interview he conducted for The Jakarta Post led director Nia Dinata to invite him to co-write a screenplay.",
    "breakthroughEvidence": "人物传记把《Arisan!》列在乔可·安华首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Arisan! when tracing the first public notice of Joko Anwar’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q296028",
@@ -2584,7 +2758,8 @@
    "beforeEn": "He trained at the Guildhall School of Music and Drama and auditioned successfully for Britain’s National Youth Theatre.",
    "breakthroughEvidence": "人物传记把《俄克拉荷马！》列在阿尔弗雷德·莫里纳首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Oklahoma! when tracing the first public notice of Alfred Molina’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q19663300",
@@ -2614,7 +2789,8 @@
    "beforeEn": "She attended the Etobicoke School of the Arts in Toronto.",
    "breakthroughEvidence": "人物传记把《迪格拉丝中学》列在Chloe Rose首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Degrassi: The Next Generation when tracing the first public notice of Chloe Rose’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q312380",
@@ -2649,7 +2825,8 @@
    "beforeEn": "For three years after drama school he struggled to find acting work and took jobs in supermarkets and on building sites.",
    "breakthroughEvidence": "人物传记把《让他一命》列在克里斯托弗·艾克斯顿首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Let Him Have It when tracing the first public notice of Christopher Eccleston’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q229013",
@@ -2660,9 +2837,14 @@
   "when": "1993",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388132614"
+    "label": "康科德社区剧团 · 历年演出档案",
+    "labelEn": "Community Players of Concord · Production archive",
+    "url": "https://communityplayersofconcord.org/past-productions/"
+   },
+   {
+    "label": "《纽约客》· 西尔弗曼家庭与早期舞台",
+    "labelEn": "The New Yorker · Silverman's early stage work",
+    "url": "https://www.newyorker.com/magazine/2005/10/24/quiet-depravity"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -2671,14 +2853,22 @@
    }
   ],
   "copy": {
-   "title": "因参演并参与编写《周六夜现场》初获关注",
-   "titleEn": "First public recognition for Saturday Night Live",
-   "story": "萨拉·西尔弗曼在 1993 年因参演并参与编写《周六夜现场》开始受到关注。",
-   "storyEn": "In 1993, Sarah Silverman began to gain public recognition for writing for and performing on Saturday Night Live.",
-   "before": "1992 年，她开始靠单口喜剧演出谋生。",
-   "beforeEn": "She began working professionally in stand-up comedy in 1992.",
-   "breakthroughEvidence": "人物传记把《周六夜现场》列在萨拉·西尔弗曼首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Saturday Night Live when tracing the first public notice of Sarah Silverman’s work."
+   "name": "萨拉·西尔弗曼",
+   "en": "Sarah Silverman",
+   "field": "娱乐",
+   "age": 12,
+   "year": 1983,
+   "date": "1983年11月",
+   "before": "她在新罕布什尔州长大，母亲参加地方戏剧活动，她也喜欢唱音乐剧。那时她尚未开始表演单口喜剧。",
+   "beforeEn": "She grew up in New Hampshire, where her mother took part in local theatre. She loved musical theatre and had yet to start doing stand-up.",
+   "title": "12岁被社区剧团选为音乐剧《安妮》的主角",
+   "titleEn": "Played the title role in a community production of Annie at 12",
+   "story": "康科德社区剧团把音乐剧《安妮》中的女主角交给了她。剧团在1983年11月公演这部戏，距离她的13岁生日还有不到一个月。",
+   "storyEn": "The Community Players of Concord cast her as Annie in their production of the musical. The company staged it in November 1983, less than a month before she turned 13.",
+   "breakthroughEvidence": "剧团自己的演出档案记载了月份，《纽约客》对她本人和家人的采访也确认了角色及年龄。",
+   "evidenceEn": "The company’s production archive gives the month, and a New Yorker profile drawing on interviews with her and her family confirms both the part and her age.",
+   "dateEn": "November 1983",
+   "portraitKey": "Sarah Silverman"
   }
  },
  {
@@ -2709,7 +2899,8 @@
    "beforeEn": "He graduated from Northwestern University in 1942 with a major in music.",
    "breakthroughEvidence": "人物传记把《罗伯茨先生》列在雷夫·米克尔首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Mister Roberts when tracing the first public notice of Ralph Meeker’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q6120300",
@@ -2739,7 +2930,8 @@
    "beforeEn": "Earlier that year he had made his acting debut in the January television drama Misaki Number One!!.",
    "breakthroughEvidence": "人物传记把《假面骑士Fourze》列在大众苍汰首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Kamen Rider Fourze when tracing the first public notice of Sota Fukushi’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q56299410",
@@ -2768,7 +2960,8 @@
    "beforeEn": "She grew up south of Gothenburg and originally planned to become a lawyer before auditioning for the singing competition.",
    "breakthroughEvidence": "人物传记把《瑞典偶像》列在Amwin首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Swedish Idol when tracing the first public notice of Amwin’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q7488920",
@@ -2798,7 +2991,8 @@
    "beforeEn": "He grew up on the family farm in rural Australia, worked shearing sheep and played in a band with his brothers.",
    "breakthroughEvidence": "人物传记把《澳洲偶像》列在Shannon Noll首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Australian Idol when tracing the first public notice of Shannon Noll’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q5178572",
@@ -2828,7 +3022,8 @@
    "beforeEn": "She began performing drag in Sydney in 2002, before entering the singing competition.",
    "breakthroughEvidence": "人物传记把《澳洲偶像》列在考特妮·埃克特首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Australian Idol when tracing the first public notice of Courtney Act’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q5431071",
@@ -2858,7 +3053,8 @@
    "beforeEn": "As a child he appeared in the Pakistan Television productions Emergency Ward and Andhera Ujala.",
    "breakthroughEvidence": "人物传记把《Boota from Toba Tek Singh》列在Faysal Qureshi首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Boota from Toba Tek Singh when tracing the first public notice of Faysal Quraishi’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q2003575",
@@ -2888,7 +3084,8 @@
    "beforeEn": "She had previously played a supporting role in the television series Rakt Sambandh.",
    "breakthroughEvidence": "人物传记把《Balika Vadhu》列在Pratyusha Banerjee首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Balika Vadhu when tracing the first public notice of Pratyusha Banerjee’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q12470448",
@@ -2923,7 +3120,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Bermain dengan Api, released in 1952.",
    "breakthroughEvidence": "人物传记把《Pangeran Hamid》列在A. Hamid Arief首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Pangeran Hamid when tracing the first public notice of A. Hamid Arief’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q1192037",
@@ -2963,7 +3161,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Josee, the Tiger and the Fish, released in 2003.",
    "breakthroughEvidence": "人物传记把《摇摆少女》列在上野树里首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Swing Girls when tracing the first public notice of Juri Ueno’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q56660307",
@@ -3003,7 +3202,8 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Our Body, released in 2018.",
    "breakthroughEvidence": "人物传记把《娑婆诃》列在李在仁首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Svaha: The Sixth Finger when tracing the first public notice of Lee Jae-in’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q109457297",
@@ -3032,7 +3232,8 @@
    "beforeEn": "While she was in elementary school, a local theatre troupe cast her as Anne in a musical adaptation of Anne of Green Gables.",
    "breakthroughEvidence": "人物传记把《恶魔法官》列在全蔡訚首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Devil Judge when tracing the first public notice of Jeon Chae-eun’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q126871589",
@@ -3043,9 +3244,19 @@
   "when": "2021",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384306268"
+    "label": "维尔马口述 · 第一份片酬",
+    "labelEn": "Koimoi · Verma on his first film pay",
+    "url": "https://www.koimoi.com/bollywood-news/exclusive-munjya-star-abhay-verma-reveals-his-1st-paycheck-amount-for-hrithik-roshans-super-30-you-wont-guess-how-did-he-spent-it/"
+   },
+   {
+    "label": "《印度快报》· 2018年杀青报道",
+    "labelEn": "The Indian Express · Contemporary report on the film wrapping",
+    "url": "https://indianexpress.com/article/entertainment/bollywood/super-30-wrap-up-party-hrithik-roshan-mrunal-thakur-amit-sadh-photos-5342619/"
+   },
+   {
+    "label": "《论坛报》· 2019年主演身份公开",
+    "labelEn": "The Tribune · Verma's 2019 lead-role announcement",
+    "url": "https://www.tribuneindia.com/news/archive/nation/meet-haryana-youth-who-plays-pm-modi-in-bhansali-s-mann-bairagi-833995/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -3054,14 +3265,23 @@
    }
   ],
   "copy": {
-   "title": "因出演《有家室的男人》初获关注",
-   "titleEn": "First public recognition for The Family Man",
-   "story": "Abhay Verma在 2021 年因出演《有家室的男人》开始受到关注。",
-   "storyEn": "In 2021, Abhay Verma began to gain public recognition for appearing in The Family Man.",
-   "before": "在这次演出之前，他曾出演剧集《Marzi》和《Little Things》。",
-   "beforeEn": "He had already appeared in the shows Marzi and Little Things.",
-   "breakthroughEvidence": "人物传记把《有家室的男人》列在Abhay Verma首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names The Family Man when tracing the first public notice of Abhay Verma’s work."
+   "name": "阿拜·维尔马",
+   "en": "Abhay Verma",
+   "field": "娱乐",
+   "age": 19,
+   "year": 2018,
+   "date": "2018年（拍摄期间）",
+   "before": "他从印度哈里亚纳邦帕尼帕特前往孟买，四处试镜，还没拿到有分量的角色。",
+   "beforeEn": "He moved from Panipat in Haryana to Mumbai and went from audition to audition, still looking for a substantial part.",
+   "title": "在《超级30》的片场挣到第一份演员收入",
+   "titleEn": "Received his first acting pay on the set of Super 30",
+   "story": "他在《超级30》的剧组做群众演员，赚到演艺生涯的第一笔收入，800卢比。他后来仍记得这是第一份有报酬的电影工作。",
+   "storyEn": "He worked as a background actor on Super 30 and earned his first 800 rupees from acting. He singled it out in an interview as his first paid film job.",
+   "breakthroughEvidence": "影片于2018年拍摄，在9月初已经杀青。2019年他才获公开宣布主演《Mann Bairagi》，2021年又因《有家室的男人》受到更广泛关注。",
+   "evidenceEn": "The film had wrapped by early September 2018. His casting in the lead of Mann Bairagi was announced publicly in 2019, before his wider notice in The Family Man in 2021.",
+   "ageMax": 20,
+   "dateEn": "2018 (during filming)",
+   "portraitKey": "Abhay Verma"
   }
  },
  {
@@ -3091,7 +3311,8 @@
    "beforeEn": "He grew up in Hackney, London, and auditioned for his first screen role at sixteen after joining an agency.",
    "breakthroughEvidence": "人物传记把《上层男孩》列在霍普·伊克波库·Jnr首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Top Boy when tracing the first public notice of Hope Ikpoku Jnr’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q139575185",
@@ -3121,7 +3342,8 @@
    "beforeEn": "He took after-school performing arts classes throughout primary school and began training at Screen Actors Australia in 2019.",
    "breakthroughEvidence": "人物传记把《疯狂游乐园》列在Stacy Clausen首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Crazy Fun Park when tracing the first public notice of Stacy Clausen’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q8262242",
@@ -3150,7 +3372,8 @@
    "beforeEn": "She had a small role in the 2009 film Short of Love, where she met Wong Cho-lam.",
    "breakthroughEvidence": "人物传记把《老表，你好嘢！》列在陈嘉佳首次引起关注的作品之中。",
    "evidenceEn": "The career biography names \"Inbound Troubles 老表，你好嘢！\" when tracing the first public notice of May Chan’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q29561472",
@@ -3180,7 +3403,8 @@
    "beforeEn": "After playing baseball as a teenager, he turned to music and started teaching himself guitar at eighteen.",
    "breakthroughEvidence": "人物传记把《美国之声》列在摩根·沃伦首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Voice when tracing the first public notice of Morgan Wallen’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q95946165",
@@ -3212,14 +3436,21 @@
    }
   ],
   "copy": {
-   "title": "学生时代的机械舞登上《向上吧！少年》首场比赛",
-   "titleEn": "Her popping reached a national audience in Up Young’s opening round",
+   "name": "刘雨昕",
+   "en": "Liu Yuxin",
+   "field": "娱乐",
+   "age": 15,
+   "year": 2012,
+   "date": "2012年5月",
    "before": "她小学时在兴趣班接触街舞，毕业后父母送她去北京学舞。2009年进入北音附中，此后常与同学在舞房练习。",
    "beforeEn": "Liu discovered street dance in an after-school class. Her parents arranged for her to study dance in Beijing after primary school. She enrolled in 2009 and spent her spare hours practising with other students.",
+   "title": "学生时代的机械舞登上《向上吧！少年》首场比赛",
+   "titleEn": "Her popping reached a national audience in Up Young’s opening round",
    "story": "2012年5月，搜狐视频播出的首场比赛已经单独剪出她的表演。这个十五岁的中学生一路晋级，凭机械舞拿到全季唯一的“最向上少年奖”。",
    "storyEn": "In May 2012, producer Sohu Video featured her performance in its coverage of Up Young’s opening contest. The fifteen-year-old student advanced through the rounds and won the season’s top award with her popping.",
    "breakthroughEvidence": "节目方保留了5月首场个人表演和后续晋级的记录。学校在9月采访了获奖的她，明确给出年龄、在校经历和奖项。",
-   "evidenceEn": "The producer archives her individual performance in the opening May contest and her progress through later rounds. Her school interviewed her that September and confirmed her age, training and award."
+   "evidenceEn": "The producer archives her individual performance in the opening May contest and her progress through later rounds. Her school interviewed her that September and confirmed her age, training and award.",
+   "portraitKey": "Liu Yuxin"
   }
  },
  {
@@ -3249,7 +3480,8 @@
    "beforeEn": "She had a minor role as Yue Rong in the 2010 drama Chen Xiang.",
    "breakthroughEvidence": "人物传记把《余罪》列在徐冬冬首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Yu Zui when tracing the first public notice of Xu Dongdong’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q119551207",
@@ -3278,7 +3510,8 @@
    "beforeEn": "She studied musical theatre at the University of Windsor before entering the televised competition.",
    "breakthroughEvidence": "人物传记把《Over the Rainbow》列在Danielle Wade首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Over the Rainbow when tracing the first public notice of Danielle Wade’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q19414407",
@@ -3307,7 +3540,8 @@
    "beforeEn": "At thirteen she had a small part in the film Dragonball Evolution.",
    "breakthroughEvidence": "人物传记把《Por Siempre mi Amor》列在Jade Fraser首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Por Siempre mi Amor when tracing the first public notice of Jade Fraser’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q85596971",
@@ -3336,7 +3570,8 @@
    "beforeEn": "She studied piano and guzheng as a child and travelled to Guiyang every weekend for classical singing lessons in middle school.",
    "breakthroughEvidence": "人物传记把《中国好声音》列在黄霄云首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Voice of China 4 when tracing the first public notice of Huang Xiaoyun’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q67935949",
@@ -3368,14 +3603,21 @@
    }
   ],
   "copy": {
-   "title": "十五岁获得徐静蕾的赏识和经纪合约",
-   "titleEn": "At fifteen she caught director Xu Jinglei’s eye and secured representation",
+   "name": "李庚希",
+   "en": "Li Gengxi",
+   "field": "娱乐",
+   "age": 15,
+   "year": "2015–2016",
+   "date": "2015–2016年",
    "before": "她在美国读中学，喜欢表演。父亲与徐静蕾相识，得知女儿想试一试，就安排她们见面。",
    "beforeEn": "Li was attending secondary school in the United States and wanted to act. Her father knew director Xu Jinglei and arranged for them to meet.",
+   "title": "十五岁获得徐静蕾的赏识和经纪合约",
+   "titleEn": "At fifteen she caught director Xu Jinglei’s eye and secured representation",
    "story": "徐静蕾看中了她的表现力，有意将她签下。她回国接受近十个月的一对一训练，随后担任《同学两亿岁》的女主演。2017年4月剧组公开亮相时，媒体已将她介绍为徐静蕾签约的新人。",
    "storyEn": "Xu saw promise in Li and offered to represent her. Li returned to China, trained one-to-one for about ten months and landed the lead in My Classmate from Far Far Away. She was publicly introduced as Xu’s new signing in April 2017.",
    "breakthroughEvidence": "她在一次专访中明确说两人第一次见面时自己十五岁。签约意向源于这次会面，后来成名的《小欢喜》于2019年播出。年份范围按她口述的年龄推算。",
-   "evidenceEn": "Li recalled being fifteen at the meeting that led to the offer. Her better-known series A Little Reunion aired in 2019. The year range is inferred from her stated age."
+   "evidenceEn": "Li recalled being fifteen at the meeting that led to the offer. Her better-known series A Little Reunion aired in 2019. The year range is inferred from her stated age.",
+   "portraitKey": "Li Gengxi"
   },
   "until": "2016-04-21"
  },
@@ -3407,7 +3649,8 @@
    "beforeEn": "She made her acting debut as Laila in the 2019 show Blacklist.",
    "breakthroughEvidence": "人物传记把《燃烧的腐魂》列在甘雅拉·露安珑首次引起关注的作品之中。",
    "evidenceEn": "The career biography names The Shipper when tracing the first public notice of Kanyarat Ruangrung’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q64852987",
@@ -3437,7 +3680,8 @@
    "beforeEn": "While attending college, she worked at Disney World playing Ariel, Cinderella and Aurora.",
    "breakthroughEvidence": "人物传记把《范德庞普规则》列在Ariana Madix首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Vanderpump Rules when tracing the first public notice of Ariana Madix’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q9454472",
@@ -3467,7 +3711,8 @@
    "beforeEn": "She entered Beijing Shengji Art Academy in 1998 and graduated in 2003.",
    "breakthroughEvidence": "人物传记把《新还珠格格》列在麦迪娜·买买提首次引起关注的作品之中。",
    "evidenceEn": "The career biography names New My Fair Princess when tracing the first public notice of Madina Memet’s work."
-  }
+  },
+  "withdrawn": true
  },
  {
   "qid": "Q261748",
@@ -3511,6 +3756,7 @@
    "beforeEn": "An earlier screen credit can be found in the cast of Return to Halloweentown, released in 2006.",
    "breakthroughEvidence": "人物传记把《Towelhead》列在莎莫·比施尔首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Towelhead when tracing the first public notice of Summer Bishil’s work."
-  }
+  },
+  "withdrawn": true
  }
 ]

@@ -35,7 +35,10 @@ function personName(person) { return language === 'en' ? person.en : person.name
 function inEnglish(person) { return {title:person.titleEn,story:person.storyEn,before:person.beforeEn,breakthroughEvidence:person.evidenceEn,sourceLabels:person.sources.map(s=>s.labelEn)}; }
 function entryText(person) { return language === 'en' ? (inEnglish(person) || person) : person; }
 function ageText(age) { return localized(age+' 岁','Age '+age); }
-function recordAge(person) { return person.ageMax > person.age ? person.age+'–'+person.ageMax : String(person.age); }
+function recordAge(person) {
+  if (person.ageMax > person.age) return person.age+'–'+person.ageMax;
+  return person.confidence==='approximate' ? localized('约 ','≈')+person.age : String(person.age);
+}
 function cohortText(age) { return localized('同在 '+age+' 岁','At age '+age); }
 function peopleCount(n) { return localized(n+' 位人物',n+(n===1?' person':' people')); }
 function dateText(value) {

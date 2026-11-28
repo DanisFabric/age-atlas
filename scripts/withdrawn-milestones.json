@@ -40,5 +40,2147 @@
     "obsoleteYear": 2009,
     "reason": "首部长篇问世前，她已发表语言教学研究，且通过大学教员的公开选拔。西班牙政府公报记录了她在 2004 年获穆尔西亚大学英语语言学正式教席。她从 22 岁开始担任西语助教，但该普通教学岗位不足以确定其首项专业成就，故不采用首部小说的年龄。",
     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2004-8316"
+  },
+  {
+    "en": "Steve Wozniak",
+    "obsoleteYear": 1976,
+    "reason": "His autobiography records winning a science competition in third grade and going on to enter further projects. His age at that first competition remains uncertain.",
+    "reasonZh": "他在自传中写到，小学三年级用自制手电筒赢得第一场科学比赛，此后多次继续参展。尚缺能确定第一场比赛周岁的记录。",
+    "url": "https://pdfarchive.kunaldawn.com/archive/computer_engineering/iWoz_-_Steve_Wozniak.pdf",
+    "record": {
+      "id": "breakthrough-Q483382",
+      "qid": "Q483382",
+      "name": "史蒂夫·沃兹尼亚克",
+      "en": "Steve Wozniak",
+      "age": 25,
+      "year": 1976,
+      "title": "为爱好者设计的 Apple I 走进美国电脑商店",
+      "titleEn": "His home-built Apple I reaches computer shops across the US",
+      "url": "https://s3data.computerhistory.org/chmedu/CHM%20Exponential%20Center/Spicer_Worlds_Most_Valuable_Company.pdf"
+    }
+  },
+  {
+    "en": "Doris Lessing",
+    "obsoleteYear": 1950,
+    "reason": "Her autobiography records two short-story sales to South African magazines before her first novel. The earliest sale has yet to be dated reliably.",
+    "reasonZh": "首部长篇出版前，她已将两篇短篇卖给南非杂志。自传记载了买家，但不足以把最早的成交落到一个确切年龄。",
+    "url": "https://munin.uit.no/bitstream/handle/10037/1777/thesis.pdf?sequence=1",
+    "record": {
+      "id": "world-Q40874",
+      "qid": "Q40874",
+      "name": "多丽丝·莱辛",
+      "en": "Doris Lessing",
+      "age": 30,
+      "year": 1950,
+      "title": "《野草在歌唱》使初到伦敦的作者进入读者视野",
+      "titleEn": "The Grass Is Singing introduced her to a wide readership",
+      "url": "https://www.ascleiden.nl/news/memoriam-doris-lessing-1919-2013"
+    }
+  },
+  {
+    "en": "Kenzaburo Oe",
+    "obsoleteYear": 1957,
+    "reason": "He received two honorable mentions in the All-Japan Student Fiction Contest before his May Festival story. The first mention still needs a date.",
+    "reasonZh": "他在大学五月祭入选之前，已经两次在全日本学生小说竞赛中获得佳作。最早一次的日期待核。",
+    "url": "https://www.nobelprize.org/prizes/literature/1994/oe/article/",
+    "record": {
+      "id": "world-Q80095",
+      "qid": "Q80095",
+      "name": "大江健三郎",
+      "en": "Kenzaburo Oe",
+      "age": 22,
+      "year": 1957,
+      "title": "《奇妙的工作》登上大学报纸，获得职业评论家关注",
+      "titleEn": "A campus story drew a professional critic’s attention",
+      "url": "https://www.u-tokyo.ac.jp/focus/en/features/z1304_00285.html"
+    }
+  },
+  {
+    "en": "Peter Laird",
+    "obsoleteYear": 1984,
+    "reason": "He had newspaper, greeting-card and game illustration clients before Teenage Mutant Ninja Turtles. His first commission needs a date.",
+    "reasonZh": "与伊斯特曼出版《忍者神龟》前，他已为当地报纸、贺卡和游戏绘制商业插画。首次获委托的时间待核。",
+    "url": "https://www.tcj.com/the-kevin-eastman-interview-part-i/",
+    "record": {
+      "id": "book-Q2296116",
+      "qid": "Q2296116",
+      "name": "彼得·莱尔德",
+      "en": "Peter Laird",
+      "age": 30,
+      "year": 1984,
+      "title": "与凯文·伊斯特曼自费出版第一期《忍者神龟》",
+      "titleEn": "His self-published Teenage Mutant Ninja Turtles sold out its first printing",
+      "url": "https://fan.kevineastmanstudios.com/13160/"
+    }
+  },
+  {
+    "en": "Carmen Laforet",
+    "obsoleteYear": 1945,
+    "reason": "She wrote for a Canary Islands weekly before Nada won the Nadal Prize. The first appearance still needs a dated issue.",
+    "reasonZh": "《一无所有》获纳达尔奖之前，她已为加那利群岛的周刊写短篇。需核清最早一篇的原刊日期。",
+    "url": "https://www.bne.es/es/autores/laforet-carmen",
+    "record": {
+      "id": "book-Q269123",
+      "qid": "Q269123",
+      "name": "卡门·拉福雷特",
+      "en": "Carmen Laforet",
+      "age": 23,
+      "year": 1945,
+      "title": "《一无所有》让一位无名作者成为首届纳达尔奖得主",
+      "titleEn": "Nada won the inaugural Nadal Prize",
+      "url": "https://cultura.cervantes.es/espanya/es/CarmenLaforet%2Cundestinodeescritora/160140"
+    }
+  },
+  {
+    "en": "Émile Gaboriau",
+    "obsoleteYear": 1866,
+    "reason": "He had published stories and other works before L’Affaire Lerouge found a wide readership. His first publication needs a firmer date.",
+    "reasonZh": "《勒鲁日案件》成功前，他已发表短篇和多部作品；更早的读者与发表仍待厘清。",
+    "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_11.djvu/399",
+    "record": {
+      "id": "history-11-0399-cf0286",
+      "qid": "",
+      "name": "埃米尔·加博里奥",
+      "en": "Émile Gaboriau",
+      "age": 32,
+      "year": 1866,
+      "title": "《勒鲁日案件》在《太阳报》连载，读者反响带来新的约稿",
+      "titleEn": "L’Affaire Lerouge found its audience in Le Soleil",
+      "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_11.djvu/399"
+    }
+  },
+  {
+    "en": "Augustin Daly",
+    "obsoleteYear": 1867,
+    "reason": "He had written theatre criticism for New York newspapers and adapted plays before the production used for his former entry.",
+    "reasonZh": "著名剧作上演前，他已为纽约报纸写剧评，并有早期剧本和改编作品。",
+    "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_07.djvu/803",
+    "record": {
+      "id": "history-07-0803-32444e",
+      "qid": "",
+      "name": "奥古斯丁·戴利",
+      "en": "Augustin Daly",
+      "age": 29,
+      "year": 1867,
+      "title": "《煤气灯下》在纽约开演，成为他的第一部成功剧作",
+      "titleEn": "Under the Gaslight opened on Broadway",
+      "url": "https://en.wikisource.org/wiki/Page:EB1911_-_Volume_07.djvu/803"
+    }
+  },
+  {
+    "en": "Chen Uen",
+    "obsoleteYear": 1983,
+    "reason": "He had commissions to draw for a property developer before the comics competition. His earliest commission is not securely dated.",
+    "reasonZh": "漫画竞赛前，地产商已委托他画建筑图。现有资料不能把最早商业委托定到单一年龄。",
+    "url": "https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=4168&eid=164",
+    "record": {
+      "id": "book-Q5090916",
+      "qid": "Q5090916",
+      "name": "郑问",
+      "en": "Chen Uen",
+      "age": 24,
+      "year": 1983,
+      "title": "连环画在全台比赛入选，在台北公开展出",
+      "titleEn": "A national competition put his comics on public display",
+      "url": "https://theme.npm.edu.tw/Academic/ChineseArtDownload.ashx?bid=4168&eid=164"
+    }
+  },
+  {
+    "en": "Kathryn Stockett",
+    "obsoleteYear": 2009,
+    "reason": "Agent Susan Ramer had accepted the manuscript and sold it to a publisher before The Help reached the bestseller list.",
+    "reasonZh": "《相助》成为畅销书前，经纪人苏珊·雷默已接受手稿并把它卖给出版社。",
+    "url": "https://news.lafayette.edu/2011/08/30/susan-ramer-%E2%80%9983-is-literary-agent-who-discovered-kathryn-stockett%E2%80%99s-smash-hit-the-help/",
+    "record": {
+      "id": "world-Q240515",
+      "qid": "Q240515",
+      "name": "凯瑟琳·斯托克特",
+      "en": "Kathryn Stockett",
+      "age": 40,
+      "year": 2009,
+      "title": "处女作《相助》靠读者口碑登上畅销榜",
+      "titleEn": "The Help reached the bestseller list through word of mouth",
+      "url": "https://www.washingtonpost.com/archive/entertainment/2010/08/15/the-sweet-smell-and-fatigue-of-a-firsttime-novelists-success/7c2a02f8-bc0a-48f1-8e3b-fc36dc159471/"
+    }
+  },
+  {
+    "en": "Kevin Skinner",
+    "obsoleteYear": 2009,
+    "reason": "Before his 2009 television audition he played night engagements with his band at two named Kentucky venues. His Nashville appearances were open mics. The sources provide no date for the first booking, evidence of ticket sales or pay, or pre-show commercial release.",
+    "reasonZh": "参加2009年《美国达人秀》前，他已带着自己的乐队 Skinner and Friends 在肯塔基州的 Hill's Bar-B-Que 和 Wrangler's Campground 夜间演出。他在纳什维尔参加的是开放麦。资料未给出最早的受邀演出日期、报酬、售票或此前发行记录。35岁确是全国电视选秀的突破，地方舞台上的首次认可仍无法定年。",
+    "url": "https://www.antimusic.com/news/10/sep/01Americas_Got_Talent_Winner_Kevin_Skinner_Plans_Debut_Album.shtml",
+    "record": {
+      "id": "performer-Q1141581",
+      "qid": "Q1141581",
+      "name": "凯文·斯金纳",
+      "en": "Kevin Skinner",
+      "age": 35,
+      "year": 2009,
+      "title": "一把吉他和《If Tomorrow Never Comes》打动美国观众",
+      "titleEn": "A guitar and “If Tomorrow Never Comes” on America’s Got Talent",
+      "url": "https://momentsbymoser.blogspot.com/2010/10/interview-kevin-skinner-long-ride.html"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Bette Nesmith Graham",
+    "obsoleteYear": 1956,
+    "reason": "A bank executive commissioned window displays and an annual report before the office-fluid business. Her annual report won an award. The first commission has not been securely dated.",
+    "reasonZh": "银行公关主管曾邀她设计橱窗与年报，她以年报获奖，此外曾为广告公司写稿。1951年可证开始做自由美术，但这些委托及首次写稿的时间、顺序无法精确到所需区间。",
+    "url": "https://digital.library.unt.edu/ark:/67531/metadc1451175/m1/7/",
+    "record": {
+      "id": "enterprise-Q447773",
+      "qid": "Q447773",
+      "name": "贝蒂·内史密斯·格雷厄姆",
+      "en": "Bette Nesmith Graham",
+      "age": 31,
+      "year": 1956,
+      "title": "同楼的秘书们开始向她要修正液",
+      "titleEn": "Other secretaries began asking for her correction fluid",
+      "url": "https://www.tshaonline.org/handbook/entries/graham-bette-clair-mcmurray"
+    }
+  },
+  {
+    "en": "Sara Blakely",
+    "obsoleteYear": 2000,
+    "reason": "She sold childcare on a Florida beach by 1990 and had charged admission to a neighbourhood Halloween attraction earlier. The earliest venture still needs a date.",
+    "reasonZh": "1990年即在海滩向家长卖看护服务。更早还向街坊收万圣节鬼屋门票，收费活动的周岁无可靠资料。",
+    "url": "https://www.forbes.com/sites/clareoconnor/2012/03/07/undercover-billionaire-sara-blakely-joins-the-rich-list-thanks-to-spanx/",
+    "record": {
+      "id": "enterprise-Q782637",
+      "qid": "Q782637",
+      "name": "萨拉·布莱克利",
+      "en": "Sara Blakely",
+      "age": 28,
+      "year": 2000,
+      "title": "样品的现场试穿为 Spanx 赢得七家门店",
+      "titleEn": "A fitting-room demonstration put Spanx into seven stores",
+      "url": "https://www.invent.org/inductees/sara-blakely"
+    }
+  },
+  {
+    "en": "Dhirubhai Ambani",
+    "obsoleteYear": 1958,
+    "reason": "He sold snacks to pilgrims before moving to Aden. The sources do not narrow the first sales beyond his teenage years.",
+    "reasonZh": "去亚丁前已在吉尔纳尔山向朝圣者出售炸点心，处于少年期，但无法约束在两个周岁之内。",
+    "url": "https://www.tribuneindia.com/news/anniversary/dhirubhai-ambani-redefined-business-in-india/",
+    "record": {
+      "id": "enterprise-Q468364",
+      "qid": "Q468364",
+      "name": "德鲁拜·安巴尼",
+      "en": "Dhirubhai Ambani",
+      "age": 25,
+      "year": 1958,
+      "title": "利用在亚丁认识的客户，开始出口印度香料",
+      "titleEn": "Contacts in Aden helped him begin exporting Indian spices",
+      "url": "https://www.ril.com/sites/default/files/awards/civic_address.pdf"
+    }
+  },
+  {
+    "en": "Tao Huabi",
+    "obsoleteYear": 1989,
+    "reason": "Before opening her snack shop she made food at home and sold it near schools. Accounts place these sales after 1975 but before 1989.",
+    "reasonZh": "1989年开小吃店前就做米豆腐并背到学校出售，报道只能界定为1975年丧偶之后至1989年以前。",
+    "url": "https://news.haiwainet.cn/n/2015/0310/c3541083-28502755.html",
+    "record": {
+      "id": "enterprise-Q9046044",
+      "qid": "Q9046044",
+      "name": "陶华碧",
+      "en": "Tao Huabi",
+      "age": 41,
+      "year": 1989,
+      "title": "卖凉粉的小店有了专程来买辣酱的客人",
+      "titleEn": "Customers came to her noodle shop just for the chili sauce",
+      "url": "https://english.scio.gov.cn/m/in-depth/2023-03/09/content_85156648.htm"
+    }
+  },
+  {
+    "en": "Carl Benz",
+    "obsoleteYear": 1879,
+    "reason": "In his recollections he earned money from photography and watch repairs as a student. He also founded a workshop in 1871. The first paid work predates the 1879 engine but still lacks a reliable age.",
+    "reasonZh": "本人回忆最初的收入来自给人拍照、修表，发生在学生时代。1871年已开机械作坊，1879年自试发动机不可能是首次获得外界回应。摄影收费缺可复核的具体周岁。",
+    "url": "https://www.karlbenz.de/",
+    "record": {
+      "id": "inventor-Q40224",
+      "qid": "Q40224",
+      "name": "卡尔·本茨",
+      "en": "Carl Benz",
+      "age": 35,
+      "year": 1879,
+      "title": "除夕夜，让自己的第一台固定式发动机运转起来",
+      "titleEn": "Got his first stationary engine running on New Year’s Eve",
+      "url": "https://group.mercedes-benz.com/company/tradition/museums-historical-sites/carl-benz-workshop.html"
+    }
+  },
+  {
+    "en": "Cecil Beaton",
+    "obsoleteYear": 1924,
+    "reason": "The V&A documents newspaper publication under pseudonyms before the first photograph signed in his own name. The earliest published image is not securely dated.",
+    "reasonZh": "V&A记载亲属照片早以Crivelli等笔名在报刊社交版发表，1924年是首次以本名署名。早期刊物日期与署名顺序未落实到足以定龄。",
+    "url": "https://vanda-production-assets.s3.amazonaws.com/2022/12/01/13/36/02/55b66b40-0d2c-482a-91c0-e8b8e06494a1/Fashion%20Photography-%201910%E2%80%9345%20.pdf",
+    "record": {
+      "id": "design-Q697096",
+      "qid": "Q697096",
+      "name": "塞西尔·比顿",
+      "en": "Cecil Beaton",
+      "age": 20,
+      "year": 1924,
+      "title": "戏剧社同学的后台照第一次以他的名字登上《Vogue》",
+      "titleEn": "A backstage photograph earned his first Vogue byline",
+      "url": "https://www.npg.org.uk/assets/files/pdf/learning/Cecil_Beaton_large_Print_GuideV5.pdf"
+    }
+  },
+  {
+    "en": "Amancio Ortega",
+    "obsoleteYear": 1963,
+    "reason": "His employer at La Maja backed his proposal to make goods before his company was registered. The date of the first orders remains unclear.",
+    "reasonZh": "在公司注册前La Maja已接纳他直接用店铺面料组织加工的提议；第一批产品或为婴儿篮。暂缺店主何年首次采购的可靠资料。",
+    "url": "https://dspace.umh.es/bitstream/11000/7326/1/TFG-Ripoll%20P%C3%A9rez%2C%20Fernando.pdf",
+    "record": {
+      "id": "enterprise-Q29279",
+      "qid": "Q29279",
+      "name": "阿曼西奥·奥尔特加",
+      "en": "Amancio Ortega",
+      "age": 26,
+      "year": 1963,
+      "title": "在拉科鲁尼亚建立作坊，向店铺供应平价家居服",
+      "titleEn": "His family workshop supplied affordable dressing gowns to shops",
+      "url": "https://www.inditex.com/itxcomweb/gp/en/group/history"
+    }
+  },
+  {
+    "en": "Rosalía Mera",
+    "obsoleteYear": 1963,
+    "reason": "Local reporting traces sales of baby baskets before the better-known dressing gowns. The 1963 company registration does not date the family’s earliest customers.",
+    "reasonZh": "西班牙地方新闻追溯她和家人先做婴儿用篮，保暖晨衣是后来的热卖款。能确定1963年企业成立，不能把它用作更早第一批生意的年份。",
+    "url": "https://en.ara.cat/business/fifty-years-of-zara-the-fashion-juggernaut_130_5578215.html",
+    "record": {
+      "id": "enterprise-Q1086680",
+      "qid": "Q1086680",
+      "name": "罗萨莉娅·梅拉",
+      "en": "Rosalía Mera",
+      "age": 18,
+      "year": 1963,
+      "title": "亲手缝制后来成为 Zara 起点的第一批女式晨衣",
+      "titleEn": "She sewed the dressing gowns behind the business that became Zara",
+      "url": "https://english.elpais.com/elpais/2012/08/14/inenglish/1344945273_865076.html"
+    }
+  },
+  {
+    "en": "Mary Byrne",
+    "obsoleteYear": 2010,
+    "reason": "She had been paid to sing with her brother and had won a televised music contest and released a single in 2008 before the later TV audition.",
+    "reasonZh": "参加选秀前，她已与兄长一起受雇演唱，2008 年还赢得一场电视音乐比赛并发行单曲。",
+    "url": "https://www.irishtimes.com/life-and-style/people/there-s-something-about-maby-1.576803",
+    "record": {
+      "id": "world-Q4991622",
+      "qid": "Q4991622",
+      "name": "玛丽·伯恩",
+      "en": "Mary Byrne",
+      "age": 50,
+      "year": 2010,
+      "title": "在《X 音素》试唱，一段歌声把她带出收银台",
+      "titleEn": "Her X Factor audition took her from the checkout to a television audience",
+      "url": "https://www.irelandsown.ie/from-tesco-to-stardom-a-chat-with-mary-byrne/"
+    }
+  },
+  {
+    "en": "Just Sam",
+    "obsoleteYear": 2020,
+    "reason": "They had earned money singing on trains while in middle school and were the subject of a 2018 documentary before the television contest.",
+    "reasonZh": "参加电视选秀以前，读中学时已在地铁唱歌收取听众的打赏，并在 2018 年成为一部纪录片的主角。",
+    "url": "https://dig.abclocal.go.com/wpvi/html/tdp2020/speaker-detail11.html",
+    "record": {
+      "id": "world-Q94694222",
+      "qid": "Q94694222",
+      "name": "贾斯特·萨姆",
+      "en": "Just Sam",
+      "age": 21,
+      "year": 2020,
+      "title": "从纽约地铁卖唱走到《美国偶像》冠军",
+      "titleEn": "Went from busking on New York trains to winning American Idol",
+      "url": "https://www.deseret.com/entertainment/2020/5/18/21262450/american-idol-2020-winner-just-sam-arthur-gunn-abc-renewed-season-4-katy-perry-lionel-richie/"
+    }
+  },
+  {
+    "en": "Namkoong Min",
+    "obsoleteYear": 2005,
+    "reason": "The existing background records earlier activity: His early credits included a minor role in Bungee Jumping of Their Own in 2001 and a part in Kim Ki-duk’s Bad Guy. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他以小角色起步，曾出演 2001 年电影《爱的蹦极》，之后又参演金基德的《坏小子》。”尚未核实最初被选用的日期和情形。",
+    "url": "https://www.koreanfilm.or.kr/eng/films/index/peopleView.jsp?peopleCd=10007486",
+    "record": {
+      "id": "screen-Q412342",
+      "qid": "Q412342",
+      "name": "南宫珉",
+      "en": "Namkoong Min",
+      "age": 27,
+      "year": 2005,
+      "title": "通过家庭剧《玫瑰色人生》被观众认识",
+      "titleEn": "A recurring role in My Rosy Life",
+      "url": "https://www.koreanfilm.or.kr/eng/films/index/peopleView.jsp?peopleCd=10007486"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Olivia de Havilland",
+    "obsoleteYear": 1933,
+    "reason": "Her own oral history records a county spelling-bee runner-up finish before she acted. A city historical survey also identifies her as the first school paper’s editor at 14. The spelling award has no confirmed year.",
+    "reasonZh": "她本人明确记载，演出《爱丽丝》之前已代表学校获县级拼字比赛第二名。市政府的建筑历史档案还确认，她14岁已经担任校报创刊编辑。拼字比赛获奖年份未核准。",
+    "url": "https://saratoga.ca.us/DocumentCenter/View/872/14592-Oak-Street-PDF",
+    "record": {
+      "id": "screen-Q95068",
+      "qid": "Q95068",
+      "name": "奥利维娅·德哈维兰",
+      "en": "Olivia de Havilland",
+      "age": 16,
+      "year": 1933,
+      "title": "社区剧团的《爱丽丝》获邀外演，她受到旧金山剧评人赞赏",
+      "titleEn": "Earned a San Francisco critic’s praise as Alice in a community production",
+      "url": "https://achievement.org/achiever/olivia-de-havilland/"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Morris Chestnut",
+    "obsoleteYear": 1991,
+    "reason": "He identified a community-college play as his first acting gig, without dating it. He also recalled being recognised when Freddy’s Nightmares aired in 1990, before Boyz n the Hood.",
+    "reasonZh": "演员本人把社区学院的一出戏称为第一份表演工作，具体年份未核准。他还记得1990年《弗雷迪的恶梦》播出后，已有观众认出他，比旧档案的《街区男孩》早。",
+    "url": "https://afro.com/morris-chestnut-muses-about-life-and-his-latest-offering/",
+    "record": {
+      "id": "screen-Q472053",
+      "qid": "Q472053",
+      "name": "摩里斯·切斯塔特",
+      "en": "Morris Chestnut",
+      "age": 22,
+      "year": 1991,
+      "title": "因出演《街区男孩》初获关注",
+      "titleEn": "First public recognition for Boyz n the Hood",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386940580"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Brandon Douglas",
+    "obsoleteYear": 1988,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Not Quite Human, released in 1987. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1987 年上映的《Not Quite Human》里，演职员表就有Brandon Douglas的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367562119",
+    "record": {
+      "id": "screen-Q2153305",
+      "qid": "Q2153305",
+      "name": "Brandon Douglas",
+      "en": "Brandon Douglas",
+      "age": 19,
+      "year": 1988,
+      "title": "因出演《鹰冠庄园》初获关注",
+      "titleEn": "First public recognition for Falcon Crest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1367562119"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Killian Scott",
+    "obsoleteYear": 2010,
+    "reason": "The record documents the listed public work. Its background says: He studied English and philosophy at University College Dublin, trained at London’s Drama Centre and started out in theatre. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《爱尔兰黑帮》时受到关注。此前情况记为“他在都柏林大学学院读英语和哲学，后来去伦敦学表演，先在舞台上找工作。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369026529",
+    "record": {
+      "id": "screen-Q15242150",
+      "qid": "Q15242150",
+      "name": "基利安·斯科特",
+      "en": "Killian Scott",
+      "age": 24,
+      "year": 2010,
+      "title": "因出演《爱尔兰黑帮》初获关注",
+      "titleEn": "First public recognition for Love/Hate",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1369026529"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Marwan Kenzari",
+    "obsoleteYear": 2013,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Black Out, released in 2012. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2012 年上映的《Black Out》里，演职员表就有马尔万·肯扎里的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386729568",
+    "record": {
+      "id": "screen-Q13817318",
+      "qid": "Q13817318",
+      "name": "马尔万·肯扎里",
+      "en": "Marwan Kenzari",
+      "age": 29,
+      "year": 2013,
+      "title": "因出演《狼》初获关注",
+      "titleEn": "First public recognition for Wolf",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386729568"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Nick Nolte",
+    "obsoleteYear": 1976,
+    "reason": "He had a college football scholarship and performed in regional theatre well before the miniseries. His high-school results and the date of his initial selection need further confirmation.",
+    "reasonZh": "演员的口述访谈已确认他获得过大学橄榄球奖学金，后来又在剧团演出。高中阶段赛绩及首次奖学金的具体时间尚不足以锁定最早节点。",
+    "url": "https://freshairarchive.org/segments/nick-nolte-discusses-afterglow",
+    "record": {
+      "id": "screen-Q188018",
+      "qid": "Q188018",
+      "name": "尼克·诺尔蒂",
+      "en": "Nick Nolte",
+      "age": 34,
+      "year": 1976,
+      "title": "因出演《富人，穷人》初获关注",
+      "titleEn": "First public recognition for Rich Man, Poor Man",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388216150"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Michael Berryman",
+    "obsoleteYear": 1975,
+    "reason": "The record documents the listed public work. Its background says: Before he began working in film, he worked as a florist. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《飞越疯人院》时受到关注。此前情况记为“进入电影业之前，他是一名花店店员。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386007435",
+    "record": {
+      "id": "screen-Q561067",
+      "qid": "Q561067",
+      "name": "迈克尔·贝里曼",
+      "en": "Michael Berryman",
+      "age": 26,
+      "year": 1975,
+      "title": "因出演《飞越疯人院》初获关注",
+      "titleEn": "First public recognition for One Flew Over the Cuckoo's Nest",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386007435"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Daniel Lapaine",
+    "obsoleteYear": 1994,
+    "reason": "The record documents the listed public work. Its background says: He graduated from Australia’s National Institute of Dramatic Art in Sydney in 1992. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《穆丽尔的婚礼》时受到关注。此前情况记为“他在悉尼的澳大利亚国立戏剧艺术学院学习，1992 年毕业。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388012543",
+    "record": {
+      "id": "screen-Q369113",
+      "qid": "Q369113",
+      "name": "丹尼尔·莱派恩",
+      "en": "Daniel Lapaine",
+      "age": 23,
+      "year": 1994,
+      "title": "因出演《穆丽尔的婚礼》初获关注",
+      "titleEn": "First public recognition for Muriel's Wedding",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388012543"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Lucien Laviscount",
+    "obsoleteYear": 2007,
+    "reason": "The existing background records earlier activity: As a child, he learned to perform at Carol Godby’s Theatre Workshop in Bury, England. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“小时候，他在英国伯里的 Carol Godby 戏剧工作坊学习表演。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387300154",
+    "record": {
+      "id": "screen-Q3265596",
+      "qid": "Q3265596",
+      "name": "卢西安·拉维斯考特",
+      "en": "Lucien Laviscount",
+      "age": 14,
+      "year": 2007,
+      "title": "因出演《格兰其山》初获关注",
+      "titleEn": "First public recognition for Grange Hill",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387300154"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Amy Hathaway",
+    "obsoleteYear": 1989,
+    "reason": "The existing background records earlier activity: She had appeared in the 1988 television film Mutts. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“1988 年，她出演了电视电影《Mutts》。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371519696",
+    "record": {
+      "id": "screen-Q481860",
+      "qid": "Q481860",
+      "name": "Amy Hathaway",
+      "en": "Amy Hathaway",
+      "age": 14,
+      "year": 1989,
+      "title": "因出演《我的两个爸爸》初获关注",
+      "titleEn": "First public recognition for My Two Dads",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1371519696"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Darius Campbell Danesh",
+    "obsoleteYear": 2001,
+    "reason": "Two obituaries identify a childhood part in Scottish Opera’s The Trojans at 12. The company dates its production to 1990, the year he turned ten. A dated programme listing him remains unconfirmed.",
+    "reasonZh": "两家报纸记载他在苏格兰歌剧院的《特洛伊人》出演儿童角色，称他当时12岁。歌剧院将该剧制作列入1990年，当年他满10岁。尚未找到载有他姓名和日期的首场节目单。",
+    "url": "https://www.scottishopera.org.uk/about-us/about-scottish-opera/",
+    "record": {
+      "id": "screen-Q623933",
+      "qid": "Q623933",
+      "name": "大流士·坎贝尔·达内什",
+      "en": "Darius Campbell Danesh",
+      "age": 20,
+      "year": 2001,
+      "title": "因参加《Popstars》初获关注",
+      "titleEn": "First public recognition for Popstars",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387283373"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Zoë Tapper",
+    "obsoleteYear": 2004,
+    "reason": "The record documents the listed public work. Its background says: She trained at the Academy Drama School and the Central School of Speech and Drama in London. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《舞台丽人》时受到关注。此前情况记为“她曾在伦敦的 Academy Drama School 和中央演讲与戏剧学院学习表演。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372646053",
+    "record": {
+      "id": "screen-Q2637984",
+      "qid": "Q2637984",
+      "name": "佐伊·塔珀",
+      "en": "Zoë Tapper",
+      "age": 22,
+      "year": 2004,
+      "title": "因出演《舞台丽人》初获关注",
+      "titleEn": "First public recognition for Stage Beauty",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372646053"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Alexa Havins",
+    "obsoleteYear": 2003,
+    "reason": "The record documents the listed public work. Its background says: An acting coach encouraged her to move to New York, where she studied at the Circle in the Square Theatre School. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《我的孩子们》时受到关注。此前情况记为“在表演教练的鼓励下，她搬到纽约，在广场剧院学校学习。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383117577",
+    "record": {
+      "id": "screen-Q510546",
+      "qid": "Q510546",
+      "name": "亚历克莎·哈文斯",
+      "en": "Alexa Havins",
+      "age": 22,
+      "year": 2003,
+      "title": "因出演《我的孩子们》初获关注",
+      "titleEn": "First public recognition for All My Children",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383117577"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Kalomira",
+    "obsoleteYear": 2004,
+    "reason": "The record documents the listed public work. Its background says: She played viola in the school orchestra and completed a semester as a music student at Adelphi University. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《Fame Story》时受到关注。此前情况记为“她曾在学校乐团演奏中提琴，并在纽约的阿德尔菲大学读了一学期音乐。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371033142",
+    "record": {
+      "id": "screen-Q229465",
+      "qid": "Q229465",
+      "name": "卡罗米拉",
+      "en": "Kalomira",
+      "age": 18,
+      "year": 2004,
+      "title": "因参加《Fame Story》初获关注",
+      "titleEn": "First public recognition for Fame Story",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1371033142"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Émilie Dequenne",
+    "obsoleteYear": 1999,
+    "reason": "The record documents the listed public work. Its background says: At twelve, she joined the Académie de Musique et des Arts de la Parole in Saint-Ghislain, Belgium. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《罗塞塔》时受到关注。此前情况记为“她十二岁就读于比利时圣吉兰的音乐与语言艺术学院，在当地学习表演。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381936391",
+    "record": {
+      "id": "screen-Q259968",
+      "qid": "Q259968",
+      "name": "爱蜜丽·德奎恩",
+      "en": "Émilie Dequenne",
+      "age": 17,
+      "year": 1999,
+      "title": "因出演《罗塞塔》初获关注",
+      "titleEn": "First public recognition for Rosetta",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381936391"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Rupert Friend",
+    "obsoleteYear": 2004,
+    "reason": "The existing background records earlier activity: In his third year at drama school he played small parts in The Laramie Project, where a casting director spotted him. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“戏剧学校三年级时，他在《拉勒米计划》里演过几个小角色，一位选角导演由此注意到他。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386743990",
+    "record": {
+      "id": "screen-Q314659",
+      "qid": "Q314659",
+      "name": "鲁珀特·弗兰德",
+      "en": "Rupert Friend",
+      "age": 22,
+      "year": 2004,
+      "title": "因出演《浪荡子》初获关注",
+      "titleEn": "First public recognition for The Libertine",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386743990"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Zhang Jingchu",
+    "obsoleteYear": 2005,
+    "reason": "The record documents the listed public work. Its background says: She studied directing at the Central Academy of Drama in Beijing. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《孔雀》时受到关注。此前情况记为“她在北京中央戏剧学院读的是导演专业。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372856737",
+    "record": {
+      "id": "screen-Q470244",
+      "qid": "Q470244",
+      "name": "张静初",
+      "en": "Zhang Jingchu",
+      "age": 24,
+      "year": 2005,
+      "title": "因出演《孔雀》初获关注",
+      "titleEn": "First public recognition for Peacock",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372856737"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Nawazuddin Siddiqui",
+    "obsoleteYear": 2004,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of The Bypass, released in 2003. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2003 年上映的《The Bypass》里，演职员表就有纳瓦祖丁·席迪圭的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388146149",
+    "record": {
+      "id": "screen-Q2995800",
+      "qid": "Q2995800",
+      "name": "纳瓦祖丁·席迪圭",
+      "en": "Nawazuddin Siddiqui",
+      "age": 29,
+      "year": 2004,
+      "title": "因出演《黑色星期五》初获关注",
+      "titleEn": "First public recognition for Black Friday",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388146149"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Dakota Fanning",
+    "obsoleteYear": 2001,
+    "reason": "The existing background records earlier activity: At five she performed in plays in Woodstock, Georgia. One early professional job was a television commercial for Tide. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她五岁时在佐治亚州参加儿童剧演出，之后接拍一则洗衣液电视广告。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388117076",
+    "record": {
+      "id": "screen-Q115541",
+      "qid": "Q115541",
+      "name": "达科塔·范宁",
+      "en": "Dakota Fanning",
+      "age": 7,
+      "year": 2001,
+      "title": "因出演《我是山姆》初获关注",
+      "titleEn": "First public recognition for I Am Sam",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388117076"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Jack O'Connell",
+    "obsoleteYear": 2009,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Eden Lake, released in 2008. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2008 年上映的《Eden Lake》里，演职员表就有杰克·奥康奈尔的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383127485",
+    "record": {
+      "id": "screen-Q348066",
+      "qid": "Q348066",
+      "name": "杰克·奥康奈尔",
+      "en": "Jack O'Connell",
+      "age": 18,
+      "year": 2009,
+      "title": "因出演《皮囊》初获关注",
+      "titleEn": "First public recognition for Skins",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383127485"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Beanie Feldstein",
+    "obsoleteYear": 2016,
+    "reason": "The existing background records earlier activity: An early television job was an appearance in the ABC sitcom My Wife and Kids in 2002. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2002 年，她曾在情景喜剧《我的太太和孩子》中演出。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388522690",
+    "record": {
+      "id": "screen-Q20973709",
+      "qid": "Q20973709",
+      "name": "比妮·费尔德斯坦",
+      "en": "Beanie Feldstein",
+      "age": 22,
+      "year": 2016,
+      "title": "因出演《邻居大战2》初获关注",
+      "titleEn": "First public recognition for Neighbors 2: Sorority Rising",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388522690"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Jacob Tremblay",
+    "obsoleteYear": 2015,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of The Smurfs 2, released in 2013. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2013 年上映的《The Smurfs 2》里，演职员表就有雅各布·特伦布莱的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387962996",
+    "record": {
+      "id": "screen-Q20965633",
+      "qid": "Q20965633",
+      "name": "雅各布·特伦布莱",
+      "en": "Jacob Tremblay",
+      "age": 8,
+      "year": 2015,
+      "title": "因出演《房间》初获关注",
+      "titleEn": "First public recognition for Room",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387962996"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Ahn Jae-hong",
+    "obsoleteYear": 2013,
+    "reason": "The existing background records earlier activity: He had previously played a student in Hong Sang-soo’s film The Day He Arrives. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“此前他在洪常秀执导的电影《北村方向》里扮演一名学生。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382654308",
+    "record": {
+      "id": "screen-Q18328857",
+      "qid": "Q18328857",
+      "name": "安宰弘",
+      "en": "Ahn Jae-hong",
+      "age": 26,
+      "year": 2013,
+      "title": "因出演《藤球王》初获关注",
+      "titleEn": "First public recognition for The King of Jokgu",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382654308"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Claire Danes",
+    "obsoleteYear": 1994,
+    "reason": "The existing background records earlier activity: She performed in children’s stage productions in New York and choreographed one of her own dances. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她在纽约参加过儿童舞台演出，还给自己的舞蹈编过舞。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388025636",
+    "record": {
+      "id": "screen-Q867813",
+      "qid": "Q867813",
+      "name": "克莱尔·丹尼斯",
+      "en": "Claire Danes",
+      "age": 14,
+      "year": 1994,
+      "title": "因出演《我所谓的生活》初获关注",
+      "titleEn": "First public recognition for My So-Called Life",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388025636"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Erica Leerhsen",
+    "obsoleteYear": 2000,
+    "reason": "The record documents the listed public work. Its background says: She studied at Boston University’s College of Fine Arts. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《女巫布莱尔2》时受到关注。此前情况记为“她在波士顿大学艺术学院学习表演。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382975175",
+    "record": {
+      "id": "screen-Q263149",
+      "qid": "Q263149",
+      "name": "埃丽卡·李尔森",
+      "en": "Erica Leerhsen",
+      "age": 23,
+      "year": 2000,
+      "title": "因出演《女巫布莱尔2》初获关注",
+      "titleEn": "First public recognition for Book of Shadows: Blair Witch 2",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382975175"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Song Kang-ho",
+    "obsoleteYear": 1997,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of The Day a Pig Fell into the Well, released in 1996. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1996 年上映的《猪堕井的那天》里，演职员表就有宋康昊的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388071576",
+    "record": {
+      "id": "screen-Q484400",
+      "qid": "Q484400",
+      "name": "宋康昊",
+      "en": "Song Kang-ho",
+      "age": 29,
+      "year": 1997,
+      "title": "因出演《黑帮3号》初获关注",
+      "titleEn": "First public recognition for No. 3",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388071576"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Shin Ha-kyun",
+    "obsoleteYear": 2000,
+    "reason": "The existing background records earlier activity: He trained for the stage at the Seoul Institute of the Arts and performed in plays by Jang Jin. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他曾在首尔艺术大学学习舞台表演，随后参加了张镇的多部话剧。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386040406",
+    "record": {
+      "id": "screen-Q490635",
+      "qid": "Q490635",
+      "name": "申河均",
+      "en": "Shin Ha-kyun",
+      "age": 25,
+      "year": 2000,
+      "title": "因出演《共同警备区》初获关注",
+      "titleEn": "First public recognition for Joint Security Area",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386040406"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Han Chae-young",
+    "obsoleteYear": 2000,
+    "reason": "The record documents the listed public work. Its background says: She grew up near Chicago and attended Glenbrook South High School before beginning her career in South Korea. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《蓝色生死恋》时受到关注。此前情况记为“她在美国芝加哥郊区长大，曾在当地的 Glenbrook South High School 上学。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383779460",
+    "record": {
+      "id": "screen-Q490365",
+      "qid": "Q490365",
+      "name": "韩彩英",
+      "en": "Han Chae-young",
+      "age": 19,
+      "year": 2000,
+      "title": "因出演《蓝色生死恋》初获关注",
+      "titleEn": "First public recognition for Autumn in My Heart",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383779460"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Robert Pattinson",
+    "obsoleteYear": 2005,
+    "reason": "The existing background records earlier activity: He played in Our Town with a local amateur theatre group in Barnes, London, and appeared in the television film Ring of the Nibelungs. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他在伦敦巴恩斯的一个业余剧团演过《我们的小镇》，之后出演电视电影《尼伯龙根的指环》。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388481918",
+    "record": {
+      "id": "screen-Q36767",
+      "qid": "Q36767",
+      "name": "罗伯特·帕廷森",
+      "en": "Robert Pattinson",
+      "age": 19,
+      "year": 2005,
+      "title": "因出演《哈利·波特与火焰杯》初获关注",
+      "titleEn": "First public recognition for Harry Potter and the Goblet of Fire",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388481918"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Sarah Snook",
+    "obsoleteYear": 2010,
+    "reason": "The existing background records earlier activity: Her first paid job was playing a fairy at children’s birthday parties. She graduated from Australia’s National Institute of Dramatic Art in 2008. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她第一份有薪工作是在儿童生日会上扮演仙女，2008 年才从悉尼的国立戏剧艺术学院毕业。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388219330",
+    "record": {
+      "id": "screen-Q7422787",
+      "qid": "Q7422787",
+      "name": "莎拉·史努克",
+      "en": "Sarah Snook",
+      "age": 22,
+      "year": 2010,
+      "title": "因出演《战争姐妹》初获关注",
+      "titleEn": "First public recognition for Sisters of War",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388219330"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "John Boyega",
+    "obsoleteYear": 2011,
+    "reason": "The existing background records earlier activity: He grew up in Peckham, London, and took part in school productions at Westminster City School. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他在伦敦佩卡姆长大，在威斯敏斯特城市学校参加过多部校园剧。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387293921",
+    "record": {
+      "id": "screen-Q1699385",
+      "qid": "Q1699385",
+      "name": "约翰·波义加",
+      "en": "John Boyega",
+      "age": 18,
+      "year": 2011,
+      "title": "因出演《街区大作战》初获关注",
+      "titleEn": "First public recognition for Attack the Block",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387293921"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Juliette Binoche",
+    "obsoleteYear": 1985,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Liberty Belle, released in 1983. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1983 年上映的《Liberty Belle》里，演职员表就有朱丽叶·比诺什的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388405251",
+    "record": {
+      "id": "screen-Q106275",
+      "qid": "Q106275",
+      "name": "朱丽叶·比诺什",
+      "en": "Juliette Binoche",
+      "age": 20,
+      "year": 1985,
+      "title": "因出演《万福玛丽》初获关注",
+      "titleEn": "First public recognition for Hail Mary",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388405251"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "David Hasselhoff",
+    "obsoleteYear": 1975,
+    "reason": "The existing background records earlier activity: He appeared in a stage production of Peter Pan at seven and grew up wanting to work on Broadway. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他七岁时参加过《彼得·潘》的舞台演出，从小想去百老汇工作。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387508694",
+    "record": {
+      "id": "screen-Q201927",
+      "qid": "Q201927",
+      "name": "大卫·哈塞尔霍夫",
+      "en": "David Hasselhoff",
+      "age": 22,
+      "year": 1975,
+      "title": "因出演《年轻和骚动不安的一族》初获关注",
+      "titleEn": "First public recognition for The Young and the Restless",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387508694"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Nathan Fillion",
+    "obsoleteYear": 1994,
+    "reason": "The record documents the listed public work. Its background says: He attended the University of Alberta in Canada and left before completing a degree. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《只此一生》时受到关注。此前情况记为“他曾就读于加拿大阿尔伯塔大学，在毕业前离校。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387340565",
+    "record": {
+      "id": "screen-Q342549",
+      "qid": "Q342549",
+      "name": "内森·菲利安",
+      "en": "Nathan Fillion",
+      "age": 22,
+      "year": 1994,
+      "title": "因出演《只此一生》初获关注",
+      "titleEn": "First public recognition for One Life to Live",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387340565"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Mark Ruffalo",
+    "obsoleteYear": 1996,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of There Goes My Baby, released in 1994. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1994 年上映的《There Goes My Baby》里，演职员表就有马克·鲁弗洛的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388360428",
+    "record": {
+      "id": "screen-Q41422",
+      "qid": "Q41422",
+      "name": "马克·鲁弗洛",
+      "en": "Mark Ruffalo",
+      "age": 28,
+      "year": 1996,
+      "title": "因出演《我们的青春》初获关注",
+      "titleEn": "First public recognition for This Is Our Youth",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388360428"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Park Hoon",
+    "obsoleteYear": 2016,
+    "reason": "The existing background records earlier activity: He had a minor television part in Oh My Ghost in 2015. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2015 年，他还在《哦我的鬼神大人》中出演一个小角色。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388293121",
+    "record": {
+      "id": "screen-Q24000700",
+      "qid": "Q24000700",
+      "name": "朴勋",
+      "en": "Park Hoon",
+      "age": 34,
+      "year": 2016,
+      "title": "因出演《太阳的后裔》初获关注",
+      "titleEn": "First public recognition for Descendants of the Sun",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388293121"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Lee Do-hyun",
+    "obsoleteYear": 2019,
+    "reason": "The existing background records earlier activity: His acting debut came in Prison Playbook in 2017 as the younger version of Jung Kyung-ho’s character. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他从 2017 年的《机智牢房生活》起步，饰演郑敬淏角色的少年时期。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387721003",
+    "record": {
+      "id": "screen-Q66737132",
+      "qid": "Q66737132",
+      "name": "李到晛",
+      "en": "Lee Do-hyun",
+      "age": 23,
+      "year": 2019,
+      "title": "因出演《德鲁纳酒店》初获关注",
+      "titleEn": "First public recognition for Hotel del Luna",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387721003"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Kim Young-dae",
+    "obsoleteYear": 2019,
+    "reason": "The existing background records earlier activity: He started out in the 2017 web drama Secret Crushes: Special Edition. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2017 年，他出演了网剧《单恋原声带特别篇》（Secret Crushes: Special Edition）。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382408272",
+    "record": {
+      "id": "screen-Q59378341",
+      "qid": "Q59378341",
+      "name": "金永大",
+      "en": "Kim Young-dae",
+      "age": 22,
+      "year": 2019,
+      "title": "因出演《偶然发现的一天》初获关注",
+      "titleEn": "First public recognition for Extraordinary You",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382408272"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Brad Pitt",
+    "obsoleteYear": 1991,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of A Stoning in Fulham County, released in 1988. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1988 年上映的《A Stoning in Fulham County》里，演职员表就有布拉德·皮特的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388419675",
+    "record": {
+      "id": "screen-Q35332",
+      "qid": "Q35332",
+      "name": "布拉德·皮特",
+      "en": "Brad Pitt",
+      "age": 27,
+      "year": 1991,
+      "title": "因出演《末路狂花》初获关注",
+      "titleEn": "First public recognition for Thelma & Louise",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388419675"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Choi Min-sik",
+    "obsoleteYear": 1994,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Our Twisted Hero, released in 1992. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1992 年上映的《我们被扭曲的英雄》里，演职员表就有崔岷植的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386162119",
+    "record": {
+      "id": "screen-Q484575",
+      "qid": "Q484575",
+      "name": "崔岷植",
+      "en": "Choi Min-sik",
+      "age": 31,
+      "year": 1994,
+      "title": "因出演《汉城之月》初获关注",
+      "titleEn": "First public recognition for The Moon of Seoul",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386162119"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Choi Woo-shik",
+    "obsoleteYear": 2014,
+    "reason": "The existing background records earlier activity: He began acting in the 2011 television period drama The Duo. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他在 2011 年的古装剧《伙伴》中开始了演艺生涯。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384275292",
+    "record": {
+      "id": "screen-Q492701",
+      "qid": "Q492701",
+      "name": "崔宇植",
+      "en": "Choi Woo-shik",
+      "age": 23,
+      "year": 2014,
+      "title": "因出演《巨人》初获关注",
+      "titleEn": "First public recognition for Set Me Free",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384275292"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Weronika Rosati",
+    "obsoleteYear": 2002,
+    "reason": "The existing background records earlier activity: She played Niki in the Polish series Klasa na obcasach in 2000 and went on to take guest parts on television. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2000 年，她在波兰电视剧《Klasa na obcasach》中扮演 Niki，此后接过一些客串角色。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368378606",
+    "record": {
+      "id": "screen-Q2789894",
+      "qid": "Q2789894",
+      "name": "维罗妮卡·罗萨蒂",
+      "en": "Weronika Rosati",
+      "age": 17,
+      "year": 2002,
+      "title": "因出演《M jak miłość》初获关注",
+      "titleEn": "First public recognition for L for Love",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1368378606"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Jung Hae-in",
+    "obsoleteYear": 2017,
+    "reason": "The existing background records earlier activity: He first tried acting in a college musical and decided to pursue it professionally during military service. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他最初在大学音乐剧中尝试演戏，服兵役时才下定决心当演员。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383784547",
+    "record": {
+      "id": "screen-Q17504174",
+      "qid": "Q17504174",
+      "name": "丁海寅",
+      "en": "Jung Hae-in",
+      "age": 28,
+      "year": 2017,
+      "title": "因出演《当你沉睡时》初获关注",
+      "titleEn": "First public recognition for While You Were Sleeping",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383784547"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Park Shin-hye",
+    "obsoleteYear": 2003,
+    "reason": "The existing background records earlier activity: She auditioned for a Lee Seung-hwan music video in 2001 and trained in singing, dance and acting at his agency. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2001 年，她参加了歌手李承焕的音乐录像试镜，后来在他的经纪公司学习歌舞和表演。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388149989",
+    "record": {
+      "id": "screen-Q497785",
+      "qid": "Q497785",
+      "name": "朴信惠",
+      "en": "Park Shin-hye",
+      "age": 12,
+      "year": 2003,
+      "title": "因出演《天国的阶梯》初获关注",
+      "titleEn": "First public recognition for Stairway to Heaven",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388149989"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Ahn Eun-jin",
+    "obsoleteYear": 2020,
+    "reason": "The existing background records earlier activity: She started out in musical theatre while at college, appearing in the 2012 production of The Sorrows of Young Werther. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她从音乐剧舞台起步，大学期间出演了 2012 年的《少年维特的烦恼》。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385257237",
+    "record": {
+      "id": "screen-Q80563990",
+      "qid": "Q80563990",
+      "name": "安恩珍",
+      "en": "Ahn Eun-jin",
+      "age": 28,
+      "year": 2020,
+      "title": "因出演《机智医生生活》初获关注",
+      "titleEn": "First public recognition for Hospital Playlist",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385257237"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Zhang Zifeng",
+    "obsoleteYear": 2010,
+    "reason": "The existing background records earlier activity: At about five she moved to Beijing with her mother to make commercials. She later played Xiao Niuzi in the television drama Dragon Beard Ditch. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“五岁左右，她和母亲赴北京拍广告，后来在电视剧《龙须沟》中饰演小妞子。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381154733",
+    "record": {
+      "id": "screen-Q9085587",
+      "qid": "Q9085587",
+      "name": "张子枫",
+      "en": "Zhang Zifeng",
+      "age": 8,
+      "year": 2010,
+      "title": "因出演《唐山大地震》初获关注",
+      "titleEn": "First public recognition for Aftershock",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381154733"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Pansa Vosbein",
+    "obsoleteYear": 2021,
+    "reason": "The existing background records earlier activity: She worked as a commercial model while studying and appeared in a music video before her television breakthrough. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“学生时期她接过广告模特工作，之后还出演过一支音乐录像。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388026115",
+    "record": {
+      "id": "screen-Q113510433",
+      "qid": "Q113510433",
+      "name": "潘萨·沃斯毕恩",
+      "en": "Pansa Vosbein",
+      "age": 24,
+      "year": 2021,
+      "title": "因出演《两小无拆》初获关注",
+      "titleEn": "First public recognition for Bad Buddy",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388026115"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Chase Infiniti",
+    "obsoleteYear": 2024,
+    "reason": "The record documents the listed public work. Its background says: She first auditioned for a school musical when she was ten. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《无罪的罪人》时受到关注。此前情况记为“她十岁第一次参加校园音乐剧试镜。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381301099",
+    "record": {
+      "id": "screen-Q125156936",
+      "qid": "Q125156936",
+      "name": "雀丝·茵菲妮蒂",
+      "en": "Chase Infiniti",
+      "age": 23,
+      "year": 2024,
+      "title": "因出演《无罪的罪人》初获关注",
+      "titleEn": "First public recognition for Presumed Innocent",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381301099"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Andy Garcia",
+    "obsoleteYear": 1987,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of 8 Million Ways to Die, released in 1986. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1986 年上映的《8 Million Ways to Die》里，演职员表就有安迪·加西亚的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387860504",
+    "record": {
+      "id": "screen-Q189415",
+      "qid": "Q189415",
+      "name": "安迪·加西亚",
+      "en": "Andy Garcia",
+      "age": 30,
+      "year": 1987,
+      "title": "因出演《铁面无私》初获关注",
+      "titleEn": "First public recognition for The Untouchables",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387860504"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Michael Rooker",
+    "obsoleteYear": 1986,
+    "reason": "The record documents the listed public work. Its background says: He grew up in Chicago and studied at the Goodman School of Drama at DePaul University. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《杀手的肖像》时受到关注。此前情况记为“他在芝加哥长大，在德保罗大学古德曼戏剧学院学习表演。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381695749",
+    "record": {
+      "id": "screen-Q525065",
+      "qid": "Q525065",
+      "name": "迈克尔·鲁克",
+      "en": "Michael Rooker",
+      "age": 30,
+      "year": 1986,
+      "title": "因出演《杀手的肖像》初获关注",
+      "titleEn": "First public recognition for Henry: Portrait of a Serial Killer",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1381695749"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Ben Mendelsohn",
+    "obsoleteYear": 1987,
+    "reason": "The existing background records earlier activity: He had acted on Australian television, including in The Henderson Kids, before this film. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“在这部电影之前，他演过几部澳大利亚电视剧，包括《亨德森家的孩子》。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387997213",
+    "record": {
+      "id": "screen-Q816565",
+      "qid": "Q816565",
+      "name": "本·门德尔森",
+      "en": "Ben Mendelsohn",
+      "age": 17,
+      "year": 1987,
+      "title": "因出演《青春年少时》初获关注",
+      "titleEn": "First public recognition for The Year My Voice Broke",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387997213"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Joko Anwar",
+    "obsoleteYear": 2003,
+    "reason": "The record documents the listed public work. Its background says: An interview he conducted for The Jakarta Post led director Nia Dinata to invite him to co-write a screenplay. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参与编写《Arisan!》时受到关注。此前情况记为“他为《雅加达邮报》采访导演妮娅·迪纳塔时，才得到和她一起写剧本的机会。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387444433",
+    "record": {
+      "id": "screen-Q11036795",
+      "qid": "Q11036795",
+      "name": "乔可·安华",
+      "en": "Joko Anwar",
+      "age": 26,
+      "year": 2003,
+      "title": "因参与编写《Arisan!》初获关注",
+      "titleEn": "First public recognition for Arisan!",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387444433"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Alfred Molina",
+    "obsoleteYear": 1980,
+    "reason": "The existing background records earlier activity: He trained at the Guildhall School of Music and Drama and auditioned successfully for Britain’s National Youth Theatre. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他曾在市政厅音乐及戏剧学院学习，也通过试镜加入了英国国家青年剧院。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388359897",
+    "record": {
+      "id": "screen-Q296028",
+      "qid": "Q296028",
+      "name": "阿尔弗雷德·莫里纳",
+      "en": "Alfred Molina",
+      "age": 26,
+      "year": 1980,
+      "title": "因出演《俄克拉荷马！》初获关注",
+      "titleEn": "First public recognition for Oklahoma!",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388359897"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Chloe Rose",
+    "obsoleteYear": 2011,
+    "reason": "The record documents the listed public work. Its background says: She attended the Etobicoke School of the Arts in Toronto. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《迪格拉丝中学》时受到关注。此前情况记为“她曾在多伦多的怡陶碧谷艺术学校就读。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386719838",
+    "record": {
+      "id": "screen-Q19663300",
+      "qid": "Q19663300",
+      "name": "Chloe Rose",
+      "en": "Chloe Rose",
+      "age": 16,
+      "year": 2011,
+      "title": "因出演《迪格拉丝中学》初获关注",
+      "titleEn": "First public recognition for Degrassi: The Next Generation",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386719838"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Christopher Eccleston",
+    "obsoleteYear": 1991,
+    "reason": "The record documents the listed public work. Its background says: For three years after drama school he struggled to find acting work and took jobs in supermarkets and on building sites. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《让他一命》时受到关注。此前情况记为“从戏剧学院毕业后的三年里，他很难找到表演工作，曾去超市和建筑工地打工。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387282113",
+    "record": {
+      "id": "screen-Q312380",
+      "qid": "Q312380",
+      "name": "克里斯托弗·艾克斯顿",
+      "en": "Christopher Eccleston",
+      "age": 26,
+      "year": 1991,
+      "title": "因出演《让他一命》初获关注",
+      "titleEn": "First public recognition for Let Him Have It",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387282113"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Ralph Meeker",
+    "obsoleteYear": 1948,
+    "reason": "The record documents the listed public work. Its background says: He graduated from Northwestern University in 1942 with a major in music. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《罗伯茨先生》时受到关注。此前情况记为“他在西北大学主修音乐，1942 年毕业。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384554528",
+    "record": {
+      "id": "screen-Q1370520",
+      "qid": "Q1370520",
+      "name": "雷夫·米克尔",
+      "en": "Ralph Meeker",
+      "age": 27,
+      "year": 1948,
+      "title": "因出演《罗伯茨先生》初获关注",
+      "titleEn": "First public recognition for Mister Roberts",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384554528"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Sota Fukushi",
+    "obsoleteYear": 2011,
+    "reason": "The existing background records earlier activity: Earlier that year he had made his acting debut in the January television drama Misaki Number One!!. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“同年 1 月，他刚在电视剧《美咲第一名》中出道。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384830268",
+    "record": {
+      "id": "screen-Q6120300",
+      "qid": "Q6120300",
+      "name": "大众苍汰",
+      "en": "Sota Fukushi",
+      "age": 17,
+      "year": 2011,
+      "title": "因出演《假面骑士Fourze》初获关注",
+      "titleEn": "First public recognition for Kamen Rider Fourze",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384830268"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Amwin",
+    "obsoleteYear": 2015,
+    "reason": "The record documents the listed public work. Its background says: She grew up south of Gothenburg and originally planned to become a lawyer before auditioning for the singing competition. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《瑞典偶像》时受到关注。此前情况记为“她在瑞典哥德堡以南长大，原本打算成为律师，后来参加了歌唱节目海选。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379868945",
+    "record": {
+      "id": "screen-Q56299410",
+      "qid": "Q56299410",
+      "name": "Amwin",
+      "en": "Amwin",
+      "age": 18,
+      "year": 2015,
+      "title": "因参加《瑞典偶像》初获关注",
+      "titleEn": "First public recognition for Swedish Idol",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1379868945"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Shannon Noll",
+    "obsoleteYear": 2003,
+    "reason": "The record documents the listed public work. Its background says: He grew up on the family farm in rural Australia, worked shearing sheep and played in a band with his brothers. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《澳洲偶像》时受到关注。此前情况记为“他在澳大利亚乡村的家庭农场长大，做过剪羊毛的工作，还和兄弟组过乐队。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388160172",
+    "record": {
+      "id": "screen-Q7488920",
+      "qid": "Q7488920",
+      "name": "Shannon Noll",
+      "en": "Shannon Noll",
+      "age": 27,
+      "year": 2003,
+      "title": "因参加《澳洲偶像》初获关注",
+      "titleEn": "First public recognition for Australian Idol",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388160172"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Courtney Act",
+    "obsoleteYear": 2003,
+    "reason": "The existing background records earlier activity: She began performing drag in Sydney in 2002, before entering the singing competition. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“参加歌唱节目前，她已于 2002 年在悉尼开始表演变装秀。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388011043",
+    "record": {
+      "id": "screen-Q5178572",
+      "qid": "Q5178572",
+      "name": "考特妮·埃克特",
+      "en": "Courtney Act",
+      "age": 20,
+      "year": 2003,
+      "title": "因参加《澳洲偶像》初获关注",
+      "titleEn": "First public recognition for Australian Idol",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388011043"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Faysal Quraishi",
+    "obsoleteYear": 1999,
+    "reason": "The existing background records earlier activity: As a child he appeared in the Pakistan Television productions Emergency Ward and Andhera Ujala. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“他小时候在巴基斯坦国家电视台的《Emergency Ward》和《Andhera Ujala》中演出过。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386299544",
+    "record": {
+      "id": "screen-Q5431071",
+      "qid": "Q5431071",
+      "name": "Faysal Qureshi",
+      "en": "Faysal Quraishi",
+      "age": 25,
+      "year": 1999,
+      "title": "因出演《Boota from Toba Tek Singh》初获关注",
+      "titleEn": "First public recognition for Boota from Toba Tek Singh",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1386299544"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Pratyusha Banerjee",
+    "obsoleteYear": 2010,
+    "reason": "The existing background records earlier activity: She had previously played a supporting role in the television series Rakt Sambandh. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她此前在电视剧《Rakt Sambandh》中出演过配角。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380036379",
+    "record": {
+      "id": "screen-Q2003575",
+      "qid": "Q2003575",
+      "name": "Pratyusha Banerjee",
+      "en": "Pratyusha Banerjee",
+      "age": 18,
+      "year": 2010,
+      "title": "因出演《Balika Vadhu》初获关注",
+      "titleEn": "First public recognition for Balika Vadhu",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1380036379"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "A. Hamid Arief",
+    "obsoleteYear": 1953,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Bermain dengan Api, released in 1952. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 1952 年上映的《Bermain dengan Api》里，演职员表就有A. Hamid Arief的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1327185420",
+    "record": {
+      "id": "screen-Q12470448",
+      "qid": "Q12470448",
+      "name": "A. Hamid Arief",
+      "en": "A. Hamid Arief",
+      "age": 28,
+      "year": 1953,
+      "title": "因出演《Pangeran Hamid》初获关注",
+      "titleEn": "First public recognition for Pangeran Hamid",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1327185420"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Juri Ueno",
+    "obsoleteYear": 2004,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Josee, the Tiger and the Fish, released in 2003. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2003 年上映的《Josee, the Tiger and the Fish》里，演职员表就有上野树里的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371039259",
+    "record": {
+      "id": "screen-Q1192037",
+      "qid": "Q1192037",
+      "name": "上野树里",
+      "en": "Juri Ueno",
+      "age": 17,
+      "year": 2004,
+      "title": "因出演《摇摆少女》初获关注",
+      "titleEn": "First public recognition for Swing Girls",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1371039259"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Lee Jae-in",
+    "obsoleteYear": 2019,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Our Body, released in 2018. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2018 年上映的《Our Body》里，演职员表就有李在仁的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382323491",
+    "record": {
+      "id": "screen-Q56660307",
+      "qid": "Q56660307",
+      "name": "李在仁",
+      "en": "Lee Jae-in",
+      "age": 14,
+      "year": 2019,
+      "title": "因出演《娑婆诃》初获关注",
+      "titleEn": "First public recognition for Svaha: The Sixth Finger",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1382323491"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Jeon Chae-eun",
+    "obsoleteYear": 2021,
+    "reason": "The existing background records earlier activity: While she was in elementary school, a local theatre troupe cast her as Anne in a musical adaptation of Anne of Green Gables. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“上小学时，当地剧团选中她，在音乐剧《绿山墙的安妮》里扮演安妮。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1293471818",
+    "record": {
+      "id": "screen-Q109457297",
+      "qid": "Q109457297",
+      "name": "全蔡訚",
+      "en": "Jeon Chae-eun",
+      "age": 15,
+      "year": 2021,
+      "title": "因出演《恶魔法官》初获关注",
+      "titleEn": "First public recognition for The Devil Judge",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1293471818"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Hope Ikpoku Jnr",
+    "obsoleteYear": 2019,
+    "reason": "The record documents the listed public work. Its background says: He grew up in Hackney, London, and auditioned for his first screen role at sixteen after joining an agency. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《上层男孩》时受到关注。此前情况记为“他在伦敦哈克尼长大，加入表演经纪公司后，十六岁便去为这个角色试镜。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374269036",
+    "record": {
+      "id": "screen-Q111961546",
+      "qid": "Q111961546",
+      "name": "霍普·伊克波库·Jnr",
+      "en": "Hope Ikpoku Jnr",
+      "age": 17,
+      "year": 2019,
+      "title": "因出演《上层男孩》初获关注",
+      "titleEn": "First public recognition for Top Boy",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1374269036"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Stacy Clausen",
+    "obsoleteYear": 2023,
+    "reason": "The record documents the listed public work. Its background says: He took after-school performing arts classes throughout primary school and began training at Screen Actors Australia in 2019. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《疯狂游乐园》时受到关注。此前情况记为“他在小学时就参加课后表演班，2019 年开始在澳大利亚一家影视表演学校受训。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383070399",
+    "record": {
+      "id": "screen-Q139575185",
+      "qid": "Q139575185",
+      "name": "Stacy Clausen",
+      "en": "Stacy Clausen",
+      "age": 17,
+      "year": 2023,
+      "title": "因出演《疯狂游乐园》初获关注",
+      "titleEn": "First public recognition for Crazy Fun Park",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383070399"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "May Chan",
+    "obsoleteYear": 2013,
+    "reason": "The existing background records earlier activity: She had a small role in the 2009 film Short of Love, where she met Wong Cho-lam. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“2009 年，她在电影《矮仔多情》中出演小角色，当时结识了王祖蓝。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384414052",
+    "record": {
+      "id": "screen-Q8262242",
+      "qid": "Q8262242",
+      "name": "陈嘉佳",
+      "en": "May Chan",
+      "age": 27,
+      "year": 2013,
+      "title": "因出演《老表，你好嘢！》初获关注",
+      "titleEn": "First public recognition for \"Inbound Troubles 老表，你好嘢！\"",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384414052"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Morgan Wallen",
+    "obsoleteYear": 2014,
+    "reason": "The record documents the listed public work. Its background says: After playing baseball as a teenager, he turned to music and started teaching himself guitar at eighteen. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《美国之声》时受到关注。此前情况记为“少年时他打棒球，后来转而专注音乐，十八岁开始自学吉他。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387420970",
+    "record": {
+      "id": "screen-Q29561472",
+      "qid": "Q29561472",
+      "name": "摩根·沃伦",
+      "en": "Morgan Wallen",
+      "age": 20,
+      "year": 2014,
+      "title": "因参加《美国之声》初获关注",
+      "titleEn": "First public recognition for The Voice",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387420970"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Xu Dongdong",
+    "obsoleteYear": 2016,
+    "reason": "The existing background records earlier activity: She had a minor role as Yue Rong in the 2010 drama Chen Xiang. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“此前她在 2010 年的《沉香》中饰演配角月容。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372848315",
+    "record": {
+      "id": "screen-Q28411033",
+      "qid": "Q28411033",
+      "name": "徐冬冬",
+      "en": "Xu Dongdong",
+      "age": 25,
+      "year": 2016,
+      "title": "因出演《余罪》初获关注",
+      "titleEn": "First public recognition for Yu Zui",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372848315"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Danielle Wade",
+    "obsoleteYear": 2012,
+    "reason": "The record documents the listed public work. Its background says: She studied musical theatre at the University of Windsor before entering the televised competition. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《Over the Rainbow》时受到关注。此前情况记为“她曾在加拿大温莎大学学习音乐剧，之后参加电视选秀。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387523579",
+    "record": {
+      "id": "screen-Q119551207",
+      "qid": "Q119551207",
+      "name": "Danielle Wade",
+      "en": "Danielle Wade",
+      "age": 19,
+      "year": 2012,
+      "title": "因参加《Over the Rainbow》初获关注",
+      "titleEn": "First public recognition for Over the Rainbow",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1387523579"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Jade Fraser",
+    "obsoleteYear": 2013,
+    "reason": "The existing background records earlier activity: At thirteen she had a small part in the film Dragonball Evolution. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她十三岁时曾在《龙珠：进化》里演过一个小角色。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1329462239",
+    "record": {
+      "id": "screen-Q19414407",
+      "qid": "Q19414407",
+      "name": "Jade Fraser",
+      "en": "Jade Fraser",
+      "age": 19,
+      "year": 2013,
+      "title": "因出演《Por Siempre mi Amor》初获关注",
+      "titleEn": "First public recognition for Por Siempre mi Amor",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1329462239"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Huang Xiaoyun",
+    "obsoleteYear": 2015,
+    "reason": "The record documents the listed public work. Its background says: She studied piano and guzheng as a child and travelled to Guiyang every weekend for classical singing lessons in middle school. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因参加《中国好声音》时受到关注。此前情况记为“童年时她学过钢琴和古筝，初三时每个周末去贵阳学习美声。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384755568",
+    "record": {
+      "id": "screen-Q85596971",
+      "qid": "Q85596971",
+      "name": "黄霄云",
+      "en": "Huang Xiaoyun",
+      "age": 16,
+      "year": 2015,
+      "title": "因参加《中国好声音》初获关注",
+      "titleEn": "First public recognition for The Voice of China 4",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1384755568"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Kanyarat Ruangrung",
+    "obsoleteYear": 2020,
+    "reason": "The existing background records earlier activity: She made her acting debut as Laila in the 2019 show Blacklist. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“在这部剧之前，她于 2019 年在电视剧《Blacklist》中出演 Laila。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383641253",
+    "record": {
+      "id": "screen-Q106478462",
+      "qid": "Q106478462",
+      "name": "甘雅拉·露安珑",
+      "en": "Kanyarat Ruangrung",
+      "age": 19,
+      "year": 2020,
+      "title": "因出演《燃烧的腐魂》初获关注",
+      "titleEn": "First public recognition for The Shipper",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1383641253"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Ariana Madix",
+    "obsoleteYear": 2013,
+    "reason": "The existing background records earlier activity: While attending college, she worked at Disney World playing Ariel, Cinderella and Aurora. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“她读大学时在迪士尼乐园扮演过小美人鱼、灰姑娘和睡美人。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388253656",
+    "record": {
+      "id": "screen-Q64852987",
+      "qid": "Q64852987",
+      "name": "Ariana Madix",
+      "en": "Ariana Madix",
+      "age": 27,
+      "year": 2013,
+      "title": "因出演《范德庞普规则》初获关注",
+      "titleEn": "First public recognition for Vanderpump Rules",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1388253656"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Madina Memet",
+    "obsoleteYear": 2011,
+    "reason": "The record documents the listed public work. Its background says: She entered Beijing Shengji Art Academy in 1998 and graduated in 2003. The sources do not establish the first external selection or recognition.",
+    "reasonZh": "现档案只确认了因出演《新还珠格格》时受到关注。此前情况记为“1998 年她进入北京盛基艺术学校，2003 年毕业。”这不足以确定最早的外界选用或认可。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372477375",
+    "record": {
+      "id": "screen-Q9454472",
+      "qid": "Q9454472",
+      "name": "麦迪娜·买买提",
+      "en": "Madina Memet",
+      "age": 23,
+      "year": 2011,
+      "title": "因出演《新还珠格格》初获关注",
+      "titleEn": "First public recognition for New My Fair Princess",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1372477375"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Summer Bishil",
+    "obsoleteYear": 2007,
+    "reason": "The existing background records earlier activity: An earlier screen credit can be found in the cast of Return to Halloweentown, released in 2006. The first selection and its date remain unverified.",
+    "reasonZh": "现档案已有更早的演出、选拔或工作经历：“早在 2006 年上映的《Return to Halloweentown》里，演职员表就有莎莫·比施尔的名字。”尚未核实最初被选用的日期和情形。",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385302292",
+    "record": {
+      "id": "screen-Q261748",
+      "qid": "Q261748",
+      "name": "莎莫·比施尔",
+      "en": "Summer Bishil",
+      "age": 19,
+      "year": 2007,
+      "title": "因出演《Towelhead》初获关注",
+      "titleEn": "First public recognition for Towelhead",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1385302292"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Andy Abraham",
+    "obsoleteYear": 2005,
+    "reason": "He recalled recording backing vocals for a friend in his twenties. A group he later formed attracted an independent label’s offer, which fell through. The release status of the first recording and year of the offer remain unverified.",
+    "reasonZh": "他本人说，二十多岁就为朋友录制和声，三十多岁组建的节奏布鲁斯乐队还收到独立厂牌的邀约，最终未能成约。资料没有说明录制是否发行及首次厂牌邀约的确切年份。",
+    "url": "https://www.standard.co.uk/showbiz/andys-secret-heartache-7281867.html",
+    "record": {
+      "id": "performer-Q519441",
+      "qid": "Q519441",
+      "name": "安迪·亚伯拉罕",
+      "en": "Andy Abraham",
+      "age": 41,
+      "year": 2005,
+      "title": "伦敦清洁工凭歌声进入《The X Factor》决赛",
+      "titleEn": "A London refuse collector reaches the UK X Factor final",
+      "url": "https://www.andyabraham.co.uk/biography"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "Richard Goodall",
+    "obsoleteYear": 2022,
+    "reason": "Before his video went viral he took part in local radio contests, sang in gospel trios and performed at the Banks of the Wabash Festival. His first selection, prize or engagement is undated.",
+    "reasonZh": "2022年网络走红前，他已参加地方电台歌唱比赛、加入福音三重唱，并在沃巴什河畔音乐节演出。本人证实这一时期的舞台经历，但首次被选中、第一次获奖或受雇的日期未确定。",
+    "url": "https://thesingingjanitor.com/bio",
+    "record": {
+      "id": "performer-Q130668129",
+      "qid": "Q130668129",
+      "name": "理查德·古道尔",
+      "en": "Richard Goodall",
+      "age": 52,
+      "year": 2022,
+      "title": "小学结业典礼上的《Don't Stop Believin'》被百万观众听见",
+      "titleEn": "A school performance of “Don’t Stop Believin’” reaches a million viewers",
+      "url": "https://www.nea.org/nea-today/all-news-articles/qa-richard-goodall-and-his-americas-got-talent-journey"
+    },
+    "basis": "earlier-evidence"
+  },
+  {
+    "en": "David Booth",
+    "obsoleteYear": 2009,
+    "reason": "The find and the museum’s assessment are documented. The available accounts do not establish that it began a sustained career in archaeology for Booth.",
+    "reasonZh": "他在 35 岁第一次使用探测器时发现重要文物。现有报道确认了发现和博物馆的接收，但不足以说明这件事开启了他此后的考古工作。",
+    "url": "https://www.theguardian.com/uk/2009/nov/04/metal-detectorist-finds-gold-treasure",
+    "record": {
+      "id": "age35-david-booth-stirling",
+      "qid": "",
+      "name": "戴维·布思",
+      "en": "David Booth",
+      "age": 35,
+      "year": 2009,
+      "title": "第一次带探测器下地，发现四件铁器时代金项圈",
+      "titleEn": "On his first detecting trip he found four Iron Age gold neck rings",
+      "url": "https://fnh.stir.ac.uk/vol_33_1-142/"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Ruben Studdard",
+    "obsoleteYear": 2003,
+    "reason": "Studdard sang in church as a child, won a college football scholarship and performed with a band before American Idol. The earliest independently supported opportunity cannot yet be dated reliably.",
+    "reasonZh": "本人回忆幼时已经在教堂演出，后来获得大学橄榄球全额奖学金，参加《美国偶像》前也已加入乐队。现有材料不足以给第一次有外部支持的机会定年。",
+    "url": "https://www.pbs.org/video/ruben-studdard-dlmxzn/",
+    "record": {
+      "id": "world-Q382266",
+      "qid": "Q382266",
+      "name": "鲁本·斯塔达德",
+      "en": "Ruben Studdard",
+      "age": 24,
+      "year": 2003,
+      "title": "赢得第二届《美国偶像》",
+      "titleEn": "Won the second season of American Idol",
+      "url": "https://www.nytimes.com/2018/10/18/theater/clay-aiken-ruben-studdard-broadway.html"
+    }
+  },
+  {
+    "en": "Anthony Fedorov",
+    "obsoleteYear": 1999,
+    "reason": "BMI reports that he was already singing in clubs by fourteen. It does not date his earliest bookings.",
+    "reasonZh": "美国音乐版权组织 BMI 的访问只能证明他到十四岁已经在俱乐部唱歌，无法确定他从哪一年开始接到演出。",
+    "url": "https://www.bmi.com/advice/anthony_fedorov",
+    "record": {
+      "id": "world-Q4772496",
+      "qid": "Q4772496",
+      "name": "安东尼·费多罗夫",
+      "en": "Anthony Fedorov",
+      "age": 14,
+      "year": 1999,
+      "title": "十四岁已在费城和纽约的餐厅与俱乐部唱歌",
+      "titleEn": "Sang in restaurants and clubs in Philadelphia and New York by fourteen",
+      "url": "https://www.bmi.com/advice/anthony_fedorov"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "en": "Sam Bailey",
+    "obsoleteYear": 2013,
+    "reason": "Her own biography records a singing competition victory at sixteen as well as professional football. Her television contract at thirty-six followed earlier successes.",
+    "reasonZh": "本人官网明确记有十六岁就在克雷福德赢得歌唱比赛，也记载了她当职业足球运动员的经历。三十六岁的电视合约已经是后来的成就。",
+    "url": "https://sam-bailey.com/node/18",
+    "record": {
+      "id": "world-Q15373681",
+      "qid": "Q15373681",
+      "name": "萨姆·贝利",
+      "en": "Sam Bailey",
+      "age": 36,
+      "year": 2013,
+      "title": "赢得《X 音素》并获得唱片合约",
+      "titleEn": "Won The X Factor and secured a recording contract",
+      "url": "https://www.itv.com/news/2013-12-15/sam-bailey-crowned-x-factor-2013-winner"
+    }
+  },
+  {
+    "en": "Bonnie Garmus",
+    "obsoleteYear": 2020,
+    "reason": "Agent Felicity Blunt took her on while the manuscript was unfinished, before the auction. The interviews do not establish her age at that first offer.",
+    "reasonZh": "经纪人费利西蒂·布伦特早在拍卖之前就看好未完成的书稿并与她签约。现有访谈无法把这次首次签约确定到一个年龄。",
+    "url": "https://www.theguardian.com/books/2023/dec/16/it-was-smart-to-write-when-i-was-so-angry-bonnie-garmus-on-the-winning-formula-behind-lessons-in-chemistry",
+    "record": {
+      "id": "world-Q111828543",
+      "qid": "Q111828543",
+      "name": "邦妮·加默斯",
+      "en": "Bonnie Garmus",
+      "age": 63,
+      "year": 2020,
+      "title": "处女作《化学课》引来十六家出版商竞价",
+      "titleEn": "Sixteen British publishers bid for Lessons in Chemistry",
+      "url": "https://www.publishersweekly.com/pw/by-topic/international/Frankfurt-Book-Fair/article/84655-copywriter-s-debut-emerges-as-big-book-at-frankfurt.html"
+    }
+  },
+  {
+    "en": "Sharon Jones",
+    "obsoleteYear": 1996,
+    "reason": "Her bookings with wedding and neighbourhood bands preceded her recording break. The sources do not date her earliest independent booking.",
+    "reasonZh": "在获得领唱录音机会之前，她已经得到过演出。从她回忆的婚礼乐队、社区乐队到十几岁时的乐队经历，尚不能给最早的一场定年。",
+    "url": "https://www.interviewmagazine.com/music/sharon-jones-dap-kings-give-the-people-what-they-want",
+    "record": {
+      "id": "performer-Q461256",
+      "qid": "Q461256",
+      "name": "莎伦·琼斯",
+      "en": "Sharon Jones",
+      "age": 39,
+      "year": 1996,
+      "title": "一次和声录音为她换来领唱的位置",
+      "titleEn": "A backing-vocal session earns her a lead recording",
+      "url": "https://www.theguardian.com/music/2016/nov/20/sharon-jones-obituary"
+    }
+  },
+  {
+    "en": "Michel Rabagliati",
+    "obsoleteYear": 1998,
+    "reason": "He received graphic-design and illustration commissions, including one from the comics press Drawn & Quarterly, before his book. Accounts differ over when his commercial work began.",
+    "reasonZh": "他三十六岁出版漫画之前，早已受委托为杂志、品牌及漫画出版社设计和画图。关于最早获得委托的时间，不同资料记载并不一致。",
+    "url": "https://quillandquire.com/omni/graphic-novelist-michel-rabagliati-puts-paul-on-the-shelf-at-least-for-now/",
+    "record": {
+      "id": "book-Q2386229",
+      "qid": "Q2386229",
+      "name": "米歇尔·拉巴利亚蒂",
+      "en": "Michel Rabagliati",
+      "age": 36,
+      "year": 1998,
+      "title": "让两位蒙特利尔书商决定出版他的漫画《乡间的保罗》",
+      "titleEn": "Two Montreal booksellers took a chance on his first Paul comic",
+      "url": "https://quillandquire.com/omni/graphic-novelist-michel-rabagliati-puts-paul-on-the-shelf-at-least-for-now/"
+    }
+  },
+  {
+    "en": "Erika Johansen",
+    "obsoleteYear": 2013,
+    "reason": "The three-book deal is documented. Iowa’s Writers’ Workshop had accepted her earlier, and an agent represented her book. These sources do not establish that her earliest professional backing came at thirty-five.",
+    "reasonZh": "已能确认出版社的三本书合约。但她更早已凭写作进入艾奥瓦作家工作坊，出版前也有经纪人代理。现有资料无法把首次获得专业接纳确定在三十五岁。",
+    "url": "https://www.penguinrandomhouse.com/authors/2146684/erika-johansen/",
+    "record": {
+      "id": "age35-erika-johansen",
+      "qid": "Q31191392",
+      "name": "埃丽卡·约翰森",
+      "en": "Erika Johansen",
+      "age": 35,
+      "year": 2013,
+      "title": "第一部奇幻小说的手稿，为她换来三本书的合约",
+      "titleEn": "Her first fantasy manuscript secured a three-book deal",
+      "url": "https://kitchener.citynews.ca/2013/02/20/debut-author-erika-johansen-has-7-figure-book-deal-for-fantasy-trilogy/"
+    },
+    "basis": "insufficient-first-evidence"
+  },
+  {
+    "id": "civic-W000039",
+    "name": "威廉·弗雷德里克·沃尔多",
+    "en": "William Frederick Waldow",
+    "obsoleteYear": 1912,
+    "title": "当选布法罗市议员",
+    "titleEn": "Election to Buffalo’s board of aldermen",
+    "age": 29,
+    "reason": "The House biography records an established plumbing contracting business before his first local election. It does not date his first contract.",
+    "reasonZh": "国会传记记载他当选前已独立承包管道工程，但未注明他第一份订单的时间。",
+    "url": "https://bioguide.congress.gov/search/bio/W000039",
+    "record": {
+      "id": "civic-W000039",
+      "name": "威廉·弗雷德里克·沃尔多",
+      "en": "William Frederick Waldow",
+      "age": 29,
+      "title": "当选布法罗市议员",
+      "titleEn": "Election to Buffalo’s board of aldermen",
+      "url": "https://bioguide.congress.gov/search/bio/W000039",
+      "year": 1912,
+      "qid": ""
+    }
+  },
+  {
+    "en": "Jane Lynch",
+    "obsoleteYear": 1987,
+    "reason": "She had performed in smaller theatres and hosted shopping television before Second City hired her. The first of those engagements is not dated in her account.",
+    "reasonZh": "在「第二城」选她巡演之前，她已有小剧场演出和购物节目主持经历。她的自述未给出最早那一次上台的日期。",
+    "url": "https://www.theguardian.com/tv-and-radio/2010/jan/09/jane-lynch-glee-interview",
+    "record": {
+      "id": "screen-Q228852",
+      "qid": "Q228852",
+      "en": "Jane Lynch",
+      "name": "简·林奇",
+      "age": 26,
+      "year": 1987,
+      "title": "被「第二城」选中，第一次带薪随即兴剧团巡演",
+      "titleEn": "Second City cast her in its paid touring company",
+      "url": "https://www.wbur.org/onpoint/2011/09/20/jane-lynch"
+    }
+  },
+  {
+    "en": "Zahn McClarnon",
+    "obsoleteYear": 1991,
+    "reason": "He recalls community theatre and local commercials before his first union engagement. The age of the first performance remains uncertain.",
+    "reasonZh": "他本人说，在第一份能入工会的工作之前，已演过社区剧团的《万世巨星》并接过当地广告，最早演出的周岁待考。",
+    "url": "https://www.cowboysindians.com/2022/07/zahn-mcclarnon/",
+    "record": {
+      "id": "screen-Q8064709",
+      "qid": "Q8064709",
+      "en": "Zahn McClarnon",
+      "name": "扎恩·迈克拉农",
+      "age": 24,
+      "year": 1991,
+      "title": "《拉科塔之月》给了他第一份能入工会的演出工作",
+      "titleEn": "A television pilot gave him his first union acting job",
+      "url": "https://www.worldradiohistory.com/Archive-All-Music/AFTRA/AFTRA-2002-Fall-Winter.pdf"
+    }
+  },
+  {
+    "en": "Richard Briers",
+    "obsoleteYear": 1954,
+    "reason": "His own recollections place amateur theatre during national service before drama school at twenty. The first show is not securely dated.",
+    "reasonZh": "他回忆二十岁考入皇家戏剧艺术学院以前，在服役期间已参加业余剧团活动，现有采访未给出第一场演出的日期。",
+    "url": "https://www.independent.co.uk/news/people/profiles/passed-failed-richard-briers-1314092.html",
+    "record": {
+      "id": "screen-Q2734945",
+      "qid": "Q2734945",
+      "en": "Richard Briers",
+      "name": "李察·布莱尔斯",
+      "age": 20,
+      "year": 1954,
+      "title": "从业余剧社考入皇家戏剧艺术学院",
+      "titleEn": "Won a place at the Royal Academy of Dramatic Art",
+      "url": "https://www.independent.co.uk/news/people/profiles/passed-failed-richard-briers-1314092.html"
+    }
+  },
+  {
+    "en": "Wendell Pierce",
+    "obsoleteYear": 1981,
+    "reason": "He was cast in sixth grade and later acted in community theatre. His interview gives his school grade rather than a date for the first performance.",
+    "reasonZh": "六年级时已有研究生选他登台，后来也参加社区剧场。在确定首次演出的实际年龄前，撤下高中毕业的艺术奖节点。",
+    "url": "https://www.timteeman.com/2023/06/09/wendell-pierce-on-tony-awards-ambition-racism-and-communing-with-his-dead-mother/",
+    "record": {
+      "id": "screen-Q727730",
+      "qid": "Q727730",
+      "en": "Wendell Pierce",
+      "name": "温德·皮尔斯",
+      "age": 17,
+      "year": 1981,
+      "title": "高中毕业时，以戏剧表演入选美国总统艺术学者",
+      "titleEn": "Earned national recognition for acting as a high-school senior",
+      "url": "https://www.presidentialscholars.org/notable-scholars-1/2015/8/27/wendell-pierce-1981-scholar"
+    }
   }
 ]

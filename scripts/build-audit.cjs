@@ -19,4 +19,14 @@ for (const person of [...window.archiveRecords, ...window.debutRecords, ...windo
     ...(previousEvidence[person.id] ? {earlier:previousEvidence[person.id]} : {})});
 }
 if (ledger.length !== 1663) throw Error('Unexpected previous collection size');
-fs.writeFileSync(path.join(root, 'audit-ledger.js'),'window.auditLedger='+JSON.stringify(ledger)+';\n');
+// Some later exhibits also move out of the gallery when an earlier career emerges.
+const reviewNotes = require('./withdrawn-milestones.json').filter(row => row.record && row.reasonZh);
+const additional = [];
+for (const row of reviewNotes) {
+  const record = row.record;
+  const original = ledger.find(p => p.id === record.id || (record.qid && p.qid === record.qid) || p.en === record.en);
+  const target = original || { ...record };
+  target.withdrawal = { zh: row.reasonZh, en: row.reason, url: row.url, basis: row.basis || 'earlier-evidence' };
+  if (!original) additional.push(target);
+}
+fs.writeFileSync(path.join(root, 'audit-ledger.js'), 'window.auditLedger=' + JSON.stringify(ledger) + ';\nwindow.additionalReviews=' + JSON.stringify(additional) + ';\n');

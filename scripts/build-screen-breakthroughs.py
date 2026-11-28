@@ -50,6 +50,8 @@ def build(row):
         result["ageMax"] = high
     if row.get("commonsFile"):
         result["commonsFile"] = row["commonsFile"]
+    if "age" in row["copy"]:
+        result.pop("ageMax", None)
     result.update(row["copy"])
     return result
 
