@@ -7,27 +7,49 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 for(const match of html.matchAll(/<script defer src="(breakthrough-[a-z-]+\.js)"><\/script>/g)) require(path.join(root,match[1]));
 require(path.join(root,'collection.js'));
 const people=window.reviewedPeople();
+const loadedPeople=Object.values(window).filter(Array.isArray).flat();
+if(people.length!==loadedPeople.length) throw Error('Duplicate biographies in the published collection. Resolve their timelines before ranking.');
 const coverage=require('./reviewed-coverage.json');
+const withheld=new Map(require('./withdrawn-milestones.json').map(row=>[row.en,row]));
 const selections={
   'Michael Jackson':['他从这次家乡的受邀演出起步，后来和哥哥们接连登上流行榜首，个人录音和舞台表演也影响了世界各地的音乐人。','From a local booking with his brothers he went on to top the charts with the Jackson 5. His solo recordings and stage performances influenced musicians worldwide.'],
   'Albert Einstein':['他在专利局任职时发表的光量子与相对论论文，改变了物理学描述光、空间和时间的方式。','His papers on light quanta and relativity, written while he worked at the patent office, changed how physicists describe light, space and time.'],
   'Yves Saint Laurent':['这次竞赛把他从奥兰带到巴黎时装界。他后来执掌迪奥，又创办了影响几代设计师的同名时装屋。','This competition brought him from Oran to the Paris fashion world. He went on to lead Dior and establish the house that bears his name.','https://www.museeyslmarrakech.com/en/yves-saint-laurent/'],
-  'Jane Austen':['她后来写下《傲慢与偏见》《爱玛》等小说。35 岁出版的这一本，让今天仍有人阅读的六部长篇第一次有了读者。','Her six completed novels include Pride and Prejudice and Emma. This publication at 35 brought the first of them to readers.'],
   'Martin Luther King Jr.':['蒙哥马利的抵制行动使非暴力集体抗争获得全国关注，也成为随后美国民权运动的重要先例。','The Montgomery boycott brought national attention to nonviolent mass protest and set a precedent for later civil rights campaigns.'],
   'Steve Jobs':['商店的订单让早期个人电脑从爱好者的制作走向零售。乔布斯此后参与创办并领导苹果。','The retail order helped take an early personal computer beyond a hobbyists’ club. Jobs went on to lead Apple.'],
   'Tim Berners-Lee':['他把万维网的实现开放给外界使用。今天人们通过链接在网页间浏览，沿用的就是这项发明的基本思路。','He made his implementation of the World Wide Web available to others. Following hyperlinks between documents remains central to the Web.'],
   'Haruki Murakami':['这次投稿开启了他的小说生涯，后来的作品已有五十多种语言译本。','This first manuscript opened a literary career that brought his fiction to readers in more than fifty languages.', 'https://www.penguinrandomhouse.com/authors/21587/haruki-murakami/'],
-  'Harper Lee':['这部处女作持续参与有关种族与司法的讨论，也让不同世代的学生读到了同一个故事。','This debut reached successive generations of students and readers discussing race and justice.','https://www.arts.gov/honors/medals/harper-lee'],
+  'Carl Benz':['这台发动机帮本茨赢得了订单和投资。他后来造出的汽油动力汽车，把他在曼海姆作坊里的实验带到了公路上。','This engine brought Benz orders and financial backing. The petrol-powered car that followed took his Mannheim workshop experiments onto the road.'],
+  'Harper Lee':['她从校刊写作起步，后来以《杀死一只知更鸟》让几代读者讨论种族与司法。','Her student writing preceded To Kill a Mockingbird, which reached successive generations of readers discussing race and justice.','https://www.arts.gov/honors/medals/harper-lee'],
   'Yuri Gagarin':['加加林是第一位飞入太空的人。他的这次飞行也成为此后不同国家载人航天的历史起点。','Gagarin was the first human in space. His flight opened the era of crewed spaceflight.'],
   'Bill Gates':['早期个人电脑对软件的需求为微软打开了市场。这次交易处在商业个人电脑软件行业形成的起点。','The early personal computer created a market for software. This deal came at the beginning of the commercial PC software industry.']
 };
-const forceByAge={7:'Michael Jackson',17:'Yves Saint Laurent',19:'Bill Gates',21:'Steve Jobs',26:'Albert Einstein',27:'Yuri Gagarin',30:'Haruki Murakami',35:'Jane Austen'};
+const forceByAge={7:'Michael Jackson',17:'Yves Saint Laurent',19:'Bill Gates',21:'Steve Jobs',26:'Albert Einstein',27:'Yuri Gagarin',30:'Haruki Murakami',35:'Carl Benz'};
 const groups=new Map();
 
+// A contemporary source may give an exact age even when it only gives an event year.
+// Reject ages outside the entire calendar window supported by the two dates.
+function verifyCalendarAge(person) {
+ const birth=person.birth.match(/^(\d{4})年(\d+)月(\d+)日$/);
+ const event=person.date.match(/^(\d{4})年(?:(\d+)月)?(?:(\d+)日)?$/);
+ if(!birth || !event) return;
+ const [,birthYear,birthMonth,birthDay]=birth.map(Number);
+ const [,year,month,day]=event.map(Number);
+ const firstMonth=month || 1, lastMonth=month || 12;
+ const lastDay=day || new Date(Date.UTC(year,lastMonth,0)).getUTCDate();
+ const ageOn=(m,d)=>year-birthYear-Number(m<birthMonth || (m===birthMonth && d<birthDay));
+ if(person.age>ageOn(lastMonth,lastDay) || (person.ageMax || person.age)<ageOn(firstMonth,day || 1)){
+  throw Error(person.en+' has an age incompatible with the documented dates');
+ }
+}
+
 for(const p of people){
+ const previous=withheld.get(p.en);
+ if(previous && parseInt(p.year,10)>=previous.obsoleteYear) throw Error(p.en+' has documented work before this proposed milestone: '+previous.url);
  for(const key of ['id','name','en','age','year','birth','date','before','beforeEn','title','titleEn','story','storyEn','breakthroughEvidence','evidenceEn']) if(!p[key])throw Error(p.id+' missing '+key);
  if(!p.sources?.length || p.sources.some(s=>!s.label||!s.labelEn||!/^https?:\/\//.test(s.url)))throw Error(p.id+' sources');
  if(!Number.isInteger(p.age) || (p.ageMax != null && (!Number.isInteger(p.ageMax) || p.ageMax<p.age || p.ageMax>p.age+2)))throw Error(p.id+' invalid age');
+ verifyCalendarAge(p);
  for(let age=p.age;age<=(p.ageMax||p.age);age++){
   if(!groups.has(age))groups.set(age,[]);
   groups.get(age).push(p);

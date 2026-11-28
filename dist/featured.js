@@ -3,7 +3,8 @@ window.featuredByAge={
   "id": "jackson",
   "companions": [
    "jackson",
-   "screen-Q115541"
+   "screen-Q115541",
+   "screen-Q439314"
   ],
   "reasonZh": "他从这次家乡的受邀演出起步，后来和哥哥们接连登上流行榜首，个人录音和舞台表演也影响了世界各地的音乐人。",
   "reasonEn": "From a local booking with his brothers he went on to top the charts with the Jackson 5. His solo recordings and stage performances influenced musicians worldwide.",
@@ -13,7 +14,8 @@ window.featuredByAge={
   "id": "screen-Q20965633",
   "companions": [
    "screen-Q20965633",
-   "screen-Q9085587"
+   "screen-Q9085587",
+   "screen-Q33240"
   ],
   "reasonZh": "雅各布·特伦布莱的转折得到传记资料支持。其维基数据条目连接 41 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Jacob Tremblay’s early breakthrough is documented in the sources. Their Wikidata entry links to 41 Wikimedia sites, one indication of cross-regional recognition.",
@@ -22,11 +24,21 @@ window.featuredByAge={
  "9": {
   "id": "performer-Q15442354",
   "companions": [
-   "performer-Q15442354"
+   "performer-Q15442354",
+   "screen-Q33240"
+  ],
+  "reasonZh": "阿米拉·维利哈亨的转折得到传记资料支持。其维基数据条目连接 20 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Amira Willighagen’s early breakthrough is documented in the sources. Their Wikidata entry links to 20 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q15442354"
+ },
+ "10": {
+  "id": "book-borges",
+  "companions": [
+   "book-borges"
   ],
   "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
   "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.npo3fm.nl/nieuws/null/5546b812-b9b2-4161-9b99-8e47afd8e1b1/349097-holland-s-got-talent-amira-op-1-in-album-top-100"
+  "sourceUrl": "https://ri.conicet.gov.ar/bitstream/handle/11336/229115/CONICET_Digital_Nro.cc6fcbe5-1ec6-4b78-a6b1-16b17c173fe7_B.pdf?sequence=2"
  },
  "11": {
   "id": "performer-Q12240786",
@@ -56,8 +68,8 @@ window.featuredByAge={
   "companions": [
    "performer-Q29564107",
    "breakthrough-Q230491",
-   "book-Q336445",
-   "world-Q17580532"
+   "studio-Q3471115",
+   "book-Q336445"
   ],
   "reasonZh": "比莉·艾利什的转折得到传记资料支持。其维基数据条目连接 127 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Billie Eilish’s early breakthrough is documented in the sources. Their Wikidata entry links to 127 Wikimedia sites, one indication of cross-regional recognition.",
@@ -67,9 +79,9 @@ window.featuredByAge={
   "id": "world-Q448964",
   "companions": [
    "world-Q448964",
-   "screen-Q33240",
    "screen-Q867813",
-   "performer-Q17198340"
+   "performer-Q17198340",
+   "screen-Q229651"
   ],
   "reasonZh": "威廉·卡姆宽巴的转折得到传记资料支持。其维基数据条目连接 29 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "William Kamkwamba’s early breakthrough is documented in the sources. Their Wikidata entry links to 29 Wikimedia sites, one indication of cross-regional recognition.",
@@ -79,9 +91,9 @@ window.featuredByAge={
   "id": "performer-Q36844",
   "companions": [
    "performer-Q36844",
+   "studio-Q2901856",
    "history-17-0224-dd33a0",
-   "world-Q115106298",
-   "screen-Q33240"
+   "screen-Q67935949"
   ],
   "reasonZh": "蕾哈娜的转折得到传记资料支持。其维基数据条目连接 159 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Rihanna’s early breakthrough is documented in the sources. Their Wikidata entry links to 159 Wikimedia sites, one indication of cross-regional recognition.",
@@ -92,8 +104,8 @@ window.featuredByAge={
   "companions": [
    "breakthrough-Q1290",
    "performer-Q2725555",
-   "performer-Q13476301",
-   "world-Q439571"
+   "performer-cesaria-evora",
+   "wallace-stevens"
   ],
   "reasonZh": "布莱兹·帕斯卡的转折得到传记资料支持。其维基数据条目连接 196 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Blaise Pascal’s early breakthrough is documented in the sources. Their Wikidata entry links to 196 Wikimedia sites, one indication of cross-regional recognition.",
@@ -112,24 +124,24 @@ window.featuredByAge={
   "sourceUrl": "https://www.museeyslmarrakech.com/en/yves-saint-laurent/"
  },
  "18": {
-  "id": "screen-Q95068",
+  "id": "world-Q274334",
   "companions": [
+   "world-Q274334",
    "screen-Q95068",
    "world-Q93620",
-   "screen-Q1699385",
-   "breakthrough-Q165749"
+   "screen-Q1699385"
   ],
-  "reasonZh": "奥利维娅·德哈维兰的转折得到传记资料支持。其维基数据条目连接 86 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Olivia de Havilland’s early breakthrough is documented in the sources. Their Wikidata entry links to 86 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q95068"
+  "reasonZh": "斯韦特兰娜·阿列克西耶维奇的转折得到传记资料支持。其维基数据条目连接 123 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Svetlana Alexievich’s early breakthrough is documented in the sources. Their Wikidata entry links to 123 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q274334"
  },
  "19": {
   "id": "breakthrough-Q5284",
   "companions": [
    "breakthrough-Q5284",
    "performer-Q1631",
-   "screen-Q36767",
-   "screen-Q261748"
+   "harper-lee",
+   "screen-Q36767"
   ],
   "reasonZh": "早期个人电脑对软件的需求为微软打开了市场。这次交易处在商业个人电脑软件行业形成的起点。",
   "reasonEn": "The early personal computer created a market for software. This deal came at the beginning of the commercial PC software industry.",
@@ -152,8 +164,8 @@ window.featuredByAge={
   "companions": [
    "jobs",
    "history-michael-faraday",
-   "design-Q76716",
-   "athlete-Q201608"
+   "nobel-297",
+   "design-Q76716"
   ],
   "reasonZh": "商店的订单让早期个人电脑从爱好者的制作走向零售。乔布斯此后参与创办并领导苹果。",
   "reasonEn": "The retail order helped take an early personal computer beyond a hobbyists’ club. Jobs went on to lead Apple.",
@@ -163,9 +175,9 @@ window.featuredByAge={
   "id": "nobel-13",
   "companions": [
    "nobel-13",
+   "world-Q44183",
    "world-Q80095",
-   "breakthrough-Q162005",
-   "breakthrough-Q867690"
+   "breakthrough-Q162005"
   ],
   "reasonZh": "古列尔莫·马可尼的转折得到传记资料支持。其维基数据条目连接 130 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Guglielmo Marconi’s early breakthrough is documented in the sources. Their Wikidata entry links to 130 Wikimedia sites, one indication of cross-regional recognition.",
@@ -175,9 +187,9 @@ window.featuredByAge={
   "id": "public-Q334155",
   "companions": [
    "public-Q334155",
-   "history-03-0256-420571",
-   "inventor-Q137727",
-   "book-Q269123"
+   "enterprise-Q252785",
+   "discovery-Q204999",
+   "history-03-0256-420571"
   ],
   "reasonZh": "萨迪克·汗的转折得到传记资料支持。其维基数据条目连接 86 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Sadiq Khan’s early breakthrough is documented in the sources. Their Wikidata entry links to 86 Wikimedia sites, one indication of cross-regional recognition.",
@@ -217,15 +229,15 @@ window.featuredByAge={
   ],
   "reasonZh": "他在专利局任职时发表的光量子与相对论论文，改变了物理学描述光、空间和时间的方式。",
   "reasonEn": "His papers on light quanta and relativity, written while he worked at the patent office, changed how physicists describe light, space and time.",
-  "sourceUrl": "https://www.vassar.edu/specialcollections/exhibit-highlights/2001-2005/einstein/essay2.html"
+  "sourceUrl": "https://onlinelibrary.wiley.com/doi/10.1002/andp.19053220607"
  },
  "27": {
   "id": "breakthrough-Q7327",
   "companions": [
    "breakthrough-Q7327",
    "public-Q6279",
-   "screen-Q412342",
-   "public-Q3453615"
+   "austen",
+   "sky-asaph-hall"
   ],
   "reasonZh": "加加林是第一位飞入太空的人。他的这次飞行也成为此后不同国家载人航天的历史起点。",
   "reasonEn": "Gagarin was the first human in space. His flight opened the era of crewed spaceflight.",
@@ -249,7 +261,7 @@ window.featuredByAge={
    "public-Q264766",
    "world-Q40826",
    "breakthrough-Q239229",
-   "history-07-0803-32444e"
+   "breakthrough-Q13360454"
   ],
   "reasonZh": "特雷莎·梅的转折得到传记资料支持。其维基数据条目连接 149 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Theresa May’s early breakthrough is documented in the sources. Their Wikidata entry links to 149 Wikimedia sites, one indication of cross-regional recognition.",
@@ -259,7 +271,7 @@ window.featuredByAge={
   "id": "haruki-murakami",
   "companions": [
    "haruki-murakami",
-   "nobel-54",
+   "sky-tsutomu-seki",
    "book-Q2296116",
    "shinichi-ishizuka"
   ],
@@ -280,60 +292,60 @@ window.featuredByAge={
   "sourceUrl": "https://www.wikidata.org/wiki/Q127332"
  },
  "32": {
-  "id": "nobel-297",
+  "id": "inventor-Q468452",
   "companions": [
-   "nobel-297",
    "inventor-Q468452",
-   "history-11-0399-cf0286",
-   "screen-Q484575"
+   "sky-zhang-daqing",
+   "athlete-Q4697032",
+   "history-11-0399-cf0286"
   ],
-  "reasonZh": "罗伯特·科赫的转折得到传记资料支持。其维基数据条目连接 125 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Robert Koch’s early breakthrough is documented in the sources. Their Wikidata entry links to 125 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q37193"
+  "reasonZh": "切斯特·卡尔森的转折得到传记资料支持。其维基数据条目连接 29 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Chester Carlson’s early breakthrough is documented in the sources. Their Wikidata entry links to 29 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q468452"
  },
  "33": {
   "id": "world-Q42402",
   "companions": [
    "world-Q42402",
-   "world-Q346565",
    "book-Q23816363",
-   "history-03-1012-4cb0a7"
+   "history-03-1012-4cb0a7",
+   "studio-Q124783"
   ],
   "reasonZh": "安德烈·波切利的转折得到传记资料支持。其维基数据条目连接 98 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Andrea Bocelli’s early breakthrough is documented in the sources. Their Wikidata entry links to 98 Wikimedia sites, one indication of cross-regional recognition.",
   "sourceUrl": "https://www.wikidata.org/wiki/Q42402"
  },
  "34": {
-  "id": "harper-lee",
+  "id": "screen-Q188018",
   "companions": [
-   "harper-lee",
    "screen-Q188018",
+   "discovery-Q323294",
    "design-Q438129",
    "screen-Q24000700"
   ],
-  "reasonZh": "这部处女作持续参与有关种族与司法的讨论，也让不同世代的学生读到了同一个故事。",
-  "reasonEn": "This debut reached successive generations of students and readers discussing race and justice.",
-  "sourceUrl": "https://www.arts.gov/honors/medals/harper-lee"
+  "reasonZh": "尼克·诺尔蒂的转折得到传记资料支持。其维基数据条目连接 72 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Nick Nolte’s early breakthrough is documented in the sources. Their Wikidata entry links to 72 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q188018"
  },
  "35": {
-  "id": "austen",
+  "id": "inventor-Q40224",
   "companions": [
-   "austen",
-   "world-Q274334",
    "inventor-Q40224",
-   "wallace-stevens"
+   "performer-Q1141581",
+   "public-Q6712377",
+   "age35-erika-johansen"
   ],
-  "reasonZh": "她后来写下《傲慢与偏见》《爱玛》等小说。35 岁出版的这一本，让今天仍有人阅读的六部长篇第一次有了读者。",
-  "reasonEn": "Her six completed novels include Pride and Prejudice and Emma. This publication at 35 brought the first of them to readers.",
-  "sourceUrl": "https://janeaustens.house/object/the-morning-chronicle-with-announcement-of-sense-and-sensibility/"
+  "reasonZh": "这台发动机帮本茨赢得了订单和投资。他后来造出的汽油动力汽车，把他在曼海姆作坊里的实验带到了公路上。",
+  "reasonEn": "This engine brought Benz orders and financial backing. The petrol-powered car that followed took his Mannheim workshop experiments onto the road.",
+  "sourceUrl": "https://group.mercedes-benz.com/company/tradition/museums-historical-sites/carl-benz-workshop.html"
  },
  "36": {
   "id": "world-Q1403",
   "companions": [
    "world-Q1403",
    "edgar-rice-burroughs",
-   "screen-Q206659",
-   "breakthrough-Q76655"
+   "breakthrough-Q76655",
+   "world-Q15373681"
   ],
   "reasonZh": "路伊吉·皮兰德娄的转折得到传记资料支持。其维基数据条目连接 135 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Luigi Pirandello’s early breakthrough is documented in the sources. Their Wikidata entry links to 135 Wikimedia sites, one indication of cross-regional recognition.",
@@ -345,7 +357,7 @@ window.featuredByAge={
    "design-Q464023",
    "public-Q423186",
    "book-Q55767",
-   "athlete-Q4569094"
+   "enterprise-Q447716"
   ],
   "reasonZh": "艾尔莎·斯基亚帕雷利的转折得到传记资料支持。其维基数据条目连接 37 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Elsa Schiaparelli’s early breakthrough is documented in the sources. Their Wikidata entry links to 37 Wikimedia sites, one indication of cross-regional recognition.",
@@ -355,7 +367,8 @@ window.featuredByAge={
   "id": "world-Q193116",
   "companions": [
    "world-Q193116",
-   "screen-Q727730",
+   "enterprise-Q447716",
+   "studio-Q4082561",
    "athlete-Q4569094"
   ],
   "reasonZh": "卡勒德·胡赛尼的转折得到传记资料支持。其维基数据条目连接 87 个维基媒体站点，可作为跨地区知名度的一项参考。",
@@ -367,7 +380,7 @@ window.featuredByAge={
   "companions": [
    "inventor-Q1488960",
    "world-Q513262",
-   "screen-Q727730",
+   "studio-Q4082561",
    "performer-Q461256"
   ],
   "reasonZh": "雅各布·戴维斯的转折得到传记资料支持。其维基数据条目连接 22 个维基媒体站点，可作为跨地区知名度的一项参考。",
@@ -378,8 +391,8 @@ window.featuredByAge={
   "id": "breakthrough-Q43522",
   "companions": [
    "breakthrough-Q43522",
-   "book-Q333719",
    "world-Q240515",
+   "studio-Q4082561",
    "performer-Q461256"
   ],
   "reasonZh": "安东尼·范·列文虎克的转折得到传记资料支持。其维基数据条目连接 109 个维基媒体站点，可作为跨地区知名度的一项参考。",
@@ -387,88 +400,127 @@ window.featuredByAge={
   "sourceUrl": "https://www.wikidata.org/wiki/Q43522"
  },
  "41": {
-  "id": "world-Q18143",
+  "id": "performer-Q519441",
   "companions": [
-   "world-Q18143",
-   "screen-Q229254",
    "performer-Q519441",
-   "world-Q44183"
+   "public-Q509273",
+   "public-Q1395649",
+   "enterprise-Q9046044"
   ],
-  "reasonZh": "高行健的转折得到传记资料支持。其维基数据条目连接 106 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Gao Xingjian’s early breakthrough is documented in the sources. Their Wikidata entry links to 106 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q18143"
+  "reasonZh": "安迪·亚伯拉罕的转折得到传记资料支持。其维基数据条目连接 24 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Andy Abraham’s early breakthrough is documented in the sources. Their Wikidata entry links to 24 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q519441"
  },
  "42": {
-  "id": "screen-Q172678",
+  "id": "enterprise-Q9046044",
   "companions": [
-   "screen-Q172678",
-   "world-Q44183"
+   "enterprise-Q9046044"
   ],
-  "reasonZh": "塞缪尔·杰克逊的转折得到传记资料支持。其维基数据条目连接 99 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Samuel L. Jackson’s early breakthrough is documented in the sources. Their Wikidata entry links to 99 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q172678"
+  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
+  "reasonEn": "This is currently the only documented breakthrough at this age.",
+  "sourceUrl": "https://english.scio.gov.cn/m/in-depth/2023-03/09/content_85156648.htm"
  },
  "43": {
-  "id": "world-Q131549",
+  "id": "discovery-Q944851",
   "companions": [
-   "world-Q131549",
+   "discovery-Q944851",
    "inventor-Q16014336"
   ],
-  "reasonZh": "克洛德·西蒙的转折得到传记资料支持。其维基数据条目连接 91 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Claude Simon’s early breakthrough is documented in the sources. Their Wikidata entry links to 91 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q131549"
+  "reasonZh": "罗伯特·埃文斯的转折得到传记资料支持。其维基数据条目连接 9 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Robert Evans’s early breakthrough is documented in the sources. Their Wikidata entry links to 9 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q944851"
  },
  "44": {
-  "id": "book-Q6003643",
+  "id": "sky-william-bradfield",
   "companions": [
-   "book-Q6003643"
+   "sky-william-bradfield"
   ],
   "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
   "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.juntadeandalucia.es/educacion/portales/web/revista-andalucia-educativa/w/maria-duenas.-escritora-2"
+  "sourceUrl": "https://australian.museum/about/history/exhibitions/trailblazers/bill-bradfield/"
  },
  "45": {
-  "id": "inventor-Q497429",
+  "id": "sky-thomas-bopp",
   "companions": [
-   "inventor-Q497429",
-   "book-Q6003643"
+   "sky-thomas-bopp",
+   "sky-yuji-hyakutake",
+   "inventor-Q497429"
   ],
-  "reasonZh": "约翰·沃克的转折得到传记资料支持。其维基数据条目连接 18 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "John Walker’s early breakthrough is documented in the sources. Their Wikidata entry links to 18 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q497429"
+  "reasonZh": "托马斯·波普的转折得到传记资料支持。其维基数据条目连接 24 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Thomas Bopp’s early breakthrough is documented in the sources. Their Wikidata entry links to 24 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q1399007"
+ },
+ "47": {
+  "id": "enterprise-Q21901",
+  "companions": [
+   "enterprise-Q21901",
+   "studio-Q235165",
+   "studio-Q4896474"
+  ],
+  "reasonZh": "约瑟芬·科克伦的转折得到传记资料支持。其维基数据条目连接 41 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Josephine Cochrane’s early breakthrough is documented in the sources. Their Wikidata entry links to 41 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q21901"
  },
  "48": {
-  "id": "world-Q83493",
+  "id": "studio-Q516924",
   "companions": [
-   "world-Q83493"
+   "studio-Q516924",
+   "enterprise-Q21901",
+   "studio-Q235165",
+   "studio-Q13560700"
   ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://downloads.bbc.co.uk/worldservice/learningenglish/britain/090519_nab_susan_boyle.pdf"
+  "reasonZh": "安德烈·博尚的转折得到传记资料支持。其维基数据条目连接 13 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "André Bauchant’s early breakthrough is documented in the sources. Their Wikidata entry links to 13 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q516924"
+ },
+ "49": {
+  "id": "studio-Q13560700",
+  "companions": [
+   "studio-Q13560700",
+   "studio-Q3129262"
+  ],
+  "reasonZh": "哈丽特·鲍尔斯的转折得到传记资料支持。其维基数据条目连接 14 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Harriet Powers’s early breakthrough is documented in the sources. Their Wikidata entry links to 14 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q13560700"
  },
  "50": {
-  "id": "world-Q4991622",
-  "companions": [
-   "world-Q4991622"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.irelandsown.ie/from-tesco-to-stardom-a-chat-with-mary-byrne/"
- },
- "52": {
   "id": "world-Q313289",
   "companions": [
    "world-Q313289",
-   "performer-Q130668129"
+   "world-Q4991622",
+   "studio-Q3129262"
   ],
   "reasonZh": "理查德·亚当斯的转折得到传记资料支持。其维基数据条目连接 49 个维基媒体站点，可作为跨地区知名度的一项参考。",
   "reasonEn": "Richard Adams’s early breakthrough is documented in the sources. Their Wikidata entry links to 49 Wikimedia sites, one indication of cross-regional recognition.",
   "sourceUrl": "https://www.wikidata.org/wiki/Q313289"
  },
+ "51": {
+  "id": "sky-carolyn-shoemaker",
+  "companions": [
+   "sky-carolyn-shoemaker",
+   "studio-Q3129262",
+   "studio-Q1680153"
+  ],
+  "reasonZh": "卡罗琳·舒梅克的转折得到传记资料支持。其维基数据条目连接 49 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Carolyn Shoemaker’s early breakthrough is documented in the sources. Their Wikidata entry links to 49 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q231618"
+ },
+ "52": {
+  "id": "discovery-Q3710503",
+  "companions": [
+   "discovery-Q3710503",
+   "studio-Q1680153",
+   "performer-Q130668129"
+  ],
+  "reasonZh": "玛乔丽·赖斯的转折得到传记资料支持。其维基数据条目连接 17 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Marjorie Rice’s early breakthrough is documented in the sources. Their Wikidata entry links to 17 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q3710503"
+ },
  "53": {
   "id": "world-Q1063796",
   "companions": [
    "world-Q1063796",
+   "discovery-Q3710503",
    "performer-Q130668129"
   ],
   "reasonZh": "查尔斯·布拉德利的转折得到传记资料支持。其维基数据条目连接 18 个维基媒体站点，可作为跨地区知名度的一项参考。",
@@ -484,60 +536,24 @@ window.featuredByAge={
   "reasonEn": "This is currently the only documented breakthrough at this age.",
   "sourceUrl": "https://daptonerecords.com/artists/charles-bradley/"
  },
- "55": {
-  "id": "book-Q29840786",
-  "companions": [
-   "book-Q29840786"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.publishersweekly.com/pw/by-topic/industry-news/comics/article/73037-fantagraphics-has-surprise-hit-in-debut-my-favorite-thing-is-monsters.html"
- },
- "57": {
-  "id": "world-Q258741",
-  "companions": [
-   "world-Q258741"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://api.pageplace.de/preview/DT0400.9780191635779_A23590460/preview-9780191635779_A23590460.pdf"
- },
  "58": {
-  "id": "breakthrough-Q13360454",
+  "id": "inventor-Q6138572",
   "companions": [
-   "breakthrough-Q13360454",
-   "inventor-Q6138572"
+   "inventor-Q6138572",
+   "studio-Q7796523"
   ],
-  "reasonZh": "张益唐的转折得到传记资料支持。其维基数据条目连接 23 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Yitang Zhang’s early breakthrough is documented in the sources. Their Wikidata entry links to 23 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q13360454"
+  "reasonZh": "詹姆斯·默里·斯潘格勒的转折得到传记资料支持。其维基数据条目连接 6 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "James Murray Spangler’s early breakthrough is documented in the sources. Their Wikidata entry links to 6 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q6138572"
  },
  "59": {
-  "id": "screen-Q232511",
+  "id": "studio-Q7796523",
   "companions": [
-   "screen-Q232511"
+   "studio-Q7796523"
   ],
   "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
   "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.tvguide.com/news/kathryn-joosten-dies-1048430/"
- },
- "60": {
-  "id": "screen-Q232511",
-  "companions": [
-   "screen-Q232511"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.tvguide.com/news/kathryn-joosten-dies-1048430/"
- },
- "61": {
-  "id": "world-Q1101186",
-  "companions": [
-   "world-Q1101186"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.abc.net.au/news/2025-03-24/cliff-young-potato-farmer-who-ran-from-sydney-to-melbourne/105023078"
+  "sourceUrl": "https://www.nga.gov/artists/38914-thornton-dial"
  },
  "63": {
   "id": "world-Q111828543",
@@ -547,15 +563,6 @@ window.featuredByAge={
   "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
   "reasonEn": "This is currently the only documented breakthrough at this age.",
   "sourceUrl": "https://www.publishersweekly.com/pw/by-topic/international/Frankfurt-Book-Fair/article/84655-copywriter-s-debut-emerges-as-big-book-at-frankfurt.html"
- },
- "66": {
-  "id": "world-Q208869",
-  "companions": [
-   "world-Q208869"
-  ],
-  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
-  "reasonEn": "This is currently the only documented breakthrough at this age.",
-  "sourceUrl": "https://www.latimes.com/archives/la-xpm-2009-jul-20-me-frank-mccourt20-story.html"
  },
  "72": {
   "id": "alfred-wallis",
@@ -593,6 +600,15 @@ window.featuredByAge={
   "reasonEn": "This is currently the only documented breakthrough at this age.",
   "sourceUrl": "https://legis.la.gov/legis/ViewDocument.aspx?d=1263504"
  },
+ "85": {
+  "id": "studio-Q862623",
+  "companions": [
+   "studio-Q862623"
+  ],
+  "reasonZh": "目前这一岁只有这则有早期经历和转折依据的档案。",
+  "reasonEn": "This is currently the only documented breakthrough at this age.",
+  "sourceUrl": "https://americanart.si.edu/artist/bill-traylor-4852"
+ },
  "92": {
   "id": "book-Q605322",
   "companions": [
@@ -603,4 +619,4 @@ window.featuredByAge={
   "sourceUrl": "https://crd.ndl.go.jp/reference/entry/index.php?id=1000324314&page=ref_view"
  }
 };
-window.auditSummary={"original":1663,"revisedOriginal":31,"priorRecognition":853,"awaiting":1632};
+window.auditSummary={"original":1663,"revisedOriginal":29,"priorRecognition":869,"awaiting":1634};

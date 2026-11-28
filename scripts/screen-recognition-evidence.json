@@ -5,32 +5,27 @@
   "commonsFile": "\"Hidden Figures\" Screening at the White House (NHQ201612150008) (cropped).jpg",
   "name": "奥克塔维娅·斯宾塞",
   "en": "Octavia Spencer",
-  "when": "2011-08",
+  "when": "1995",
   "copy": {
-   "title": "以《相助》中的米妮一角受到广泛关注",
-   "titleEn": "Minny Jackson in The Help",
-   "story": "她在改编自小说的《相助》中饰演女佣米妮。影片于 2011 年夏天上映，让观众记住了这个有自己判断和幽默感的配角。",
-   "storyEn": "In the adaptation of The Help, Spencer played Minny Jackson, a domestic worker whose wit and determination were central to the story.",
-   "before": "她从选角助理做起，1996 年在《杀戮时刻》里演过护士，此后多年出演小角色。",
-   "beforeEn": "Spencer worked in casting before taking a small part as a nurse in A Time to Kill in 1996. Other minor film and television roles followed.",
-   "breakthroughEvidence": "《阿拉巴马百科全书》明确把《相助》列为这段小角色生涯后的突破。次年获得奥斯卡奖时，她已因这部影片受到关注。",
-   "evidenceEn": "The Encyclopedia of Alabama identifies The Help as the break after years of minor parts. Its release brought recognition before the following year's Oscar."
+   "before": "她在阿拉巴马州一带为电影挑选群众演员。有导演问她想不想试镜，她担心自己没受过表演训练，始终没有迈出这一步。",
+   "beforeEn": "She worked in extras casting on films in and around Alabama. Directors had invited her to audition, but she felt unprepared and had held back.",
+   "title": "在《杀戮时刻》片场主动要求试镜，得到第一个电影角色",
+   "titleEn": "Asked to audition on A Time to Kill and landed her first film role",
+   "story": "1995 年，斯宾塞正在密西西比州参与选角。她向导演乔尔·舒马赫争取一个角色，他建议她改试护士一角，随后把这个角色给了她。",
+   "storyEn": "In 1995 Spencer was working in casting in Mississippi. She approached director Joel Schumacher about a part. He suggested she read for the nurse instead and gave her the role.",
+   "breakthroughEvidence": "她回忆，与桑德拉·布洛克拍那场戏让她有了以表演为业的信心。后来她持续获邀演出，2005 年已有行业刊物为她做专访。到《相助》上映，她入行已有十多年。",
+   "evidenceEn": "She credited that first scene with Sandra Bullock with giving her the confidence to pursue acting. More casting work followed in front of the camera, and in 2005 she was profiled in the trade press. The Help reached cinemas well over a decade after her start."
   },
   "sources": [
    {
-    "label": "阿拉巴马百科全书 · 演员生平",
-    "labelEn": "Encyclopedia of Alabama · Biography",
-    "url": "https://encyclopediaofalabama.org/article/spencer-octavia/"
+    "label": "《Backstage》· 斯宾塞回忆首个角色与此后十年",
+    "labelEn": "Backstage · Spencer on her first part and the following decade",
+    "url": "https://www.backstage.com/magazine/article/octavia-spencer-landed-role-lifetime-55399/"
    },
    {
-    "label": "美国电影学会 · 《相助》发行资料",
-    "labelEn": "American Film Institute · The Help",
-    "url": "https://catalog.afi.com/Film/68330-THE-HELP"
-   },
-   {
-    "label": "维基数据 · 出生日期",
-    "labelEn": "Wikidata · Date of birth",
-    "url": "https://www.wikidata.org/wiki/Q229254#P569"
+    "label": "《Fresh Air》口述访谈 · 从选角到试镜",
+    "labelEn": "Fresh Air · Spencer recalls the casting office and the audition",
+    "url": "https://freshairarchive.org/segments/i-always-always-fight-octavia-spencer-demanding-more-hollywood"
    }
   ]
  },
@@ -67,7 +62,11 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q172678#P569"
    }
-  ]
+  ],
+  "withdrawn": {
+   "reason": "The AFI documents his first credited feature in 1972 and contemporary reviews naming him. His stage work and organizing in Atlanta predate that appearance. The 1991 Cannes award cannot serve as his starting point.",
+   "url": "https://catalog.afi.com/Film/55063-TOGETHER-FORDAYS"
+  }
  },
  {
   "qid": "Q206659",
@@ -102,7 +101,16 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q206659#P569"
    }
-  ]
+  ],
+  "withdrawn": {
+   "reason": "Irish national television covered his central role in Wasters in 1985 and broadcast a profile devoted to his one-man show The Double Bass in February 1990, before The Treaty. In his Irish Times interview he recalled collaborating on earlier productions with Paul Mercier. The earliest personal theatrical recognition cannot be securely dated.",
+   "url": "https://www.rte.ie/archives/2020/0131/1112139-the-double-bass/",
+   "sources": [
+    "https://www.rte.ie/archives/2015/1127/749678-wasters-at-the-sfx/",
+    "https://gaeilge.irishplayography.com/play/wasters",
+    "https://www.irishtimes.com/culture/brendan-gleeson-is-no-stranger-to-low-budget-irish-films-1.1026572"
+   ]
+  }
  },
  {
   "qid": "Q228852",
@@ -172,7 +180,11 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q232511#P569"
    }
-  ]
+  ],
+  "withdrawn": {
+   "reason": "Joosten describes rising to head nurse of her hospital’s largest psychiatric unit, then winning a stage part in Gypsy in 1980. The West Wing in 1999 was a later television breakthrough.",
+   "url": "https://www.forbes.com/2009/02/11/starting-acting-career-leadership_0211_kathryn_joosten.html"
+  }
  },
  {
   "qid": "Q106481",
@@ -945,17 +957,22 @@
   "commonsFile": "20220717—Nick Cheung 張家輝, 40th Hong Kong Film Awards (00m05s) 01.jpg",
   "name": "张家辉",
   "en": "Nick Cheung",
-  "when": "1998",
+  "when": "1989-08-19",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1373935361"
+    "label": "香港电影资料馆 · 张家辉生平",
+    "labelEn": "Hong Kong Film Archive · Nick Cheung",
+    "url": "https://www.filmarchive.gov.hk/documents/6.-Research-and-Publication/06-02-Filmmakers-Search/Chinese/Nick-CHEUNG_c.pdf"
    },
    {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q3522900"
+    "label": "张家辉专访 · 离开警队与第一部主演电影",
+    "labelEn": "Nick Cheung interview · Leaving the police and his first lead",
+    "url": "https://yule.sohu.com/20090417/n263459886.shtml"
+   },
+   {
+    "label": "香港电影资料馆片目 · 上映日期",
+    "labelEn": "Hong Kong Film Archive filmography · Release date",
+    "url": "https://www.hkfilm.net/archive/hkfa.pdf"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -964,14 +981,14 @@
    }
   ],
   "copy": {
-   "title": "因出演《赌侠1999》初获关注",
-   "titleEn": "First public recognition for The Conman",
-   "story": "张家辉在 1998 年因出演《赌侠1999》开始受到关注。",
-   "storyEn": "In 1998, Nick Cheung began to gain public recognition for appearing in The Conman.",
-   "before": "早在 1996 年上映的《The Stunt Woman》里，演职员表就有张家辉的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of The Stunt Woman, released in 1996.",
-   "breakthroughEvidence": "人物传记把《赌侠1999》列在张家辉首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names The Conman when tracing the first public notice of Nick Cheung’s work."
+   "title": "从警员、场记到《壮志雄心》的男主角",
+   "titleEn": "A former police officer and script supervisor landed a lead role in Thank You, Sir",
+   "before": "他离开香港警队后曾经失业。旧同学把他介绍到李修贤的电影公司，最初做场记。",
+   "beforeEn": "After leaving the Hong Kong police, Cheung was out of work. A former classmate introduced him to Danny Lee’s production company, where he initially worked as a script supervisor.",
+   "story": "李修贤筹拍讲警校学员的电影《壮志雄心》时，让还在电影公司做幕后的张家辉演男主角。1989年8月19日，这部电影在香港上映，他24岁。",
+   "storyEn": "When Danny Lee was making Thank You, Sir, a film about police cadets, he picked Cheung for a lead role. Cheung was 24 when the film opened in Hong Kong on 19 August 1989.",
+   "breakthroughEvidence": "他在采访中回忆了失业、入行和被选为主演的经过。香港电影资料馆将此片列为他的银幕处女作。之后才有亚视的戏约和让更多人认识他的《天地豪情》。",
+   "evidenceEn": "Cheung recounted the move from unemployment to work behind the camera and then a lead role. The Hong Kong Film Archive identifies it as his first film. Television work and wider recognition for Secret of the Heart followed."
   }
  },
  {
@@ -1295,12 +1312,27 @@
   "commonsFile": "Alicia Vikander-7756 (cropped).jpg",
   "name": "艾丽西亚·维坎德",
   "en": "Alicia Vikander",
-  "when": "2008",
+  "when": "1996-04",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1387920117"
+    "label": "瑞典电影学院 · 七岁时登台",
+    "labelEn": "Swedish Film Institute · First stage engagement",
+    "url": "https://www.filminstitutet.se/en/about-us/press-service/press-archive-old/2010/alicia-vikander-swedish-shooting-star/"
+   },
+   {
+    "label": "哥德堡市博物馆 · 1996年剧目档案",
+    "labelEn": "Gothenburg City Museum · 1996 programme and cast",
+    "url": "https://samlingar.goteborgsstadsmuseum.se/carlotta/web/object/655691"
+   },
+   {
+    "label": "瑞典公共电视台 · 访问母亲",
+    "labelEn": "SVT · Her mother remembers the opera",
+    "url": "https://www.svt.se/kultur/historien-om-alicia-vikander"
+   },
+   {
+    "label": "瑞典日报 · 儿童电视分赛",
+    "labelEn": "Svenska Dagbladet · Childhood television competition",
+    "url": "https://www.svd.se/a/d467c90d-e459-3f00-bdd2-f9912c0009ab/alicia-vikander-mamma-och-julianne-moore-satt-i-mjukisbrallor-och-drack-kaffe"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1309,15 +1341,18 @@
    }
   ],
   "copy": {
-   "title": "因出演《第二条街》初获关注",
-   "titleEn": "First public recognition for Andra Avenyn",
-   "story": "艾丽西亚·维坎德在 2008 年因出演《第二条街》开始受到关注。",
-   "storyEn": "In 2008, Alicia Vikander began to gain public recognition for appearing in Andra Avenyn.",
-   "before": "她从九岁开始在哥德堡接受芭蕾训练。",
-   "beforeEn": "She began formal ballet training in Gothenburg at the age of nine.",
-   "breakthroughEvidence": "人物传记把《第二条街》列在艾丽西亚·维坎德首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Andra Avenyn when tracing the first public notice of Alicia Vikander’s work."
-  }
+   "title": "七岁时被哥德堡歌剧院选去演音乐剧",
+   "titleEn": "At seven she earned a part in a Gothenburg Opera musical",
+   "before": "她在瑞典哥德堡长大，母亲是舞台演员。小时候跟母亲去剧场，随后自己参加了儿童角色试演。",
+   "beforeEn": "Vikander grew up in Gothenburg, Sweden, spending time around the theatre where her mother worked as an actress. She went to an audition for a child’s part.",
+   "story": "她被选进比约恩·乌尔瓦厄斯与本尼·安德松创作的音乐剧《来自杜维马拉的克里斯蒂娜》，和职业演员同台。她母亲记得，七岁的女儿会指着歌剧院说那是她工作的地方。",
+   "storyEn": "She won a part alongside professionals in Björn Ulvaeus and Benny Andersson’s Kristina från Duvemåla. Her mother remembers the seven-year-old pointing to the opera house as her workplace.",
+   "breakthroughEvidence": "瑞典电影学院确认她参演时的年龄，哥德堡市博物馆的演出档案记录了1996年的演期和她的角色。1997年，她又赢得了瑞典电视台儿童才艺比赛的一场分赛。",
+   "evidenceEn": "The Swedish Film Institute gives her age. The city museum records the 1996 run and her roles. A year later she also won a heat of a televised Swedish children’s talent contest.",
+   "date": "1996年（7岁时）",
+   "dateEn": "1996 (at age seven)"
+  },
+  "until": "1996-10-02"
  },
  {
   "qid": "Q20973709",
@@ -1600,33 +1635,33 @@
   "commonsFile": "WendellPierce.jpg",
   "name": "温德·皮尔斯",
   "en": "Wendell Pierce",
-  "when": "2002",
+  "when": "1981-06",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388000387"
+    "label": "美国总统学者基金会 · 温德尔·皮尔斯",
+    "labelEn": "Presidential Scholars Foundation · Wendell Pierce, 1981 Scholar",
+    "url": "https://www.presidentialscholars.org/notable-scholars-1/2015/8/27/wendell-pierce-1981-scholar"
    },
    {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q576505"
+    "label": "Blackfilm 采访 · 皮尔斯回忆读书与选拔",
+    "labelEn": "Blackfilm · Pierce on his training and selection",
+    "url": "https://www.blackfilm.com/0208/features/i-wendellpierce.shtml"
    },
    {
-    "label": "维基数据 · 出生日期",
-    "labelEn": "Wikidata · Date of birth",
-    "url": "https://www.wikidata.org/wiki/Q727730#P569"
+    "label": "里根总统图书馆 · 1981 年典礼档案",
+    "labelEn": "Reagan Presidential Library · 1981 ceremony records",
+    "url": "https://www.reaganlibrary.gov/research/finding-aids/first-lady-office-press-office-records-1981-1989"
    }
   ],
   "copy": {
-   "title": "因出演《火线》初获关注",
-   "titleEn": "First public recognition for The Wire",
-   "story": "2002 年，温德·皮尔斯在《火线》中饰演 Bunk Moreland。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2002, Wendell Pierce became known to audiences as Bunk Moreland in The Wire.",
-   "before": "早在 1998 年上映的《Bulworth》里，演职员表就有温德·皮尔斯的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of Bulworth, released in 1998.",
-   "breakthroughEvidence": "人物传记把《火线》列在温德·皮尔斯首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names The Wire when tracing the first public notice of Wendell Pierce’s work."
+   "before": "他在新奥尔良上高中时开始认真学戏，在当地的创意艺术中心接受训练，并参加青少年艺术人才选拔。",
+   "beforeEn": "He took up serious theatre training in high school at the New Orleans Center for Creative Arts and entered the national arts talent search.",
+   "title": "高中毕业时，以戏剧表演入选美国总统艺术学者",
+   "titleEn": "Earned national recognition for acting as a high-school senior",
+   "story": "1981 届总统学者中出现了这名路易斯安那州戏剧学生的名字。那年的表彰仪式于 6 月举行，他是 17 岁。",
+   "storyEn": "The 1981 Presidential Scholars class included the teenage Louisiana actor. The national ceremony took place in June, when he was 17.",
+   "breakthroughEvidence": "基金会档案保留了他的入选记录。他接连两年回去指导新学者，随后从茱莉亚学院走上职业舞台。出演《火线》是在这次认可的二十多年以后。",
+   "evidenceEn": "The foundation records his selection and his return as an adviser to the next two classes. Training at Juilliard and professional theatre followed. The Wire came more than twenty years after this recognition."
   }
  },
  {
@@ -2085,17 +2120,27 @@
   "commonsFile": "Lee Hee-joon 02.jpg",
   "name": "李熙俊",
   "en": "Lee Hee-jun",
-  "when": "2012",
+  "when": "1998",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1383788504"
+    "label": "《首尔新闻》· 李熙俊本人谈大学和剧团",
+    "labelEn": "Seoul Shinmun · Lee on university and his first theatre work",
+    "url": "https://m.seoul.co.kr/news/2012/09/24/20120924019002"
    },
    {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q496752"
+    "label": "《每日新闻》· 李熙俊、剧团负责人回忆《阿拉丁》",
+    "labelEn": "Maeil Shinmun · Lee and his theatre director on Aladdin",
+    "url": "https://www.imaeil.com/page/view/2017060700100573404"
+   },
+   {
+    "label": "《体育东亚》· 本人访谈及1998年经历",
+    "labelEn": "Sports Dong-A · Interview and early career chronology",
+    "url": "https://sports.donga.com/ent/article/all/20200906/102813431/3"
+   },
+   {
+    "label": "OSEN · 电台访谈中的主角经历",
+    "labelEn": "OSEN · Radio interview on subsequent lead parts",
+    "url": "https://www.osen.co.kr/article/G1112383437"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -2104,15 +2149,16 @@
    }
   ],
   "copy": {
-   "title": "因出演《顺藤而上的你》初获关注",
-   "titleEn": "First public recognition for My Husband Got a Family",
-   "story": "李熙俊在 2012 年因出演《顺藤而上的你》开始受到关注。",
-   "storyEn": "In 2012, Lee Hee-jun began to gain public recognition for appearing in My Husband Got a Family.",
-   "before": "早在 2007 年上映的《Secret Sunshine》里，演职员表就有李熙俊的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of Secret Sunshine, released in 2007.",
-   "breakthroughEvidence": "人物传记把《顺藤而上的你》列在李熙俊首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names My Husband Got a Family when tracing the first public notice of Lee Hee-jun’s work."
-  }
+   "title": "从给剧团扫地到演《阿拉丁》，孩子们的掌声让他留了下来",
+   "titleEn": "A three-minute part in Aladdin persuaded him to stay with the theatre",
+   "before": "他在韩国大邱读化学工程。大学一年级的冬天，他循着一张招人海报找到当地剧团。起初的工作是扫地。",
+   "beforeEn": "Lee was studying chemical engineering in Daegu, South Korea. In the winter of his first university year he followed a recruitment poster to a local theatre troupe. His first task was to clean.",
+   "story": "剧团让他在儿童剧《阿拉丁与神灯》中演一个傻王子，只在台上待三分钟。听见孩子们的掌声，他决定继续演下去。几个月后，他已经在儿童剧里演主角。",
+   "storyEn": "The troupe gave him three minutes on stage as a foolish prince in Aladdin and the Magic Lamp. The children’s applause made him want to continue. Within months he was playing leading parts in the troupe’s children’s shows.",
+   "breakthroughEvidence": "他和剧团负责人分别回忆了这段经历。《体育东亚》年表记载他在1998年加入儿童剧团；他记得扫地一两个月后才登台，故首演保留1998至1999年的范围。",
+   "evidenceEn": "Lee and the troupe’s director recalled his early work. Sports Dong-A dates his entry into children’s theatre to 1998. Lee recalled cleaning for a month or two before going on stage, leaving 1998–99 as the window for the performance."
+  },
+  "until": "1999"
  },
  {
   "qid": "Q2789894",
@@ -2240,12 +2286,17 @@
   "commonsFile": "Drake July 2016.jpg",
   "name": "德雷克",
   "en": "Drake",
-  "when": "2001",
+  "when": "1994-10-24",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388341334"
+    "label": "《Office》· 父亲丹尼斯·格雷厄姆口述",
+    "labelEn": "Office Magazine · Interview with Dennis Graham",
+    "url": "https://officemagazine.net/node/107"
+   },
+   {
+    "label": "《GQ》· 童年与少年演员经历",
+    "labelEn": "GQ · Childhood and the later acting career",
+    "url": "https://www.gq.com/story/drake-interview-gq-april-2012"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -2254,15 +2305,16 @@
    }
   ],
   "copy": {
-   "title": "因出演《迪格拉丝中学》初获关注",
-   "titleEn": "First public recognition for Degrassi: The Next Generation",
-   "story": "2001 年，德雷克在《迪格拉丝中学》中饰演 Jimmy Brooks。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2001, Drake became known to audiences as Jimmy Brooks in Degrassi: The Next Generation.",
-   "before": "童年时，他住在多伦多西区的韦斯顿路，在附近的小学上学。",
-   "beforeEn": "He spent much of his childhood on Weston Road in Toronto’s west end and attended the local junior school.",
-   "breakthroughEvidence": "人物传记把《迪格拉丝中学》列在德雷克首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Degrassi: The Next Generation when tracing the first public notice of Drake’s work."
-  }
+   "title": "八九岁时就接到了多家品牌的平面广告",
+   "titleEn": "He booked print advertising work at eight or nine",
+   "before": "奥布里·格雷厄姆在多伦多上小学。父亲是音乐人，也做过广告演员，家里会带他去试镜。",
+   "beforeEn": "Aubrey Graham was a Toronto schoolboy. His father was a musician who had acted in commercials, and the family took him to auditions.",
+   "story": "父亲丹尼斯回忆，他最早做的是平面模特。八九岁时，他已给玩具反斗城、西尔斯百货、加拿大皇家银行和埃索做过广告。后来他才获得《迪格拉丝中学》中的吉米一角。",
+   "storyEn": "His father Dennis recalled that the first work was print modelling, with clients including Toys “R” Us, Sears, Royal Bank and Esso when Aubrey was eight or nine. The role of Jimmy Brooks on Degrassi followed.",
+   "breakthroughEvidence": "父亲的口述给出最早的职业、具体客户和大致年龄，但没有说明哪一家先找他。年代按八至九岁推算。",
+   "evidenceEn": "Dennis Graham identified the early work, named the clients and gave his son’s approximate age. He did not specify which client came first. The years are inferred from the age range."
+  },
+  "until": "1996-10-23"
  },
  {
   "qid": "Q9085587",
@@ -3136,12 +3188,22 @@
   "commonsFile": "XINLiu@Häagen-DazsEvent20210112.jpg",
   "name": "刘雨昕",
   "en": "Liu Yuxin",
-  "when": "2012",
+  "when": "2012-05",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384115227"
+    "label": "搜狐视频 · 首场比赛的个人录像",
+    "labelEn": "Sohu Video · Opening contest performances",
+    "url": "https://tv.sohu.com/xs1_11/index.shtml"
+   },
+   {
+    "label": "北京现代音乐研修学院 · 2012年采访",
+    "labelEn": "Beijing Contemporary Music Academy · 2012 winner interview",
+    "url": "https://news.bjcma.com/xgxw/hjxx/2012/09/21/8727.html"
+   },
+   {
+    "label": "北京现代音乐研修学院 · 刘雨昕回忆学舞",
+    "labelEn": "Beijing Contemporary Music Academy · Liu on her dance training",
+    "url": "https://news.bjcma.com/xgxw/sdbd/2020/06/05/15578.html"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -3150,14 +3212,14 @@
    }
   ],
   "copy": {
-   "title": "因参加《向上吧！少年》初获关注",
-   "titleEn": "First public recognition for Up Young!",
-   "story": "刘雨昕在 2012 年因参加《向上吧！少年》开始受到关注。",
-   "storyEn": "In 2012, Liu Yuxin began to gain public recognition for participating in Up Young!.",
-   "before": "她十岁学习街舞，十二岁独自到北京继续学舞。",
-   "beforeEn": "She started street dance at ten and went to Beijing on her own at twelve to continue her training.",
-   "breakthroughEvidence": "人物传记把《向上吧！少年》列在刘雨昕首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Up Young! when tracing the first public notice of Liu Yuxin’s work."
+   "title": "学生时代的机械舞登上《向上吧！少年》首场比赛",
+   "titleEn": "Her popping reached a national audience in Up Young’s opening round",
+   "before": "她小学时在兴趣班接触街舞，毕业后父母送她去北京学舞。2009年进入北音附中，此后常与同学在舞房练习。",
+   "beforeEn": "Liu discovered street dance in an after-school class. Her parents arranged for her to study dance in Beijing after primary school. She enrolled in 2009 and spent her spare hours practising with other students.",
+   "story": "2012年5月，搜狐视频播出的首场比赛已经单独剪出她的表演。这个十五岁的中学生一路晋级，凭机械舞拿到全季唯一的“最向上少年奖”。",
+   "storyEn": "In May 2012, producer Sohu Video featured her performance in its coverage of Up Young’s opening contest. The fifteen-year-old student advanced through the rounds and won the season’s top award with her popping.",
+   "breakthroughEvidence": "节目方保留了5月首场个人表演和后续晋级的记录。学校在9月采访了获奖的她，明确给出年龄、在校经历和奖项。",
+   "evidenceEn": "The producer archives her individual performance in the opening May contest and her progress through later rounds. Her school interviewed her that September and confirmed her age, training and award."
   }
  },
  {
@@ -3282,12 +3344,22 @@
   "commonsFile": "Li Gengxi-20190824.jpg",
   "name": "李庚希",
   "en": "Li Gengxi",
-  "when": "2019",
+  "when": "2015-04-22",
   "sources": [
    {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1318168991"
+    "label": "李庚希封面访问 · 回忆十五岁初见徐静蕾",
+    "labelEn": "Li Gengxi cover interview · Meeting Xu at fifteen",
+    "url": "https://www.sohu.com/a/364390585_671291"
+   },
+   {
+    "label": "国际在线 · 2017年签约新人首次公开亮相",
+    "labelEn": "China Radio International · Public introduction as a new signing",
+    "url": "https://ent.cri.cn/20170411/26b76a4e-1949-8799-a9e8-37f4d38ed071.html"
+   },
+   {
+    "label": "北京日报 · 表演训练和首个女主角",
+    "labelEn": "Beijing Daily · Training and first leading role",
+    "url": "https://news.bjd.com.cn/2024/11/20/10976068.shtml"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -3296,15 +3368,16 @@
    }
   ],
   "copy": {
-   "title": "因出演《小欢喜》初获关注",
-   "titleEn": "First public recognition for A Little Reunion",
-   "story": "李庚希在 2019 年因出演《小欢喜》开始受到关注。",
-   "storyEn": "In 2019, Li Gengxi began to gain public recognition for appearing in A Little Reunion.",
-   "before": "2018 年，她曾在电视剧《原来你还在这里》中扮演少年莫郁华。",
-   "beforeEn": "In 2018 she had played the younger Mo Yuhua in the television series Never Gone.",
-   "breakthroughEvidence": "人物传记把《小欢喜》列在李庚希首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names A Little Reunion when tracing the first public notice of Li Gengxi’s work."
-  }
+   "title": "十五岁获得徐静蕾的赏识和经纪合约",
+   "titleEn": "At fifteen she caught director Xu Jinglei’s eye and secured representation",
+   "before": "她在美国读中学，喜欢表演。父亲与徐静蕾相识，得知女儿想试一试，就安排她们见面。",
+   "beforeEn": "Li was attending secondary school in the United States and wanted to act. Her father knew director Xu Jinglei and arranged for them to meet.",
+   "story": "徐静蕾看中了她的表现力，有意将她签下。她回国接受近十个月的一对一训练，随后担任《同学两亿岁》的女主演。2017年4月剧组公开亮相时，媒体已将她介绍为徐静蕾签约的新人。",
+   "storyEn": "Xu saw promise in Li and offered to represent her. Li returned to China, trained one-to-one for about ten months and landed the lead in My Classmate from Far Far Away. She was publicly introduced as Xu’s new signing in April 2017.",
+   "breakthroughEvidence": "她在一次专访中明确说两人第一次见面时自己十五岁。签约意向源于这次会面，后来成名的《小欢喜》于2019年播出。年份范围按她口述的年龄推算。",
+   "evidenceEn": "Li recalled being fifteen at the meeting that led to the offer. Her better-known series A Little Reunion aired in 2019. The year range is inferred from her stated age."
+  },
+  "until": "2016-04-21"
  },
  {
   "qid": "Q106478462",

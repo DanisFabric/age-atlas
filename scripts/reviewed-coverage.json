@@ -1442,5 +1442,277 @@
  "design-Q1258918": {
   "qid": "Q1258918",
   "reach": 15
+ },
+ "sky-thomas-bopp": {
+  "qid": "Q1399007",
+  "reach": 24
+ },
+ "sky-yuji-hyakutake": {
+  "qid": "Q542628",
+  "reach": 20
+ },
+ "sky-kaoru-ikeya": {
+  "qid": "Q739441",
+  "reach": 19
+ },
+ "sky-tsutomu-seki": {
+  "qid": "Q453649",
+  "reach": 27
+ },
+ "sky-minoru-honda": {
+  "qid": "Q544718",
+  "reach": 16
+ },
+ "sky-asaph-hall": {
+  "qid": "Q106559",
+  "reach": 61
+ },
+ "sky-zhang-daqing": {
+  "qid": "Q197173",
+  "reach": 9
+ },
+ "sky-zhang-yuzhe": {
+  "qid": "Q716977",
+  "reach": 11
+ },
+ "sky-leslie-peltier": {
+  "qid": "Q1366848",
+  "reach": 10
+ },
+ "sky-williamina-fleming": {
+  "qid": "Q284180",
+  "reach": 48
+ },
+ "sky-donald-machholz": {
+  "qid": "Q932779",
+  "reach": 15
+ },
+ "discovery-Q3710503": {
+  "qid": "Q3710503",
+  "reach": 17
+ },
+ "discovery-Q323294": {
+  "qid": "Q323294",
+  "reach": 41
+ },
+ "discovery-Q715284": {
+  "qid": "Q715284",
+  "reach": 28
+ },
+ "discovery-Q590111": {
+  "qid": "Q590111",
+  "reach": 21
+ },
+ "discovery-Q204999": {
+  "qid": "Q204999",
+  "reach": 57
+ },
+ "discovery-Q944851": {
+  "qid": "Q944851",
+  "reach": 9
+ },
+ "discovery-Q1771279": {
+  "qid": "Q1771279",
+  "reach": 98
+ },
+ "discovery-Q557600": {
+  "qid": "Q557600",
+  "reach": 34
+ },
+ "enterprise-Q21901": {
+  "qid": "Q21901",
+  "reach": 41
+ },
+ "enterprise-Q252785": {
+  "qid": "Q252785",
+  "reach": 63
+ },
+ "enterprise-Q2727190": {
+  "qid": "Q2727190",
+  "reach": 7
+ },
+ "enterprise-Q782637": {
+  "qid": "Q782637",
+  "reach": 31
+ },
+ "enterprise-Q447773": {
+  "qid": "Q447773",
+  "reach": 21
+ },
+ "enterprise-Q467215": {
+  "qid": "Q467215",
+  "reach": 39
+ },
+ "enterprise-Q16090601": {
+  "qid": "Q16090601",
+  "reach": 6
+ },
+ "enterprise-Q447716": {
+  "qid": "Q447716",
+  "reach": 48
+ },
+ "enterprise-Q6844629": {
+  "qid": "Q6844629",
+  "reach": 7
+ },
+ "enterprise-Q1903073": {
+  "qid": "Q1903073",
+  "reach": 12
+ },
+ "enterprise-Q468364": {
+  "qid": "Q468364",
+  "reach": 55
+ },
+ "enterprise-Q29279": {
+  "qid": "Q29279",
+  "reach": 57
+ },
+ "enterprise-Q1086680": {
+  "qid": "Q1086680",
+  "reach": 25
+ },
+ "enterprise-Q982309": {
+  "qid": "Q982309",
+  "reach": 23
+ },
+ "enterprise-Q20981704": {
+  "qid": "Q20981704",
+  "reach": 6
+ },
+ "enterprise-Q352268": {
+  "qid": "Q352268",
+  "reach": 20
+ },
+ "studio-Q7796523": {
+  "qid": "Q7796523",
+  "reach": 4
+ },
+ "studio-Q1680153": {
+  "qid": "Q1680153",
+  "reach": 6
+ },
+ "studio-Q235165": {
+  "qid": "Q235165",
+  "reach": 28
+ },
+ "studio-Q10308852": {
+  "qid": "Q10308852",
+  "reach": 2
+ },
+ "studio-Q3129262": {
+  "qid": "Q3129262",
+  "reach": 8
+ },
+ "studio-Q5392913": {
+  "qid": "Q5392913",
+  "reach": 11
+ },
+ "studio-Q3156789": {
+  "qid": "Q3156789",
+  "reach": 14
+ },
+ "studio-Q2548564": {
+  "qid": "Q2548564",
+  "reach": 25
+ },
+ "studio-Q13560700": {
+  "qid": "Q13560700",
+  "reach": 14
+ },
+ "studio-Q361262": {
+  "qid": "Q361262",
+  "reach": 10
+ },
+ "studio-Q516924": {
+  "qid": "Q516924",
+  "reach": 13
+ },
+ "studio-Q2901856": {
+  "qid": "Q2901856",
+  "reach": 14
+ },
+ "studio-Q4082561": {
+  "qid": "Q4082561",
+  "reach": 44
+ },
+ "studio-Q3471115": {
+  "qid": "Q3471115",
+  "reach": 12
+ },
+ "studio-Q468816": {
+  "qid": "Q468816",
+  "reach": 18
+ },
+ "studio-Q1514491": {
+  "qid": "Q1514491",
+  "reach": 19
+ },
+ "studio-Q6674720": {
+  "qid": "Q6674720",
+  "reach": 7
+ },
+ "studio-Q124783": {
+  "qid": "Q124783",
+  "reach": 16
+ },
+ "studio-Q4896474": {
+  "qid": "Q4896474",
+  "reach": 5
+ },
+ "debut-Q235063": {
+  "qid": "Q235063",
+  "reach": 32
+ },
+ "saint-laurent": {
+  "qid": "Q171556",
+  "reach": 77
+ },
+ "sky-william-bradfield": {
+  "qid": "Q322706",
+  "reach": 10
+ },
+ "sky-carolyn-shoemaker": {
+  "qid": "Q231618",
+  "reach": 49
+ },
+ "enterprise-Q449114": {
+  "qid": "Q449114",
+  "reach": 27
+ },
+ "enterprise-Q13629368": {
+  "qid": "Q13629368",
+  "reach": 2
+ },
+ "enterprise-Q697939": {
+  "qid": "Q697939",
+  "reach": 11
+ },
+ "enterprise-Q9046044": {
+  "qid": "Q9046044",
+  "reach": 5
+ },
+ "enterprise-Q15845117": {
+  "qid": "Q15845117",
+  "reach": 16
+ },
+ "enterprise-Q4963341": {
+  "qid": "Q4963341",
+  "reach": 18
+ },
+ "age35-atsushi-sato": {
+  "qid": "Q109288345",
+  "reach": 1
+ },
+ "age35-erika-johansen": {
+  "qid": "Q31191392",
+  "reach": 2
+ },
+ "book-borges": {
+  "qid": "Q909",
+  "reach": 195
+ },
+ "performer-cesaria-evora": {
+  "qid": "Q103759",
+  "reach": 75
  }
 }

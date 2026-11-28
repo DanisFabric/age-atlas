@@ -2,16 +2,17 @@
 window.editorialBreakthroughs = [
   {
     id: 'austen', qid: 'Q36322', en: 'Jane Austen', name: '简·奥斯汀', field: '文学',
-    age: 35, year: 1811, birth: '1775年12月16日', date: '1811年10月30日',
-    before: '奥斯汀写了十多年的小说，读者主要是家人。父亲替她投过《第一印象》，遭到退稿。另一部小说《苏珊》卖出了手稿，却一直没有印行。',
-    title: '以「一位女士」署名出版《理智与情感》',
-    story: '在哥哥亨利协助下，奥斯汀自担风险，让伦敦出版商托马斯·埃杰顿印行了她第一部真正来到读者手中的小说。她当时离 36 岁生日还有七周。',
-    breakthroughEvidence: '小说获得好评。到 1813 年夏天，初版已售罄，奥斯汀从中赚得约 140 英镑。35 岁标记的是这本书面世的时刻，书的口碑和收入是在其后逐渐积累的。',
-    beforeEn: 'For more than a decade her fiction circulated mainly among family. A publisher turned down First Impressions, and a second publisher bought Susan but never brought it into print.',
-    titleEn: 'Published Sense and Sensibility under the signature “By a Lady”',
-    storyEn: 'With help from her brother Henry, Austen took the financial risk of having Thomas Egerton publish the first of her novels to reach readers. Her 36th birthday was seven weeks away.',
-    evidenceEn: 'The book drew favorable reviews. By the summer of 1813 its first edition had sold out, earning Austen about £140. Age 35 marks publication. Its readership and earnings grew afterward.',
+    age: 27, year: 1803, birth: '1775年12月16日', date: '1803年春',
+    before: '她的小说主要在亲友间传阅。父亲曾替她向出版社推荐《第一印象》，收到退稿。',
+    title: '以十英镑卖出《苏珊》的书稿',
+    story: '这一年春天，伦敦出版商克罗斯比买下她的小说《苏珊》。27 岁的奥斯汀第一次让出版商为自己的作品付钱。',
+    breakthroughEvidence: '克罗斯比买下手稿后一直没有出书。八年后，35 岁的她通过另一位出版商自费印行《理智与情感》，才第一次拥有公众读者。《苏珊》后来以《诺桑觉寺》之名在她身后出版。',
+    beforeEn: 'Her novels circulated mainly among family and friends. A publisher had turned down her father’s offer to send the manuscript of First Impressions.',
+    titleEn: 'Sold the manuscript of Susan for ten pounds',
+    storyEn: 'In the spring of 1803 the London publisher Crosby bought Susan. At 27 Austen had found a publisher willing to pay for her fiction.',
+    evidenceEn: 'Crosby held on to the manuscript without publishing it. Eight years later, at 35, Austen paid to publish Sense and Sensibility through another firm and reached the reading public for the first time. Susan appeared after her death as Northanger Abbey.',
     sources: [
+      {label:'剑桥大学出版社 · 1803 年的手稿交易',labelEn:'Cambridge University Press · The 1803 manuscript sale',url:'https://assets.cambridge.org/052182/4206/frontmatter/0521824206_frontmatter.htm'},
       {label:'简·奥斯汀故居 · 初版广告与读者反响',labelEn:'Jane Austen’s House · The contemporary advertisement and reception',url:'https://janeaustens.house/object/the-morning-chronicle-with-announcement-of-sense-and-sensibility/'},
       {label:'剑桥大学出版社 · 创作、退稿与出版年表',labelEn:'Cambridge University Press · Manuscripts and publication history',url:'https://assets.cambridge.org/052182/4362/frontmatter/0521824362_frontmatter.htm'},
       {label:'简·奥斯汀故居 · 生平年表',labelEn:'Jane Austen’s House · Biographical timeline',url:'https://janeaustens.house/jane-austen/timeline/'}
@@ -79,31 +80,32 @@ window.editorialBreakthroughs.push(
   },
   {
     id:'harper-lee',en:'Harper Lee',name:'哈珀·李',field:'文学',
-    age:34,year:1960,birth:'1926年4月28日',date:'1960年7月11日',
-    before:'李在纽约当航空公司订票员，也在工作之余写作。朋友资助了她一年的生活费，她才得以专心改写手稿。',
-    title:'《杀死一只知更鸟》出版时已获四家全国读书会选中',
-    story:'她和编辑花了数年修改小说。利平科特出版社在 7 月把书送到读者手中，出版前的读书会选书和面世后的书评让她迅速有了读者。',
-    breakthroughEvidence:'这部处女作很快登上畅销书榜，并在榜上停留 88 周。次年获得的普利策奖是此后又一次认可。',
-    beforeEn:'Lee worked as an airline reservation clerk in New York and wrote around her shifts. Friends gave her a year’s living expenses so she could work on the manuscript.',
-    titleEn:'To Kill a Mockingbird reached publication with four national book clubs already on board',
-    storyEn:'Lee spent years revising the manuscript with her editor. Lippincott released it in July, and book club selections and favorable reviews brought the debut to readers.',
-    evidenceEn:'Her first novel quickly reached the bestseller lists and remained there for 88 weeks. The Pulitzer Prize followed the next year.',
-    sources:[{label:'美国国家艺术基金会 · 创作经过与出版日',labelEn:'National Endowment for the Arts · Writing and publication',url:'https://www.arts.gov/initiatives/nea-big-read/kill-mockingbird'},{label:'美国国家艺术基金会 · 畅销记录',labelEn:'National Endowment for the Arts · Reception',url:'https://www.arts.gov/honors/medals/harper-lee'}]
-  }
-);
-window.editorialBreakthroughs.push(
+    qid:'Q182658',age:19,year:1945,birth:'1926年4月28日',date:'1945年11月',
+    before:'她在阿拉巴马州的小镇蒙罗维尔长大，自幼喜欢写作。1945 年秋，她从亨廷登学院转入阿拉巴马大学。',
+    beforeEn:'She grew up in Monroeville, Alabama, and loved writing as a child. In the autumn of 1945 she transferred from Huntingdon College to the University of Alabama.',
+    title:'在校园幽默杂志发表对当代作家的戏仿',
+    titleEn:'Published a parody of contemporary writers in the university humor magazine',
+    story:'大学杂志《Rammer Jammer》在 1945 年末的刊期中用两页刊登了她的《我们时代的几位作家》。当时她 19 岁。',
+    storyEn:'In its late-1945 issue, the university magazine Rammer Jammer gave two pages to her piece Some Writers of Our Times. She was 19.',
+    breakthroughEvidence:'杂志留下了署名作品，她后来还担任了这本杂志的编辑。1956 年她在纽约找到文学经纪人，朋友也资助她专心写作。《杀死一只知更鸟》到 1960 年才出版。',
+    evidenceEn:'The issue preserves the published piece. Lee later edited the magazine herself. In 1956 she secured a literary agent in New York and friends financed a year of writing. To Kill a Mockingbird appeared in 1960.',
+    sources:[
+      {label:'《美国文学史》· 引用的 1945 年原刊页码',labelEn:'American Literary History · Citation of the 1945 magazine issue',url:'https://psi329.cankaya.edu.tr/uploads/files/Jay%2C%20The%20Dilemma%20of%20To%20Kill%20a%20Mockingbird%20%282015%29.pdf'},
+      {label:'蒙罗县博物馆 · 成长、编辑经历与首部长篇',labelEn:'Monroe County Museum · Childhood, magazine editorship and first novel',url:'https://www.monroecountymuseum.org/harper-lee-timeline'},
+      {label:'安德鲁·纳伯格经纪公司 · 签约与后来的赞助',labelEn:'Andrew Nurnberg Associates · Representation and subsequent support',url:'https://www.andrewnurnberg.com/authors/harper-lee/'}]
+  },
   {
     id:'wallace-stevens',en:'Wallace Stevens',name:'华莱士·史蒂文斯',field:'文学',
-    age:35,year:1914,birth:'1879年10月2日',date:'1914年11月',
-    before:'在哈佛读书时，他就给校刊投过诗。离开学校后，他读法律、在纽约工作。35 岁生日前，他的作品也曾刊于《Trend》，当时他还没有出版诗集。',
-    title:'四首组诗《阶段》登上《诗刊》的战争专号',
-    story:'1914 年 11 月，编辑哈丽雅特·门罗选登了他的四首诗。读者今天仍可以翻到当月的《诗刊》，看到组诗的原文。',
-    breakthroughEvidence:'美国国家图书基金会把这次刊载记为他开始得到诗坛普遍关注的时刻。九年后，他的第一部诗集《风琴》才出版。',
-    beforeEn:'He contributed verse to a Harvard student publication, trained in law, and worked in New York. Trend had printed poems before his 35th birthday, but he had yet to publish a collection.',
-    titleEn:'Four poems appeared as Phases in a wartime issue of Poetry',
-    storyEn:'Editor Harriet Monroe selected four of his poems for the November 1914 issue. The original sequence can still be read in the magazine’s archive.',
-    evidenceEn:'The National Book Foundation dates the beginning of wider recognition to this issue of Poetry. His first collection, Harmonium, followed nine years later.',
-    sources:[{label:'美国国家图书基金会 · 最早反响与生日',labelEn:'National Book Foundation · Early recognition and birth date',url:'https://www.nationalbook.org/people/wallace-stevens/'},{label:'《诗刊》 · 1914 年 11 月原作',labelEn:'Poetry · The November 1914 publication',url:'https://www.poetryfoundation.org/poetrymagazine/poems/12986/phases'},{label:'格拉斯哥大学 · 早期发表年表',labelEn:'University of Glasgow · Publication chronology',url:'https://theses.gla.ac.uk/1675/1/2003birdphd.pdf'}]
+    age:16,year:1896,birth:'1879年10月2日',birthEn:'2 October 1879',date:'1896年3月',dateEn:'March 1896',
+    title:'十六岁时，他的文章赢得当地报纸设立的写作奖',
+    titleEn:'Won a local newspaper’s essay prize at sixteen',
+    before:'他在宾夕法尼亚州雷丁长大，父亲是律师。就读当地男子中学时，他开始写作，后来还参与编辑校刊。',
+    beforeEn:'He grew up in Reading, Pennsylvania, the son of a lawyer. At the local boys’ high school he began writing and later helped edit a student publication.',
+    story:'1896 年三月，他在学校的修辞比赛中获得《雷丁鹰报》最佳文章奖。奖品是两册书，两本的扉页都写下了他的姓名、奖项和月份。',
+    storyEn:'In March 1896 he won the Reading Eagle prize for best essay in his school’s rhetoric competition. Both books he received bore inscriptions recording his name, the award and the month.',
+    breakthroughEvidence:'研究者在他的藏书中找到了这两册奖品。此后他又获演说金牌，在哈佛的校刊上发表诗作。1914 年《诗刊》发表《阶段》时，他已写作和发表多年。',
+    evidenceEn:'Researchers identified the prize volumes in his library. An oratory medal and publication in Harvard student magazines followed. By the time Poetry printed Phases in 1914, Stevens had been writing for readers for years.',
+    sources:[{label:'《华莱士·史蒂文斯期刊》· 题赠在获奖书扉页上的记录',labelEn:'The Wallace Stevens Journal · Inscriptions in the prize books',url:'https://wallacestevens.com/wp-content/uploads/2016/05/Vol.-2-No.-3-and-4-Fall-1978.pdf'},{label:'亨廷顿图书馆 · 史蒂文斯文书和哈佛校刊发表史',labelEn:'Huntington Library · Stevens papers and Harvard publications',url:'https://oac.cdlib.org/findaid/ark%3A%2F13030%2Ftf3489n60h'},{label:'美国国家图书基金会 · 诗歌生涯',labelEn:'National Book Foundation · Later poetry career',url:'https://www.nationalbook.org/people/wallace-stevens/'}]
   },
   {
     id:'edgar-rice-burroughs',en:'Edgar Rice Burroughs',name:'埃德加·赖斯·巴勒斯',field:'文学',
