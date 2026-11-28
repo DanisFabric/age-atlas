@@ -259,7 +259,7 @@
   "commonsFile": "Namkoong Min 2025.png",
   "name": "南宫珉",
   "en": "Namkoong Min",
-  "when": "2005",
+  "when": "2005-08",
   "copy": {
    "title": "通过家庭剧《玫瑰色人生》被观众认识",
    "titleEn": "A recurring role in My Rosy Life",
@@ -282,9 +282,124 @@
     "url": "https://en.wikipedia.org/wiki/My_Rosy_Life"
    },
    {
+    "label": "KBS · 原始播出时间",
+    "labelEn": "KBS World · Original transmission period",
+    "url": "https://world.kbs.co.kr/service/contents_view.htm?board_seq=271047&id=&lang=e&menu_cate=moviedrama&page=46"
+   },
+   {
     "label": "维基数据 · 出生日期",
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q412342#P569"
+   }
+  ]
+ },
+ {
+  "qid": "Q228766",
+  "dob": "1985-04-17",
+  "commonsFile": "Rooney Mara at Berlinale 2024.jpg",
+  "name": "鲁妮·玛拉",
+  "en": "Rooney Mara",
+  "when": "2009-07-15",
+  "copy": {
+   "title": "入选《Filmmaker》独立电影新人名单",
+   "titleEn": "Named a new face of independent film",
+   "story": "2009 年夏，《Filmmaker》向业内人士打听值得关注的新演员，玛拉的名字被反复提起。编辑把她选进当年的 25 位独立电影新人。",
+   "storyEn": "When Filmmaker’s editors asked industry professionals which emerging actors stood out, Mara’s name kept coming up. They selected her for the summer issue’s 25 New Faces of Independent Film.",
+   "before": "此前她在《The Winning Season》《Dare》等独立电影中出演配角，尚未为大众所熟悉。",
+   "beforeEn": "She had worked in supporting roles in independent features including The Winning Season and Dare, while remaining little known to the wider public.",
+   "breakthroughEvidence": "提名她的期刊保留了当年的征询过程、选人说明和发布日期。她次年才在《社交网络》中亮相。",
+   "evidenceEn": "The original magazine describes its survey, explains the selection and records the announcement date. Her appearance in The Social Network followed a year later."
+  },
+  "sources": [
+   {
+    "label": "《Filmmaker》· 2009年新人专题",
+    "labelEn": "Filmmaker · Original 2009 profile",
+    "url": "https://filmmakermagazine.com/archives/issues/summer2009/25faces_5.php"
+   },
+   {
+    "label": "《Filmmaker》· 7月15日公布名单",
+    "labelEn": "Filmmaker · July 15 announcement",
+    "url": "https://filmmakermagazine.com/4262-filmmakers-25-new-faces/"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q228766#P569"
+   }
+  ]
+ },
+ {
+  "qid": "Q8064709",
+  "dob": "1966-10-24",
+  "commonsFile": "Zahn McClarnon by Gage Skidmore.jpg",
+  "name": "扎恩·迈克拉农",
+  "en": "Zahn McClarnon",
+  "when": "2005-06",
+  "copy": {
+   "title": "在迷你剧《西部风云》中扮演“奔狐”",
+   "titleEn": "Running Fox in Into the West",
+   "story": "他在电视迷你剧《西部风云》中饰演奔狐。奥马哈中央高中基金会回顾其生涯时，把这次演出列为他首个重要机会。",
+   "storyEn": "He played Running Fox in the miniseries Into the West. The Central High School Foundation in Omaha describes this as the first major break in his career.",
+   "before": "他从地方剧院开始演戏，搬到洛杉矶后多年接演电视剧里的小角色。",
+   "beforeEn": "He started in regional theatre and spent years taking small television roles after moving to Los Angeles.",
+   "breakthroughEvidence": "他母校的名人堂传记把《西部风云》放在后来的《西镇警魂》《冰血暴》之前，并明确辨认了首次突破。",
+   "evidenceEn": "His school’s Hall of Fame biography identifies Into the West as his first break, before his later recognition in Longmire and Fargo."
+  },
+  "sources": [
+   {
+    "label": "奥马哈中央高中名人堂 · 生涯传记",
+    "labelEn": "Central High School Hall of Fame · Career biography",
+    "url": "https://chsfomaha.org/halloffame/zahn-mcclarnon/"
+   },
+   {
+    "label": "首集演职员表 · 奔狐",
+    "labelEn": "Opening episode · Running Fox cast credit",
+    "url": "https://www.imdb.com/title/tt1319915/fullcredits/"
+   },
+   {
+    "label": "剧集档案 · 2005年夏季播期",
+    "labelEn": "Series archive · Summer 2005 broadcasts",
+    "url": "https://thetvdb.com/series/into-the-west"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q8064709#P569"
+   }
+  ]
+ },
+ {
+  "qid": "Q95068",
+  "dob": "1916-07-01",
+  "commonsFile": "Olivia de Havilland, 1948 (cropped).jpg",
+  "name": "奥利维娅·德哈维兰",
+  "en": "Olivia de Havilland",
+  "when": "1934-09",
+  "copy": {
+   "title": "从候补演员走上好莱坞露天剧场的开幕舞台",
+   "titleEn": "An understudy becomes Hermia at the Hollywood Bowl",
+   "story": "她原是《仲夏夜之梦》中赫米娅的候补演员，临时接替主演，在好莱坞露天剧场的开幕夜登台，随后随剧组巡演。导演又选她出演电影版，她由此迈入电影业。",
+   "storyEn": "Initially an understudy, she stepped in as Hermia on opening night at the Hollywood Bowl and toured with the production. The director then cast her in the film version, opening the way to her screen career.",
+   "before": "就在那年春天，她刚从加州洛斯加托斯高中毕业，原计划凭奖学金去米尔斯学院学戏剧。",
+   "beforeEn": "She had graduated from Los Gatos High School that spring and won a scholarship to study drama at Mills College in the autumn.",
+   "breakthroughEvidence": "美国国家艺术基金会将这次舞台演出与紧随其后的银幕机会联系起来。《时代》也从这次临场顶替追溯她的专业生涯。",
+   "evidenceEn": "The National Endowment for the Arts links the stage appearance to her screen casting. TIME also traces her professional breakthrough to this unexpected promotion."
+  },
+  "sources": [
+   {
+    "label": "美国国家艺术基金会 · 奥利维娅·德哈维兰",
+    "labelEn": "National Endowment for the Arts · Olivia de Havilland",
+    "url": "https://www.arts.gov/honors/medals/olivia-de-havilland"
+   },
+   {
+    "label": "《时代》档案 · 候补演员如何获得机会",
+    "labelEn": "TIME archive · From understudy to professional lead",
+    "url": "https://time.com/archive/6601905/cinema-shocker/"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q95068#P569"
    }
   ]
  },
@@ -294,7 +409,7 @@
   "commonsFile": "Morris Chestnut in 2010 by Gage Skidmore.jpg",
   "name": "摩里斯·切斯塔特",
   "en": "Morris Chestnut",
-  "when": "1991",
+  "when": "1991-05-13",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -305,6 +420,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q896103"
+   },
+   {
+    "label": "美国电影学会 · 戛纳首映",
+    "labelEn": "American Film Institute · Cannes premiere",
+    "url": "https://catalog.afi.com/Film/58786-BOYZ-N-THE-HOOD"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -468,12 +588,42 @@
   }
  },
  {
+  "qid": "Q561067",
+  "dob": "1948-09-04",
+  "commonsFile": "Michael Berryman 2007.png",
+  "name": "迈克尔·贝里曼",
+  "en": "Michael Berryman",
+  "when": "1975",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386007435"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q561067#P569"
+   }
+  ],
+  "copy": {
+   "title": "因出演《飞越疯人院》初获关注",
+   "titleEn": "First public recognition for One Flew Over the Cuckoo's Nest",
+   "story": "迈克尔·贝里曼在 1975 年因出演《飞越疯人院》开始受到关注。",
+   "storyEn": "In 1975, Michael Berryman began to gain public recognition for appearing in One Flew Over the Cuckoo's Nest.",
+   "before": "进入电影业之前，他是一名花店店员。",
+   "beforeEn": "Before he began working in film, he worked as a florist.",
+   "breakthroughEvidence": "人物传记把《飞越疯人院》列在迈克尔·贝里曼首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names One Flew Over the Cuckoo's Nest when tracing the first public notice of Michael Berryman’s work."
+  }
+ },
+ {
   "qid": "Q57147",
   "dob": "1977-04-02",
   "commonsFile": "Michael Fassbender at the 83rd Venice International Film Festival (3).jpg",
   "name": "迈克尔·法斯宾德",
   "en": "Michael Fassbender",
-  "when": "2008",
+  "when": "2008-05",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -489,6 +639,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q1637811"
+   },
+   {
+    "label": "戛纳电影节 · 《饥饿》放映档案",
+    "labelEn": "Festival de Cannes · Hunger screening record",
+    "url": "https://www.festival-cannes.com/en/f/hunger/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -567,38 +722,32 @@
   }
  },
  {
-  "qid": "Q8064709",
-  "dob": "1966-10-24",
-  "commonsFile": "Zahn McClarnon by Gage Skidmore.jpg",
-  "name": "扎恩·麦克拉农",
-  "en": "Zahn McClarnon",
-  "when": "2012",
+  "qid": "Q481860",
+  "dob": "1974-07-27",
+  "name": "Amy Hathaway",
+  "en": "Amy Hathaway",
+  "when": "1989",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
     "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1381814514"
-   },
-   {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q2365679"
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371519696"
    },
    {
     "label": "维基数据 · 出生日期",
     "labelEn": "Wikidata · Date of birth",
-    "url": "https://www.wikidata.org/wiki/Q8064709#P569"
+    "url": "https://www.wikidata.org/wiki/Q481860#P569"
    }
   ],
   "copy": {
-   "title": "因出演《西镇警魂》初获关注",
-   "titleEn": "First public recognition for Longmire",
-   "story": "2012 年，扎恩·麦克拉农在《西镇警魂》中饰演 Mathias。观众开始通过这个角色认识这位演员。",
-   "storyEn": "In 2012, Zahn McClarnon became known to audiences as Mathias in Longmire.",
-   "before": "早在 2009 年上映的《誓不遗忘》里，演职员表就有扎恩·麦克拉农的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of Not Forgotten, released in 2009.",
-   "breakthroughEvidence": "人物传记把《西镇警魂》列在扎恩·麦克拉农首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names Longmire when tracing the first public notice of Zahn McClarnon’s work."
+   "title": "因出演《我的两个爸爸》初获关注",
+   "titleEn": "First public recognition for My Two Dads",
+   "story": "1989 年，Amy Hathaway在《我的两个爸爸》中饰演 Shelby Haskell。观众开始通过这个角色认识这位演员。",
+   "storyEn": "In 1989, Amy Hathaway became known to audiences as Shelby Haskell in My Two Dads.",
+   "before": "1988 年，她出演了电视电影《Mutts》。",
+   "beforeEn": "She had appeared in the 1988 television film Mutts.",
+   "breakthroughEvidence": "人物传记把《我的两个爸爸》列在Amy Hathaway首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names My Two Dads when tracing the first public notice of Amy Hathaway’s work."
   }
  },
  {
@@ -701,6 +850,36 @@
   }
  },
  {
+  "qid": "Q229651",
+  "dob": "1992-03-13",
+  "commonsFile": "Kaya Scodelario at the 2025 Toronto International Film Festival (cropped).jpg",
+  "name": "卡雅·斯考达里奥",
+  "en": "Kaya Scodelario",
+  "when": "2007",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386314709"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q229651#P569"
+   }
+  ],
+  "copy": {
+   "title": "因出演《皮囊》初获关注",
+   "titleEn": "First public recognition for Skins",
+   "story": "2007 年，卡雅·斯考达里奥在《皮囊》中饰演 Effy Stonem。观众开始通过这个角色认识这位演员。",
+   "storyEn": "In 2007, Kaya Scodelario became known to audiences as Effy Stonem in Skins.",
+   "before": "十四岁时，她没有任何表演经验，却在试镜后拿到了艾菲的角色。",
+   "beforeEn": "She was fourteen and had no acting experience when she was cast as Effy.",
+   "breakthroughEvidence": "人物传记把《皮囊》列在卡雅·斯考达里奥首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names Skins when tracing the first public notice of Kaya Scodelario’s work."
+  }
+ },
+ {
   "qid": "Q510546",
   "dob": "1980-11-16",
   "commonsFile": "Alexa Havins 2011 Comic-Con International.jpg",
@@ -796,6 +975,36 @@
   }
  },
  {
+  "qid": "Q183178",
+  "dob": "1964-10-03",
+  "commonsFile": "Clive Owen (Children of men) cropped.jpg",
+  "name": "克里夫·欧文",
+  "en": "Clive Owen",
+  "when": "1990",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383090948"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q183178#P569"
+   }
+  ],
+  "copy": {
+   "title": "因出演《Chancer》初获关注",
+   "titleEn": "First public recognition for Chancer",
+   "story": "克里夫·欧文在 1990 年因出演《Chancer》开始受到关注。",
+   "storyEn": "In 1990, Clive Owen began to gain public recognition for appearing in Chancer.",
+   "before": "离开皇家戏剧艺术学院后，他在青年维克剧院演过几部莎士比亚作品。",
+   "beforeEn": "After leaving the Royal Academy of Dramatic Art, he acted in Shakespeare productions at the Young Vic.",
+   "breakthroughEvidence": "人物传记把《Chancer》列在克里夫·欧文首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names Chancer when tracing the first public notice of Clive Owen’s work."
+  }
+ },
+ {
   "qid": "Q215523",
   "dob": "1981-12-27",
   "commonsFile": "Emilie de Ravin 2016.jpg",
@@ -831,7 +1040,7 @@
   "commonsFile": "Émilie Dequenne This Is Our Land - IFFR 2017 (cropped).jpg",
   "name": "爱蜜丽·德奎恩",
   "en": "Émilie Dequenne",
-  "when": "1999",
+  "when": "1999-05",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -842,6 +1051,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q1907380"
+   },
+   {
+    "label": "戛纳电影节 · 《罗塞塔》表演奖",
+    "labelEn": "Festival de Cannes · Acting award for Rosetta",
+    "url": "https://www.festival-cannes.com/en/retrospective/1999/palmares/"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -858,6 +1072,41 @@
    "beforeEn": "At twelve, she joined the Académie de Musique et des Arts de la Parole in Saint-Ghislain, Belgium.",
    "breakthroughEvidence": "人物传记把《罗塞塔》列在爱蜜丽·德奎恩首次引起关注的作品之中。",
    "evidenceEn": "The career biography names Rosetta when tracing the first public notice of Émilie Dequenne’s work."
+  }
+ },
+ {
+  "qid": "Q314659",
+  "dob": "1981-10-01",
+  "commonsFile": "Rupert Friend-8712.jpg",
+  "name": "鲁珀特·弗兰德",
+  "en": "Rupert Friend",
+  "when": "2004",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386743990"
+   },
+   {
+    "label": "转折作品 · 作品档案",
+    "labelEn": "Breakthrough work · Production record",
+    "url": "https://www.wikidata.org/wiki/Q633307"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q314659#P569"
+   }
+  ],
+  "copy": {
+   "title": "因出演《浪荡子》初获关注",
+   "titleEn": "First public recognition for The Libertine",
+   "story": "鲁珀特·弗兰德在 2004 年因出演《浪荡子》开始受到关注。",
+   "storyEn": "In 2004, Rupert Friend began to gain public recognition for appearing in The Libertine.",
+   "before": "戏剧学校三年级时，他在《拉勒米计划》里演过几个小角色，一位选角导演由此注意到他。",
+   "beforeEn": "In his third year at drama school he played small parts in The Laramie Project, where a casting director spotted him.",
+   "breakthroughEvidence": "人物传记把《浪荡子》列在鲁珀特·弗兰德首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names The Libertine when tracing the first public notice of Rupert Friend’s work."
   }
  },
  {
@@ -971,7 +1220,7 @@
   "commonsFile": "Dakota Fanning SAG AWARDS 2020 (cropped).jpg",
   "name": "达科塔·范宁",
   "en": "Dakota Fanning",
-  "when": "2001",
+  "when": "2001-12",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -982,6 +1231,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q640387"
+   },
+   {
+    "label": "美国电影学会 · 洛杉矶与纽约上映时间",
+    "labelEn": "American Film Institute · Los Angeles and New York openings",
+    "url": "https://catalog.afi.com/Catalog/moviedetails/62048"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1101,7 +1355,7 @@
   "commonsFile": "Jacob Tremblay by Gage Skidmore.jpg",
   "name": "雅各布·特伦布莱",
   "en": "Jacob Tremblay",
-  "when": "2015",
+  "when": "2015-09",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -1117,6 +1371,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q18703032"
+   },
+   {
+    "label": "《Screen International》· 特柳赖德电影节放映",
+    "labelEn": "Screen International · Telluride screening",
+    "url": "https://www.screendaily.com/festivals/telluride-unveils-2015-line-up/5092467.article"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -1371,46 +1630,6 @@
   }
  },
  {
-  "qid": "Q228766",
-  "dob": "1985-04-17",
-  "commonsFile": "Rooney Mara at Berlinale 2024.jpg",
-  "name": "鲁妮·玛拉",
-  "en": "Rooney Mara",
-  "when": "2010",
-  "sources": [
-   {
-    "label": "英文人物传记 · 首次受到关注的记载",
-    "labelEn": "Career biography · First recognition",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1388482173"
-   },
-   {
-    "label": "此前作品 · 演职员与发行资料",
-    "labelEn": "Earlier work · Credits and release dates",
-    "url": "https://www.wikidata.org/wiki/Q5504145"
-   },
-   {
-    "label": "转折作品 · 作品档案",
-    "labelEn": "Breakthrough work · Production record",
-    "url": "https://www.wikidata.org/wiki/Q185888"
-   },
-   {
-    "label": "维基数据 · 出生日期",
-    "labelEn": "Wikidata · Date of birth",
-    "url": "https://www.wikidata.org/wiki/Q228766#P569"
-   }
-  ],
-  "copy": {
-   "title": "因出演《社交网络》初获关注",
-   "titleEn": "First public recognition for The Social Network",
-   "story": "鲁妮·玛拉在 2010 年因出演《社交网络》开始受到关注。",
-   "storyEn": "In 2010, Rooney Mara began to gain public recognition for appearing in The Social Network.",
-   "before": "早在 2009 年上映的《Friends (With Benefits)》里，演职员表就有鲁妮·玛拉的名字。",
-   "beforeEn": "An earlier screen credit can be found in the cast of Friends (With Benefits), released in 2009.",
-   "breakthroughEvidence": "人物传记把《社交网络》列在鲁妮·玛拉首次引起关注的作品之中。",
-   "evidenceEn": "The career biography names The Social Network when tracing the first public notice of Rooney Mara’s work."
-  }
- },
- {
   "qid": "Q36767",
   "dob": "1986-05-13",
   "commonsFile": "Robert Pattinson Venice Film Festival (cropped).jpg",
@@ -1486,7 +1705,7 @@
   "commonsFile": "John Boyega by Gage Skidmore.jpg",
   "name": "约翰·波义加",
   "en": "John Boyega",
-  "when": "2011",
+  "when": "2011-03-12",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -1497,6 +1716,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q757865"
+   },
+   {
+    "label": "《街区大作战》· 西南偏南首映日期",
+    "labelEn": "Attack the Block · SXSW premiere date",
+    "url": "https://en.wikipedia.org/wiki/Attack_the_Block"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -2011,12 +2235,42 @@
   }
  },
  {
+  "qid": "Q33240",
+  "dob": "1986-10-24",
+  "commonsFile": "Drake July 2016.jpg",
+  "name": "德雷克",
+  "en": "Drake",
+  "when": "2001",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388341334"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q33240#P569"
+   }
+  ],
+  "copy": {
+   "title": "因出演《迪格拉丝中学》初获关注",
+   "titleEn": "First public recognition for Degrassi: The Next Generation",
+   "story": "2001 年，德雷克在《迪格拉丝中学》中饰演 Jimmy Brooks。观众开始通过这个角色认识这位演员。",
+   "storyEn": "In 2001, Drake became known to audiences as Jimmy Brooks in Degrassi: The Next Generation.",
+   "before": "童年时，他住在多伦多西区的韦斯顿路，在附近的小学上学。",
+   "beforeEn": "He spent much of his childhood on Weston Road in Toronto’s west end and attended the local junior school.",
+   "breakthroughEvidence": "人物传记把《迪格拉丝中学》列在德雷克首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names Degrassi: The Next Generation when tracing the first public notice of Drake’s work."
+  }
+ },
+ {
   "qid": "Q9085587",
   "dob": "2001-08-27",
   "commonsFile": "ZHANG ZIFENG 2019.jpg",
   "name": "张子枫",
   "en": "Zhang Zifeng",
-  "when": "2010",
+  "when": "2010-07-12",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -2027,6 +2281,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q389303"
+   },
+   {
+    "label": "《大公报》· 唐山全球首映报道",
+    "labelEn": "Ta Kung Pao · Report from the Tangshan world premiere",
+    "url": "https://dw-media.tkww.hk/epaper/tkp/20100714/C2_Screen.pdf"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -2842,6 +3101,36 @@
   }
  },
  {
+  "qid": "Q29561472",
+  "dob": "1993-05-13",
+  "commonsFile": "Morgan Wallen performing at Bank of America Stadium.png",
+  "name": "摩根·沃伦",
+  "en": "Morgan Wallen",
+  "when": "2014",
+  "sources": [
+   {
+    "label": "英文人物传记 · 首次受到关注的记载",
+    "labelEn": "Career biography · First recognition",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387420970"
+   },
+   {
+    "label": "维基数据 · 出生日期",
+    "labelEn": "Wikidata · Date of birth",
+    "url": "https://www.wikidata.org/wiki/Q29561472#P569"
+   }
+  ],
+  "copy": {
+   "title": "因参加《美国之声》初获关注",
+   "titleEn": "First public recognition for The Voice",
+   "story": "摩根·沃伦在 2014 年因参加《美国之声》开始受到关注。",
+   "storyEn": "In 2014, Morgan Wallen began to gain public recognition for participating in The Voice.",
+   "before": "少年时他打棒球，后来转而专注音乐，十八岁开始自学吉他。",
+   "beforeEn": "After playing baseball as a teenager, he turned to music and started teaching himself guitar at eighteen.",
+   "breakthroughEvidence": "人物传记把《美国之声》列在摩根·沃伦首次引起关注的作品之中。",
+   "evidenceEn": "The career biography names The Voice when tracing the first public notice of Morgan Wallen’s work."
+  }
+ },
+ {
   "qid": "Q95946165",
   "dob": "1997-04-20",
   "commonsFile": "XINLiu@Häagen-DazsEvent20210112.jpg",
@@ -3112,7 +3401,7 @@
   "dob": "1988-07-17",
   "name": "莎莫·比施尔",
   "en": "Summer Bishil",
-  "when": "2007",
+  "when": "2007-09-08",
   "sources": [
    {
     "label": "英文人物传记 · 首次受到关注的记载",
@@ -3128,6 +3417,11 @@
     "label": "转折作品 · 作品档案",
     "labelEn": "Breakthrough work · Production record",
     "url": "https://www.wikidata.org/wiki/Q1628899"
+   },
+   {
+    "label": "电影档案 · 多伦多电影节全球首映",
+    "labelEn": "Film record · World premiere at Toronto",
+    "url": "https://en.wikipedia.org/wiki/Towelhead_(film)"
    },
    {
     "label": "维基数据 · 出生日期",

@@ -146,48 +146,50 @@ async function loadImage(url){
   const image=new Image();image.decoding='async';image.alt='';
   image.src=url;await image.decode();return image;
 }
+function mountPortrait(layer,image,asset,late){
+  const neededWidth=innerWidth<=600?innerWidth:innerWidth*.75;
+  layer.classList.toggle('archive-print',neededWidth/image.naturalWidth>1.32);
+  layer.style.setProperty('--source-width',image.naturalWidth+'px');
+  layer.style.setProperty('--portrait-ground','url("'+encodeURI(image.src).replaceAll('"','%22')+'")');
+  if(late) image.classList.add('late-portrait');
+  layer.replaceChildren(image);
+  currentPhoto=asset;
+  $('[data-action="credit"]').hidden=false;
+}
+function mountTitle(layer,person){
+  const sheet=document.createElement('div'), year=document.createElement('span'), signature=document.createElement('strong');
+  sheet.className='type-ground';year.textContent=person.year;signature.textContent=person.en;
+  sheet.append(year,signature);layer.replaceChildren(sheet);
+  layer.classList.remove('archive-print');
+  currentPhoto=null;$('[data-action="credit"]').hidden=true;
+}
 async function showScene(person,immediate=false){
   const token=++sceneToken,asset=portrait(person);
   syncRuler();
-  let image=null;
-  if(asset && !badImages.has(person.id)){
-    try{image=await Promise.race([loadImage(fullImage(person,asset)),new Promise((_,reject)=>setTimeout(()=>reject(new Error('Image timeout')),asset.file?6000:3200))]);}
-    catch{badImages.add(person.id);}
-  }
-  if(token!==sceneToken) return;
-  if(!immediate && !reducedMotion.matches){
-    $('#feature').classList.add('leaving');
-    await new Promise(resolve=>setTimeout(resolve,150));
-    if(token!==sceneToken) return;
-  }
+  const request=asset && !badImages.has(person.id)
+    ? loadImage(fullImage(person,asset)).catch(()=>{badImages.add(person.id);return null;})
+    : Promise.resolve(null);
+  const transition=immediate || reducedMotion.matches ? 0 : 150;
+  if(transition) $('#feature').classList.add('leaving');
+  let ready=null;
+  request.then(image=>{ready=image;});
+  // Never make an age change wait on a remote archive server.
+  if(transition) await new Promise(resolve=>setTimeout(resolve,transition));
+  else await Promise.race([request,new Promise(resolve=>setTimeout(resolve,75))]);
+  if(token!==sceneToken)return;
   currentPerson=person;
-  updateShelf();
-  const exposures=$$('.exposure');
-  const next=immediate?displayedScene:1-displayedScene;
-  const layer=exposures[next];
-  layer.replaceChildren();
-  const needsMount=image && (innerWidth<=600?innerWidth:innerWidth*.75)/image.naturalWidth>1.32;
-  layer.classList.toggle('archive-print',Boolean(needsMount));
-  if(image){
-    layer.style.setProperty('--source-width',image.naturalWidth+'px');
-    layer.style.setProperty('--portrait-ground','url("'+encodeURI(image.src).replaceAll('"','%22')+'")');
-    layer.append(image);
-  }
-  else{
-    const type=document.createElement('div');type.className='type-ground';
-    const year=document.createElement('span'), signature=document.createElement('strong');
-    year.textContent=person.year;signature.textContent=person.en;
-    type.append(year,signature);layer.append(type);
-  }
-  layer.style.setProperty('--focus',person.id==='armstrong'?'50% 24%':(asset?.position||'50% 28%'));
-  layer.style.setProperty('--mobile-focus',person.id==='armstrong'?'58% 0%':(asset?.position||'50% 16%'));
-  layer.classList.add('active');
-  exposures[1-next].classList.remove('active');
-  displayedScene=next;
-  currentPhoto=image?asset:null;
-  $('[data-action="credit"]').hidden=!currentPhoto;
-  updateFeature(person);
+  const exposures=$$('.exposure'),next=immediate?displayedScene:1-displayedScene,layer=exposures[next];
+  layer.style.setProperty('--focus',asset?.position||'50% 28%');
+  layer.style.setProperty('--mobile-focus',asset?.position||'50% 16%');
+  if(ready)mountPortrait(layer,ready,asset,false);
+  else mountTitle(layer,person);
+  layer.classList.add('active');exposures[1-next].classList.remove('active');
+  displayedScene=next;updateFeature(person);updateShelf();
   $('#feature').classList.remove('leaving');
+  if(!ready){
+    const image=await request;
+    if(token===sceneToken && image)mountPortrait(layer,image,asset,true);
+  }
 }
 function ageAtPosition(position){
   const low=Math.floor(position),high=Math.min(ages.length-1,low+1);
@@ -393,11 +395,13 @@ function showMethod(){
   openRecord=null;
   const count=numberFormat.format(people.length);
   const intro=localized('这里有 '+count+' 位人物的起步经历。每篇都交代此前的生活、打开局面的那件事，以及谁最早作出了回应。','These '+count+' stories trace the start of a career. Each describes the person’s earlier life, a turning point and the first evidence that others took notice.');
+  const review=window.auditSummary;
+  const progress=localized('其中 '+review.revisedOriginal+' 位已有新的起点档案，另有 '+review.awaiting+' 位仍待补证。','Of these, '+review.revisedOriginal+' have a revised story and '+review.awaiting+' await evidence.');
   const notes=[
     [localized('怎样判断起点','What qualifies'),localized('读者购买、同行采用、首次引起关注的作品或委任，都可以成为依据。已经成名后的奖项、改行或走向国际，不作为首次突破。','Readers buying a work, peers adopting a discovery, or a first role that drew attention can mark a beginning. A later honor, career change or international expansion after earlier recognition does not qualify.')],
-    [tr('年龄与事件'),localized('年龄按生日计算。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在相邻刻度都可找到同一篇档案。','Ages are completed years at the stated event. Reception can follow months or years later. If the sources establish only a year spanning a birthday, the story displays an age range and appears at both ticks.')],
+    [tr('年龄与事件'),localized('有出生日期时按周岁计算。主办方的同期公告直接记载年龄时，沿用该记录。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在相邻刻度都可找到同一篇档案。','Ages are calculated from birthdays or taken from contemporary records that explicitly give the person’s age. Reception can follow months or years later. If the sources establish only a year spanning a birthday, the story displays an age range and appears at both ticks.')],
     [tr('选择依据'),localized('每个年龄优先展出有确切年龄、且其后作品或贡献影响深远的人物。同龄代表属于编辑选择，档案中可查看依据。','The first portrait at each age is an editorial choice, weighing documented age and the reach of the person’s subsequent contribution. Its entry explains the choice.')],
-    [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')],
+    [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')+' '+progress],
     [tr('人物肖像'),localized('肖像可能摄于人物成名之后。点击图片来源可以查看原图、作者和许可。','Portraits may date from later life. Open the image credit for the original, the photographer or artist, and the license.')],
     [tr('沿刻度行走'),tr('上下滚动或滑动即可切换年龄，也可以用方向键逐个查看。点击同龄人物可更换肖像，点击年龄数字旁的下拉键可跳转。收藏保存在当前浏览器。')]
   ];

@@ -40,6 +40,8 @@ function cohortText(age) { return localized('同在 '+age+' 岁','At age '+age);
 function peopleCount(n) { return localized(n+' 位人物',n+(n===1?' person':' people')); }
 function dateText(value) {
   if(language!=='en') return value;
+  const half=String(value).match(/^(\d{4})年([上下])半年$/);
+  if(half)return (half[2]==='上'?'First half of ':'Second half of ')+half[1];
   const season=String(value).match(/^(\d{4})年([春夏秋冬])$/);
   if(season)return ({春:'Spring',夏:'Summer',秋:'Autumn',冬:'Winter'})[season[2]]+' '+season[1];
   const match=String(value).match(/^(\d{4})年(?:(\d{1,2})月)?(?:(\d{1,2})日)?$/);

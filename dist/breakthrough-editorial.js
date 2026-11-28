@@ -119,3 +119,115 @@ window.editorialBreakthroughs.push(
     sources:[{label:'巴勒斯与编辑 · 往来书信目录及原文',labelEn:'Burroughs–Metcalf correspondence · Letters and chronology',url:'https://www.erbzine.com/mag28/2833.html'},{label:'埃德加·赖斯·巴勒斯公司 · 作者自述与生平',labelEn:'Edgar Rice Burroughs, Inc. · Author’s account and biography',url:'https://www.erbzine.com/mag13/1371.html'}]
   }
 );
+window.editorialBreakthroughs.push(...[
+  {
+    "id": "shinichi-ishizuka",
+    "name": "石塚真一",
+    "en": "Shinichi Ishizuka",
+    "field": "艺术",
+    "age": 30,
+    "birth": "1971年10月23日",
+    "year": 2001,
+    "date": "2001年12月",
+    "title": "漫画《This First Step》入选小学馆新人漫画大奖",
+    "before": "他任职的公司倒闭后，决定学画漫画。",
+    "story": "2001 年 12 月，评委在第 49 届小学馆新人漫画大奖的一般部门选中他的作品。",
+    "breakthroughEvidence": "这是出版社对他早期漫画的认可。两年后，他开始连载攀登题材的《岳》。",
+    "titleEn": "This First Step was selected in Shogakukan’s New Comic Awards",
+    "beforeEn": "After the company he worked for closed, he decided to learn to draw manga.",
+    "storyEn": "The judges selected his work in the general division of Shogakukan’s 49th New Comic Awards in December 2001.",
+    "evidenceEn": "This early recognition from the publisher preceded his mountaineering series Gaku, which began serialization two years later.",
+    "sources": [
+      {
+        "label": "小学馆 · 历届获选作品",
+        "labelEn": "Shogakukan · Award register",
+        "url": "https://shincomi.shogakukan.co.jp/winner/list.html"
+      },
+      {
+        "label": "作者访谈 · 转行与漫画生涯",
+        "labelEn": "Tokyo FM · Author interview",
+        "url": "https://www.tfm.co.jp/wonderfuljourney/20230211.html"
+      },
+      {
+        "label": "小学馆 · 创作年表",
+        "labelEn": "Shogakukan · Career chronology",
+        "url": "https://www.shogakukan.co.jp/storage/files/article/2021/20170123.pdf"
+      },
+      {
+        "label": "作品官网 · 作者生平",
+        "labelEn": "Blue Giant · Author biography",
+        "url": "https://bluegiant.jp/first/profile/"
+      }
+    ]
+  },
+  {
+    "id": "akiko-itoyama",
+    "name": "丝山秋子",
+    "en": "Akiko Itoyama",
+    "field": "文学",
+    "age": 36,
+    "birth": "1966年11月22日",
+    "year": 2003,
+    "date": "2003年上半年",
+    "title": "凭《イッツ・オンリー・トーク》获得《文学界》新人奖",
+    "before": "她曾在住宅设备公司做销售。1999 年开始写小说，2001 年离开公司。",
+    "story": "《文学界》的第 96 届新人奖选中了她的小说《イッツ・オンリー・トーク》，作品由此发表。",
+    "breakthroughEvidence": "这次评选把她介绍给文学杂志的读者，开启了她的职业写作生涯。芥川奖是后来的事。",
+    "titleEn": "It’s Only Talk won the Bungakukai Prize for New Writers",
+    "beforeEn": "She worked in sales for a housing equipment manufacturer. She began writing fiction in 1999 and left the company in 2001.",
+    "storyEn": "The literary magazine Bungakukai selected her novella for its 96th prize for new writers and brought it into print.",
+    "evidenceEn": "This selection brought her fiction to magazine readers and marked her professional debut. Her Akutagawa Prize came later.",
+    "sources": [
+      {
+        "label": "东京艺术剧场 · 生平",
+        "labelEn": "Tokyo Metropolitan Theatre · Biography",
+        "url": "https://www.geigeki.jp/wp-content/uploads/2023/08/t353_charao_1.pdf"
+      },
+      {
+        "label": "日本国立国会图书馆 · 刊物存档",
+        "labelEn": "National Diet Library · Magazine archive",
+        "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I000000021076-i6092436"
+      },
+      {
+        "label": "日本文学翻译计划 · 作者生平",
+        "labelEn": "Japanese Literature Publishing Project · Biography",
+        "url": "https://www.jlpp.go.jp/jp/works/author04_03.html"
+      }
+    ]
+  },
+  {
+    "id": "ushio-hatakeyama",
+    "name": "畠山丑雄",
+    "en": "Ushio Hatakeyama",
+    "field": "文学",
+    "age": 23,
+    "birth": "1992年",
+    "year": 2015,
+    "date": "2015年8月30日",
+    "title": "在京都大学读书时以《地底的记忆》获得文艺赏",
+    "before": "他是京都大学文学部学生。上大学后开始认真阅读小说，也开始写自己的故事。",
+    "story": "河出书房新社公布，第 52 届文艺赏选中了他的《地の底の記憶》，并在当年的公告中注明他 23 岁。",
+    "breakthroughEvidence": "这部作品开启了他的小说家生涯。出版社随后以单行本发行了这部获奖手稿。",
+    "titleEn": "Won the Bungei Prize for Chi no Soko no Kioku as a university student",
+    "beforeEn": "An undergraduate in literature at Kyoto University, he had begun reading novels seriously and writing fiction after enrolling.",
+    "storyEn": "The publisher named his manuscript a winner of the 52nd Bungei Prize. Its contemporary announcement identifies him as 23.",
+    "evidenceEn": "This manuscript marked his debut as a novelist. Kawade Shobo Shinsha went on to publish it as a book.",
+    "sources": [
+      {
+        "label": "河出书房新社 · 获奖公告与年龄",
+        "labelEn": "Kawade · Award announcement and age",
+        "url": "https://www.kawade.co.jp/news/2015/09/-52.html"
+      },
+      {
+        "label": "河出书房新社 · 初版书目",
+        "labelEn": "Kawade · First edition",
+        "url": "https://www.kawade.co.jp/np/isbn/9784309024301/"
+      },
+      {
+        "label": "京都市 · 创作经历",
+        "labelEn": "City of Kyoto · Writing career",
+        "url": "https://www.city.kyoto.lg.jp/bunshi/cmsfiles/contents/0000349/349516/houdou.pdf"
+      }
+    ]
+  }
+]);

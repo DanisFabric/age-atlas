@@ -43,5 +43,9 @@ for(const [age,group] of groups){
  const reason=selections[p.en]||generic;
  featured[age]={id:p.id,reasonZh:reason[0],reasonEn:reason[1],sourceUrl:reason[2]||(!selections[p.en] && group.length>1 && rank?.qid?'https://www.wikidata.org/wiki/'+rank.qid:p.sources[0].url)};
 }
-fs.writeFileSync(path.join(root,'featured.js'),'window.featuredByAge='+JSON.stringify(featured,null,1)+';\n');
+require(path.join(root,'audit-ledger.js'));
+const revisedOriginal=window.auditLedger.filter(old=>people.some(p=>p.id===old.id || (old.qid && p.qid===old.qid) || p.en.toLowerCase()===old.en.toLowerCase())).length;
+const auditSummary={original:window.auditLedger.length,revisedOriginal,awaiting:window.auditLedger.length-revisedOriginal};
+fs.writeFileSync(path.join(root,'featured.js'),'window.featuredByAge='+JSON.stringify(featured,null,1)+';\nwindow.auditSummary='+JSON.stringify(auditSummary)+';\n');
+console.log(revisedOriginal+' earlier subjects have a revised entry; '+auditSummary.awaiting+' original entries withheld');
 console.log(ids.size+' reviewed people, '+groups.size+' ticks; at 35: '+groups.get(35).length);

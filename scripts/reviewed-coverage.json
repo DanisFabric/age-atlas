@@ -95,6 +95,22 @@
   "qid": "Q76655",
   "reach": 29
  },
+ "breakthrough-Q1290": {
+  "qid": "Q1290",
+  "reach": 196
+ },
+ "breakthrough-Q165749": {
+  "qid": "Q165749",
+  "reach": 42
+ },
+ "nobel-13": {
+  "qid": "Q36488",
+  "reach": 130
+ },
+ "breakthrough-Q867690": {
+  "qid": "Q867690",
+  "reach": 30
+ },
  "world-Q83493": {
   "qid": "Q83493",
   "reach": 81
@@ -154,6 +170,38 @@
  "world-Q313289": {
   "qid": "Q313289",
   "reach": 49
+ },
+ "world-Q127332": {
+  "qid": "Q127332",
+  "reach": 135
+ },
+ "world-Q193116": {
+  "qid": "Q193116",
+  "reach": 87
+ },
+ "world-Q93620": {
+  "qid": "Q93620",
+  "reach": 58
+ },
+ "world-Q466032": {
+  "qid": "Q466032",
+  "reach": 25
+ },
+ "world-Q240515": {
+  "qid": "Q240515",
+  "reach": 31
+ },
+ "world-Q513262": {
+  "qid": "Q513262",
+  "reach": 13
+ },
+ "world-Q448964": {
+  "qid": "Q448964",
+  "reach": 29
+ },
+ "world-Q258741": {
+  "qid": "Q258741",
+  "reach": 47
  },
  "world-Q382266": {
   "qid": "Q382266",
@@ -303,6 +351,22 @@
   "qid": "Q10359323",
   "reach": 2
  },
+ "screen-Q412342": {
+  "qid": "Q412342",
+  "reach": 23
+ },
+ "screen-Q228766": {
+  "qid": "Q228766",
+  "reach": 63
+ },
+ "screen-Q8064709": {
+  "qid": "Q8064709",
+  "reach": 23
+ },
+ "screen-Q95068": {
+  "qid": "Q95068",
+  "reach": 86
+ },
  "screen-Q472053": {
   "qid": "Q472053",
   "reach": 30
@@ -323,6 +387,10 @@
   "qid": "Q188018",
   "reach": 72
  },
+ "screen-Q561067": {
+  "qid": "Q561067",
+  "reach": 29
+ },
  "screen-Q57147": {
   "qid": "Q57147",
   "reach": 74
@@ -335,9 +403,9 @@
   "qid": "Q3265596",
   "reach": 18
  },
- "screen-Q8064709": {
-  "qid": "Q8064709",
-  "reach": 23
+ "screen-Q481860": {
+  "qid": "Q481860",
+  "reach": 6
  },
  "screen-Q2734945": {
   "qid": "Q2734945",
@@ -351,6 +419,10 @@
   "qid": "Q2637984",
   "reach": 13
  },
+ "screen-Q229651": {
+  "qid": "Q229651",
+  "reach": 53
+ },
  "screen-Q510546": {
   "qid": "Q510546",
   "reach": 14
@@ -359,13 +431,13 @@
   "qid": "Q229465",
   "reach": 38
  },
- "screen-Q931613": {
-  "qid": "Q931613",
-  "reach": 35
- },
  "screen-Q701930": {
   "qid": "Q701930",
   "reach": 20
+ },
+ "screen-Q183178": {
+  "qid": "Q183178",
+  "reach": 61
  },
  "screen-Q215523": {
   "qid": "Q215523",
@@ -374,6 +446,10 @@
  "screen-Q259968": {
   "qid": "Q259968",
   "reach": 41
+ },
+ "screen-Q314659": {
+  "qid": "Q314659",
+  "reach": 37
  },
  "screen-Q470244": {
   "qid": "Q470244",
@@ -386,10 +462,6 @@
  "screen-Q42574": {
   "qid": "Q42574",
   "reach": 120
- },
- "screen-Q266179": {
-  "qid": "Q266179",
-  "reach": 24
  },
  "screen-Q115541": {
   "qid": "Q115541",
@@ -413,10 +485,6 @@
  },
  "screen-Q18328857": {
   "qid": "Q18328857",
-  "reach": 13
- },
- "screen-Q27917057": {
-  "qid": "Q27917057",
   "reach": 13
  },
  "screen-Q867813": {
@@ -443,10 +511,6 @@
   "qid": "Q727730",
   "reach": 30
  },
- "screen-Q228766": {
-  "qid": "Q228766",
-  "reach": 63
- },
  "screen-Q36767": {
   "qid": "Q36767",
   "reach": 94
@@ -458,10 +522,6 @@
  "screen-Q1699385": {
   "qid": "Q1699385",
   "reach": 55
- },
- "screen-Q412342": {
-  "qid": "Q412342",
-  "reach": 23
  },
  "screen-Q106275": {
   "qid": "Q106275",
@@ -499,10 +559,6 @@
   "qid": "Q484575",
   "reach": 34
  },
- "screen-Q269742": {
-  "qid": "Q269742",
-  "reach": 37
- },
  "screen-Q492701": {
   "qid": "Q492701",
   "reach": 27
@@ -523,13 +579,13 @@
   "qid": "Q497785",
   "reach": 46
  },
- "screen-Q18653730": {
-  "qid": "Q18653730",
-  "reach": 12
- },
  "screen-Q80563990": {
   "qid": "Q80563990",
   "reach": 18
+ },
+ "screen-Q33240": {
+  "qid": "Q33240",
+  "reach": 90
  },
  "screen-Q9085587": {
   "qid": "Q9085587",
@@ -635,6 +691,10 @@
   "qid": "Q8262242",
   "reach": 3
  },
+ "screen-Q29561472": {
+  "qid": "Q29561472",
+  "reach": 29
+ },
  "screen-Q95946165": {
   "qid": "Q95946165",
   "reach": 7
@@ -674,5 +734,61 @@
  "screen-Q261748": {
   "qid": "Q261748",
   "reach": 24
+ },
+ "shinichi-ishizuka": {
+  "qid": "Q11585479",
+  "reach": 7
+ },
+ "akiko-itoyama": {
+  "qid": "Q371080",
+  "reach": 9
+ },
+ "world-Q34474": {
+  "qid": "Q34474",
+  "reach": 160
+ },
+ "world-Q1403": {
+  "qid": "Q1403",
+  "reach": 135
+ },
+ "world-Q131549": {
+  "qid": "Q131549",
+  "reach": 91
+ },
+ "world-Q274334": {
+  "qid": "Q274334",
+  "reach": 123
+ },
+ "world-Q18143": {
+  "qid": "Q18143",
+  "reach": 106
+ },
+ "world-Q80871": {
+  "qid": "Q80871",
+  "reach": 126
+ },
+ "world-Q40826": {
+  "qid": "Q40826",
+  "reach": 135
+ },
+ "world-Q80095": {
+  "qid": "Q80095",
+  "reach": 108
+ },
+ "world-Q23114": {
+  "qid": "Q23114",
+  "reach": 128
+ },
+ "world-Q80889": {
+  "qid": "Q80889",
+  "reach": 118
+ },
+ "world-Q44183": {
+  "qid": "Q44183",
+  "reach": 119
+ },
+ "world-Q40874": {
+  "qid": "Q40874",
+  "reach": 135
  }
 }
