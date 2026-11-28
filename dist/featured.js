@@ -42,10 +42,10 @@ window.featuredByAge={
   "sourceUrl": "https://www.wikidata.org/wiki/Q1290"
  },
  "17": {
-  "id": "world-Q27643209",
-  "reasonZh": "达拉的转折得到传记资料支持。其维基数据条目连接 50 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Dara’s early breakthrough is documented in the sources. Their Wikidata entry links to 50 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q27643209"
+  "id": "saint-laurent",
+  "reasonZh": "这次竞赛把他从奥兰带到巴黎时装界。他后来执掌迪奥，又创办了影响几代设计师的同名时装屋。",
+  "reasonEn": "This competition brought him from Oran to the Paris fashion world. He went on to lead Dior and establish the house that bears his name.",
+  "sourceUrl": "https://www.museeyslmarrakech.com/en/yves-saint-laurent/"
  },
  "18": {
   "id": "screen-Q95068",
@@ -138,10 +138,10 @@ window.featuredByAge={
   "sourceUrl": "https://www.wikidata.org/wiki/Q37193"
  },
  "33": {
-  "id": "world-Q346565",
-  "reasonZh": "比尔·威瑟斯的转折得到传记资料支持。其维基数据条目连接 46 个维基媒体站点，可作为跨地区知名度的一项参考。",
-  "reasonEn": "Bill Withers’s early breakthrough is documented in the sources. Their Wikidata entry links to 46 Wikimedia sites, one indication of cross-regional recognition.",
-  "sourceUrl": "https://www.wikidata.org/wiki/Q346565"
+  "id": "world-Q42402",
+  "reasonZh": "安德烈·波切利的转折得到传记资料支持。其维基数据条目连接 98 个维基媒体站点，可作为跨地区知名度的一项参考。",
+  "reasonEn": "Andrea Bocelli’s early breakthrough is documented in the sources. Their Wikidata entry links to 98 Wikimedia sites, one indication of cross-regional recognition.",
+  "sourceUrl": "https://www.wikidata.org/wiki/Q42402"
  },
  "34": {
   "id": "harper-lee",
@@ -288,4 +288,4 @@ window.featuredByAge={
   "sourceUrl": "https://womenshistory.si.edu/blog/grandma-moses-folk-art-took-her-farm-fame"
  }
 };
-window.auditSummary={"original":1663,"revisedOriginal":27,"awaiting":1636};
+window.auditSummary={"original":1663,"revisedOriginal":29,"priorRecognition":853,"awaiting":1634};

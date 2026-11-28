@@ -231,3 +231,29 @@ window.editorialBreakthroughs.push(...[
     ]
   }
 ]);
+window.editorialBreakthroughs.push(
+  {
+    id:'debut-Q235063',qid:'Q235063',en:'Maya Lin',name:'林璎',field:'艺术',age:21,year:1981,birth:'1959年10月5日',date:'1981年5月',
+    title:'匿名提交的越战纪念碑设计获评委一致选中',
+    before:'她在耶鲁读本科，把华盛顿纪念碑的设计作为课堂作业。参赛时，她和职业建筑师一样，只在方案上留下编号。',
+    story:'1,421 份参赛作品中，评委一致选中了 1026 号。揭开作者身份后，人们才知道这两面嵌入大地的纪念墙出自一名 21 岁学生之手。',
+    breakthroughEvidence:'竞赛把一份课堂设计变成了全国性的公共委托。以此方案建成的越战退伍军人纪念碑次年在华盛顿落成。',
+    titleEn:'Her anonymous design won the Vietnam Veterans Memorial competition',
+    beforeEn:'An undergraduate at Yale, Lin developed the design for a class. Like the professional architects who entered, she submitted it under a number.',
+    storyEn:'The jury unanimously chose entry 1026 from 1,421 submissions. Only after selection did the judges learn that the two walls set into the earth had been designed by a 21-year-old student.',
+    evidenceEn:'The competition turned a class project into a national public commission. The completed memorial was dedicated in Washington the following year.',
+    sources:[{label:'越战退伍军人纪念基金 · 获选设计',labelEn:'Vietnam Veterans Memorial Fund · The winning design',url:'https://www.vvmf.org/userfiles/files/Chapter%204%20FINAL%20020617.pdf'},{label:'美国国家公园管理局 · 纪念碑沿革',labelEn:'National Park Service · Memorial history',url:'https://www.nps.gov/vive/learn/historyculture/vvmoverview.htm'}]
+  },
+  {
+    id:'saint-laurent',en:'Yves Saint Laurent',name:'伊夫·圣洛朗',field:'潮流',age:17,year:1953,birth:'1936年8月1日',date:'1953年',
+    title:'一幅连衣裙设计在巴黎获得国际羊毛秘书处竞赛三等奖',
+    before:'在阿尔及利亚奥兰长大时，他喜欢看戏，为纸制舞台设计布景、服装。十几岁时，他把自己的服装设计画寄往巴黎参赛。',
+    story:'他刚满 17 岁，一幅连衣裙设计便在这项业内竞赛中获奖。他第一次到巴黎，并有机会把作品展示给时装界人士。',
+    breakthroughEvidence:'圣洛朗博物馆把这次三等奖记录在 1953 年。翌年他再次参赛，得了头奖。以自己名字发布第一个系列则已是九年之后。',
+    titleEn:'A dress sketch won third prize in the International Wool Secretariat competition',
+    beforeEn:'Growing up in Oran, he designed scenery and costumes for a paper theatre. As a teenager he sent sketches to a fashion competition in Paris.',
+    storyEn:'Shortly after his seventeenth birthday, one of his dress designs won a prize from the industry jury. On his first visit to Paris he was able to show his work to people in fashion.',
+    evidenceEn:'The Saint Laurent museum dates the third prize to 1953. He won first prize the following year. His first collection under his own label came nine years after that initial recognition.',
+    sources:[{label:'巴黎圣洛朗博物馆 · 早年作品与首次获奖',labelEn:'Musée Yves Saint Laurent Paris · Early years and first prize recognition',url:'https://museeyslparis.com/en/stories/enfance-et-jeunesse-dyves-saint-laurent'},{label:'巴黎圣洛朗博物馆 · 首次赴巴黎',labelEn:'Musée Yves Saint Laurent Paris · First visit to Paris',url:'https://museeyslparis.com/en/biography/premier-sejour-a-paris'}]
+  }
+);

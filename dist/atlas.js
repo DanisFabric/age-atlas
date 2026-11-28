@@ -319,7 +319,7 @@ function detail(person){
   content+='<div class="dates"><span>'+tr('出生')+' · '+escapeHtml(dateText(person.birth))+'</span><span>'+tr('事件')+' · '+escapeHtml(dateText(person.date))+'</span></div><h3 class="detail-label">'+tr('资料出处')+'</h3><ul class="source-list">'+links+'</ul>';
   const art=portrait(person);
   if(art)content+='<p class="image-attribution">'+sourceLink(tr('肖像')+' · '+art.credit,art.source)+'&ensp;'+sourceLink(art.license,art.licenseUrl)+'</p>';
-  const go=localized('进入 '+person.age+' 岁长廊','Visit age '+person.age);
+  const go=localized('在长廊中查看','View in the gallery');
   content+='<div class="detail-buttons"><button class="primary" data-action="go-detail">'+go+'</button><button class="secondary" data-action="save-detail"></button></div>';
   dialog(name,'PERSON ARCHIVE',content);updateDetailSave(person);
 }
@@ -358,21 +358,25 @@ function showAges(){
   const cells=ages.map(age=>'<button data-jump="'+age+'" aria-current="'+(age===ages[currentIndex])+'"><b>'+age+'</b><small>'+localized(groups.get(age).length+' 人',peopleCount(groups.get(age).length))+'</small></button>').join('');
   dialog(tr('跳转年龄'),'AGE DIRECTORY','<h2 id="drawer-title">'+tr('跳转年龄')+'</h2><p class="sub">'+tr('每一格都是有档案可读的年纪。选中一个年龄，进入那一年的长廊。')+'</p><div class="age-grid">'+cells+'</div><button class="method-btn" data-action="method">'+tr('收录与年龄计算说明')+'</button>');
 }
-let auditQuery='', auditPage=0, auditLoading;
+let auditQuery='', auditFilter='', auditPage=0, auditLoading;
 function auditMatch(old){
   return byId.get(old.id) || people.find(p=>(old.qid && p.qid===old.qid) || normalized(p.en)===normalized(old.en));
 }
 function renderAuditRows(){
   const key=normalized(auditQuery);
-  const rows=window.auditLedger.filter(p=>!key || [p.name,p.en].some(v=>normalized(v).includes(key)));
+  const rows=window.auditLedger.filter(p=>{
+    if(auditFilter==='earlier' && !p.earlier || auditFilter==='revised' && !auditMatch(p))return false;
+    return !key || [p.name,p.en].some(v=>normalized(v).includes(key));
+  });
   const perPage=16, pages=Math.max(1,Math.ceil(rows.length/perPage));
   auditPage=Math.min(auditPage,pages-1);
   $('#audit-tally').textContent=peopleCount(rows.length);
   $('#audit-rows').innerHTML=rows.slice(auditPage*perPage,(auditPage+1)*perPage).map(old=>{
     const revised=auditMatch(old);
+    const earlier=old.earlier ? '<div class="prior-evidence"><small>'+localized('此前已有认可','Evidence of earlier recognition')+' · '+old.earlier.year+'</small><p>'+escapeHtml(localized(old.earlier.title,old.earlier.titleEn))+' '+sourceLink(tr('来源'),old.earlier.url)+'</p></div>' : '';
     const status=revised ? '<button class="method-btn" data-detail="'+escapeHtml(revised.id)+'">'+localized('阅读已复核的起点','Read the revised breakthrough')+' · '+ageText(recordAge(revised))+'</button>' : '<small>'+localized('已撤下 · 尚缺足以确定起点的资料','Withdrawn · Early career evidence needed')+'</small>';
-    const explanation=old.qid==='Q937' ? '<p>'+localized('1905 年他在专利局任职时已发表光电效应论文。此后数年，普朗克等人逐步关注他的工作。现有资料没有把最初的认可限定在一个年龄。','He published his photoelectric paper in 1905 while working at the patent office. Recognition from peers including Max Planck developed over the following years. The sources do not identify one age for that transition.')+' '+sourceLink(localized('牛津学术出版社 · 早期认可','Oxford Academic · Early recognition'),'https://academic.oup.com/book/62264/chapter-abstract/551613168')+'</p>' : old.id==='jackson' ? '<p>'+localized('个人首张专辑前，迈克尔已经以杰克逊五人组主唱身份在选秀舞台和唱片排行榜取得成功。','Jackson had already had success at talent contests and on the record charts as the lead singer of the Jackson 5 before his first solo album.')+' '+sourceLink(localized('沙利文节目档案','Ed Sullivan Show archive'),'https://www.edsullivan.com/artists/jackson-5/')+'</p>' : '';
-    return '<article class="audit-row"><b>'+escapeHtml(personName(old))+'</b><p>'+localized('原节点','Earlier entry')+' · '+ageText(old.age)+' · '+sourceLink(entryTextForAudit(old),old.url)+'</p>'+explanation+status+'</article>';
+    const explanation=old.qid==='Q937' ? '<p>'+localized('1905 年他在专利局任职时已发表光电效应论文。此后数年，普朗克等人逐步关注他的工作。现有资料没有把最初的认可限定在一个年龄。','He published his photoelectric paper in 1905 while working at the patent office. Recognition from peers including Max Planck developed over the following years. The sources do not identify one age for that transition.')+' '+sourceLink(localized('牛津学术出版社 · 早期认可','Oxford Academic · Early recognition'),'https://academic.oup.com/book/62264/chapter-abstract/551613168')+'</p>' : '';
+    return '<article class="audit-row"><b>'+escapeHtml(personName(old))+'</b><p>'+localized('原节点','Earlier entry')+' · '+ageText(old.age)+' · '+sourceLink(entryTextForAudit(old),old.url)+'</p>'+earlier+explanation+status+'</article>';
   }).join('');
   $('#audit-pages').innerHTML=pages<2?'':'<button data-audit-delta="-1" '+(auditPage===0?'disabled':'')+'>'+tr('上一页')+'</button><small>'+(auditPage+1)+' / '+pages+'</small><button data-audit-delta="1" '+(auditPage+1===pages?'disabled':'')+'>'+tr('下一页')+'</button>';
 }
@@ -380,7 +384,8 @@ function entryTextForAudit(old){return localized(old.title,old.titleEn);}
 async function showAudit(){
   openRecord=null;listState=null;
   const title=localized('原有节点的复核记录','Review of the original milestones');
-  dialog(title,'COLLECTION REVIEW','<h2 id="drawer-title">'+title+'</h2><p class="body-copy">'+localized('这里保留旧版人物及其原来关联的事件，便于查询每个节点的处理结果。','Look up an earlier entry to see its former milestone and whether a revised story is available.')+'</p><label class="search-wrap">'+icon('search')+'<input type="search" id="audit-search" aria-label="'+localized('查找原有人物','Find an original entry')+'" placeholder="'+localized('输入人物姓名','Enter a name')+'" value="'+escapeHtml(auditQuery)+'"></label><p class="list-tally" id="audit-tally"></p><div id="audit-rows"></div><div id="audit-pages" class="pager"></div>');
+  const auditOptions=[['',localized('全部处理结果','All review outcomes')],['earlier',localized('已找到更早认可','Earlier recognition documented')],['revised',localized('已补充起点档案','Revised breakthrough available')]].map(([v,t])=>'<option value="'+v+'" '+(v===auditFilter?'selected':'')+'>'+t+'</option>').join('');
+  dialog(title,'COLLECTION REVIEW','<h2 id="drawer-title">'+title+'</h2><p class="body-copy">'+localized('这里保留旧版人物及其原来关联的事件，便于查询每个节点的处理结果。','Look up an earlier entry to see its former milestone and whether a revised story is available.')+'</p><div class="dialog-tools"><label class="search-wrap">'+icon('search')+'<input type="search" id="audit-search" aria-label="'+localized('查找原有人物','Find an original entry')+'" placeholder="'+localized('输入人物姓名','Enter a name')+'" value="'+escapeHtml(auditQuery)+'"></label><select id="review-outcome" aria-label="'+localized('筛选处理结果','Filter review outcomes')+'">'+auditOptions+'</select></div><p class="list-tally" id="audit-tally"></p><div id="audit-rows"></div><div id="audit-pages" class="pager"></div>');
   if(!window.auditLedger){
     auditLoading ||= new Promise((resolve,reject)=>{
       const script=document.createElement('script');script.src='audit-ledger.js';script.onload=resolve;script.onerror=()=>{script.remove();reject();};document.head.append(script);
@@ -388,6 +393,7 @@ async function showAudit(){
     try{await auditLoading;}catch{auditLoading=null;if($('#audit-rows')) $('#audit-rows').textContent=localized('复核记录暂时无法载入，请重新打开。','The review could not load. Reopen it to try again.');return;}
   }
   if(dialogView!=='COLLECTION REVIEW' || !$('#drawer').open) return;
+  $('#review-outcome').onchange=e=>{auditFilter=e.target.value;auditPage=0;renderAuditRows();};
   $('#audit-search').oninput=e=>{auditQuery=e.target.value;auditPage=0;renderAuditRows();};
   renderAuditRows();
 }
@@ -396,12 +402,12 @@ function showMethod(){
   const count=numberFormat.format(people.length);
   const intro=localized('这里有 '+count+' 位人物的起步经历。每篇都交代此前的生活、打开局面的那件事，以及谁最早作出了回应。','These '+count+' stories trace the start of a career. Each describes the person’s earlier life, a turning point and the first evidence that others took notice.');
   const review=window.auditSummary;
-  const progress=localized('其中 '+review.revisedOriginal+' 位已有新的起点档案，另有 '+review.awaiting+' 位仍待补证。','Of these, '+review.revisedOriginal+' have a revised story and '+review.awaiting+' await evidence.');
+  const progress=localized('其中 '+review.revisedOriginal+' 位已有新的起点档案，另有 '+review.awaiting+' 位的首次突破仍待补证。','Of these, '+review.revisedOriginal+' have a revised story and '+review.awaiting+' await evidence.');
   const notes=[
     [localized('怎样判断起点','What qualifies'),localized('读者购买、同行采用、首次引起关注的作品或委任，都可以成为依据。已经成名后的奖项、改行或走向国际，不作为首次突破。','Readers buying a work, peers adopting a discovery, or a first role that drew attention can mark a beginning. A later honor, career change or international expansion after earlier recognition does not qualify.')],
     [tr('年龄与事件'),localized('有出生日期时按周岁计算。主办方的同期公告直接记载年龄时，沿用该记录。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在相邻刻度都可找到同一篇档案。','Ages are calculated from birthdays or taken from contemporary records that explicitly give the person’s age. Reception can follow months or years later. If the sources establish only a year spanning a birthday, the story displays an age range and appears at both ticks.')],
     [tr('选择依据'),localized('每个年龄优先展出有确切年龄、且其后作品或贡献影响深远的人物。同龄代表属于编辑选择，档案中可查看依据。','The first portrait at each age is an editorial choice, weighing documented age and the reach of the person’s subsequent contribution. Its entry explains the choice.')],
-    [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')+' '+progress],
+    [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')+' '+progress+' '+localized('复核索引中有 '+review.priorRecognition+' 位附有早于原节点的具体荣誉或事业记录。','For '+review.priorRecognition+' earlier entries, the review cites a documented achievement predating the former milestone.')],
     [tr('人物肖像'),localized('肖像可能摄于人物成名之后。点击图片来源可以查看原图、作者和许可。','Portraits may date from later life. Open the image credit for the original, the photographer or artist, and the license.')],
     [tr('沿刻度行走'),tr('上下滚动或滑动即可切换年龄，也可以用方向键逐个查看。点击同龄人物可更换肖像，点击年龄数字旁的下拉键可跳转。收藏保存在当前浏览器。')]
   ];
@@ -450,10 +456,11 @@ document.addEventListener('click',e=>{
     case 'save-detail':if(openRecord)toggleSave(openRecord);break;
     case 'go-detail':{
       const person=openRecord;if(!person)break;
-      closeDialog();goIndex(ages.indexOf(person.age),person.id);break;
+      const target=groups.get(ages[currentIndex]).includes(person)?currentIndex:ages.indexOf(person.age);
+      closeDialog();goIndex(target,person.id);break;
     }
-    case 'audit-search':auditQuery=listState?.query.trim()||'';auditPage=0;showAudit();break;
-    case 'audit':auditQuery='';auditPage=0;showAudit();break;
+    case 'audit-search':auditFilter='';auditQuery=listState?.query.trim()||'';auditPage=0;showAudit();break;
+    case 'audit':auditFilter='';auditQuery='';auditPage=0;showAudit();break;
     case 'method':showMethod();break;
     case 'back-list':renderList();break;
   }

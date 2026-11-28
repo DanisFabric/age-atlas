@@ -7,6 +7,7 @@ for(const name of ['editorial','science','screen','world']) require(path.join(ro
 const people=Object.values(window).flat();
 const coverage=require('./reviewed-coverage.json');
 const selections={
+  'Yves Saint Laurent':['这次竞赛把他从奥兰带到巴黎时装界。他后来执掌迪奥，又创办了影响几代设计师的同名时装屋。','This competition brought him from Oran to the Paris fashion world. He went on to lead Dior and establish the house that bears his name.','https://www.museeyslmarrakech.com/en/yves-saint-laurent/'],
   'Jane Austen':['她后来写下《傲慢与偏见》《爱玛》等小说。35 岁出版的这一本，让今天仍有人阅读的六部长篇第一次有了读者。','Her six completed novels include Pride and Prejudice and Emma. This publication at 35 brought the first of them to readers.'],
   'Martin Luther King Jr.':['蒙哥马利的抵制行动使非暴力集体抗争获得全国关注，也成为随后美国民权运动的重要先例。','The Montgomery boycott brought national attention to nonviolent mass protest and set a precedent for later civil rights campaigns.'],
   'Steve Jobs':['商店的订单让早期个人电脑从爱好者的制作走向零售。乔布斯此后参与创办并领导苹果。','The retail order helped take an early personal computer beyond a hobbyists’ club. Jobs went on to lead Apple.'],
@@ -16,7 +17,7 @@ const selections={
   'Yuri Gagarin':['加加林是第一位飞入太空的人。他的这次飞行也成为此后不同国家载人航天的历史起点。','Gagarin was the first human in space. His flight opened the era of crewed spaceflight.'],
   'Bill Gates':['早期个人电脑对软件的需求为微软打开了市场。这次交易处在商业个人电脑软件行业形成的起点。','The early personal computer created a market for software. This deal came at the beginning of the commercial PC software industry.']
 };
-const forceByAge={19:'Bill Gates',21:'Steve Jobs',26:'Martin Luther King Jr.',27:'Yuri Gagarin',30:'Haruki Murakami',35:'Jane Austen',36:'Tim Berners-Lee'};
+const forceByAge={17:'Yves Saint Laurent',19:'Bill Gates',21:'Steve Jobs',26:'Martin Luther King Jr.',27:'Yuri Gagarin',30:'Haruki Murakami',35:'Jane Austen',36:'Tim Berners-Lee'};
 const groups=new Map();
 const ids=new Set(), qids=new Set(), names=new Set();
 for(const p of people){
@@ -45,7 +46,8 @@ for(const [age,group] of groups){
 }
 require(path.join(root,'audit-ledger.js'));
 const revisedOriginal=window.auditLedger.filter(old=>people.some(p=>p.id===old.id || (old.qid && p.qid===old.qid) || p.en.toLowerCase()===old.en.toLowerCase())).length;
-const auditSummary={original:window.auditLedger.length,revisedOriginal,awaiting:window.auditLedger.length-revisedOriginal};
+const priorRecognition=window.auditLedger.filter(row=>row.earlier).length;
+const auditSummary={original:window.auditLedger.length,revisedOriginal,priorRecognition,awaiting:window.auditLedger.length-revisedOriginal};
 fs.writeFileSync(path.join(root,'featured.js'),'window.featuredByAge='+JSON.stringify(featured,null,1)+';\nwindow.auditSummary='+JSON.stringify(auditSummary)+';\n');
 console.log(revisedOriginal+' earlier subjects have a revised entry; '+auditSummary.awaiting+' original entries withheld');
 console.log(ids.size+' reviewed people, '+groups.size+' ticks; at 35: '+groups.get(35).length);
