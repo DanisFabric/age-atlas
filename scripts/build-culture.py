@@ -33,6 +33,16 @@ CATEGORIES = {
     "CINEMATOGRAPHY": ("艺术", "最佳摄影奖"),
     "WRITING (Original Screenplay)": ("娱乐", "最佳原创剧本奖"),
 }
+ENGLISH_AWARDS = {
+    "ACTOR IN A LEADING ROLE": "Best Actor",
+    "ACTRESS IN A LEADING ROLE": "Best Actress",
+    "ACTOR IN A SUPPORTING ROLE": "Best Supporting Actor",
+    "ACTRESS IN A SUPPORTING ROLE": "Best Supporting Actress",
+    "DIRECTING": "Best Director",
+    "COSTUME DESIGN": "Best Costume Design",
+    "CINEMATOGRAPHY": "Best Cinematography",
+    "WRITING (Original Screenplay)": "Best Original Screenplay",
+}
 USER_AGENT = "AgeAtlas/1.0 (educational biographical index; offline dataset build)"
 
 
@@ -105,6 +115,42 @@ def format_date(value):
     return f"{value.year}年{value.month}月{value.day}日"
 
 
+def english_list(items):
+    if len(items) <= 2:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + ", and " + items[-1]
+
+
+def english_record(row, category, name, when, age, earlier, dates):
+    award = ENGLISH_AWARDS[category]
+    films = english_list([unescape(film) for film in row["Film"].split("|")])
+    number = int(row["Ceremony"])
+    suffix = "th" if 11 <= number % 100 <= 13 else {1: "st", 2: "nd", 3: "rd"}.get(number % 10, "th")
+    ceremony = f"{number}{suffix} Academy Awards"
+    date_text = f"{when:%B} {when.day}, {when.year}"
+    role = unescape(row["Detail"] or "")
+    if category.startswith(("ACTOR ", "ACTRESS ")) and role and "|" not in role:
+        story = f"At the {ceremony} on {date_text}, {name}, {age}, won for playing {role} in {films}."
+    else:
+        story = f"At the {ceremony} on {date_text}, {name}, {age}, won the {award} award for {films}."
+    distinction = re.search(r"\((Black-and-White|Color|Comedy Picture|Dramatic Picture)\)$", row["Category"])
+    if distinction:
+        section = {"Black-and-White": "black-and-white films", "Color": "color films",
+                   "Comedy Picture": "comedy films", "Dramatic Picture": "dramatic films"}[distinction[1]]
+        story += f" The category that year had a separate award for {section}."
+    others = [person for person in row["Nominees"].split("|") if person != name]
+    if others:
+        story += f" The award was shared with {english_list(others)}."
+    if earlier:
+        story += f" The first nomination in this category came in {dates[earlier[0]].year}."
+    return {
+        "title": f"First {award} Oscar for {films}",
+        "story": story,
+        "sourceLabels": [f"Academy of Motion Picture Arts and Sciences · {ceremony}",
+                         "Wikidata · Birth date and biographical sources"],
+    }
+
+
 def build(cache):
     prize_rows = table(cache, AWARDS, delimiter="\t", quoting=csv.QUOTE_NONE)
     dates = {int(r["Ceremony"]): datetime.strptime(r["Date"], "%B %d, %Y").date()
@@ -123,6 +169,7 @@ def build(cache):
                     if re.fullmatch(r"tt\d+", fid)})
     titles = query_entities(cache, films, False)
     records = []
+    english = {}
     for imdb, (row, category, name_en) in winners.items():
         bios = people[imdb]
         if not bios or len({(p["item"], p["birth"]) for p in bios}) != 1:
@@ -168,6 +215,7 @@ def build(cache):
         if bio.get("pic"):
             record["commonsFile"] = unquote(bio["pic"].split("Special:FilePath/", 1)[-1]).replace("_", " ")
         records.append(record)
+        english[record["id"]] = english_record(row, category, name_en, when, age, earlier, dates)
     assert len({r["id"] for r in records}) == len(records)
     assert all(0 < r["age"] < 110 for r in records)
     records.sort(key=lambda r: (r["age"], r["year"], r["id"]))
@@ -187,6 +235,10 @@ def build(cache):
                 r[key] = next(translated)
     target.write_text("window.cultureRecords = [\n" + ",\n".join(
         json.dumps(record, ensure_ascii=False, separators=(",", ":")) for record in records) + "\n];\n")
+    english_target = ROOT / "dist" / "en-cinema.js"
+    english_target.write_text("window.englishCinema = {\n" + ",\n".join(
+        json.dumps(r["id"]) + ":" + json.dumps(english[r["id"]], ensure_ascii=False, separators=(",", ":"))
+        for r in records) + "\n};\n")
     print(f"{len(records)} unique people; {dict(Counter(r['field'] for r in records))}", flush=True)
 
 

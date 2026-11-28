@@ -1,8 +1,8 @@
 window.portraits = {
   "Jane Austen": {
-    "file": "portraits/jane-austen.jpg",
-    "credit": "James Andrews，据 Cassandra Austen 素描绘制",
-    "url": "https://commons.wikimedia.org/wiki/File:Jane_Austen,_by_James_Andrews.jpg",
+    "file": "portraits/austen-cassandra.jpg",
+    "credit": "Cassandra Austen",
+    "url": "https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "changes": "缩放与 JPEG 压缩；展示时依版面取景。"

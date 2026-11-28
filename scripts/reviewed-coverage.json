@@ -1,0 +1,678 @@
+{
+ "austen": {
+  "qid": "Q36322",
+  "reach": 206
+ },
+ "nobel-524": {
+  "qid": "Q8027",
+  "reach": 253
+ },
+ "alfred-wallis": {
+  "qid": "Q3354650",
+  "reach": 13
+ },
+ "alexander-mcqueen": {
+  "qid": "Q207939",
+  "reach": 54
+ },
+ "haruki-murakami": {
+  "qid": "Q134798",
+  "reach": 131
+ },
+ "harper-lee": {
+  "qid": "Q182658",
+  "reach": 109
+ },
+ "wallace-stevens": {
+  "qid": "Q166835",
+  "reach": 55
+ },
+ "edgar-rice-burroughs": {
+  "qid": "Q148234",
+  "reach": 85
+ },
+ "breakthrough-Q13360454": {
+  "qid": "Q13360454",
+  "reach": 23
+ },
+ "breakthrough-Q190232": {
+  "qid": "Q190232",
+  "reach": 70
+ },
+ "breakthrough-Q239229": {
+  "qid": "Q239229",
+  "reach": 55
+ },
+ "breakthrough-Q233974": {
+  "qid": "Q233974",
+  "reach": 66
+ },
+ "nobel-297": {
+  "qid": "Q37193",
+  "reach": 125
+ },
+ "jobs": {
+  "qid": "Q19837",
+  "reach": 233
+ },
+ "breakthrough-Q483382": {
+  "qid": "Q483382",
+  "reach": 105
+ },
+ "breakthrough-Q5284": {
+  "qid": "Q5284",
+  "reach": 246
+ },
+ "breakthrough-Q162005": {
+  "qid": "Q162005",
+  "reach": 86
+ },
+ "breakthrough-Q7327": {
+  "qid": "Q7327",
+  "reach": 206
+ },
+ "breakthrough-Q44371": {
+  "qid": "Q44371",
+  "reach": 133
+ },
+ "breakthrough-Q184746": {
+  "qid": "Q184746",
+  "reach": 125
+ },
+ "breakthrough-Q230491": {
+  "qid": "Q230491",
+  "reach": 66
+ },
+ "breakthrough-Q43522": {
+  "qid": "Q43522",
+  "reach": 109
+ },
+ "nobel-54": {
+  "qid": "Q155777",
+  "reach": 94
+ },
+ "breakthrough-Q76655": {
+  "qid": "Q76655",
+  "reach": 29
+ },
+ "world-Q83493": {
+  "qid": "Q83493",
+  "reach": 81
+ },
+ "world-Q1063796": {
+  "qid": "Q1063796",
+  "reach": 18
+ },
+ "world-Q1101186": {
+  "qid": "Q1101186",
+  "reach": 16
+ },
+ "world-Q121391237": {
+  "qid": "Q121391237",
+  "reach": 17
+ },
+ "world-Q4991622": {
+  "qid": "Q4991622",
+  "reach": 7
+ },
+ "world-Q15373681": {
+  "qid": "Q15373681",
+  "reach": 19
+ },
+ "world-Q208869": {
+  "qid": "Q208869",
+  "reach": 46
+ },
+ "world-Q260683": {
+  "qid": "Q260683",
+  "reach": 39
+ },
+ "world-Q346565": {
+  "qid": "Q346565",
+  "reach": 46
+ },
+ "world-Q231736": {
+  "qid": "Q231736",
+  "reach": 53
+ },
+ "world-Q42402": {
+  "qid": "Q42402",
+  "reach": 98
+ },
+ "world-Q111828543": {
+  "qid": "Q111828543",
+  "reach": 10
+ },
+ "world-Q39829": {
+  "qid": "Q39829",
+  "reach": 148
+ },
+ "world-Q182658": {
+  "qid": "Q182658",
+  "reach": 109
+ },
+ "world-Q313289": {
+  "qid": "Q313289",
+  "reach": 49
+ },
+ "world-Q382266": {
+  "qid": "Q382266",
+  "reach": 25
+ },
+ "world-Q5372426": {
+  "qid": "Q5372426",
+  "reach": 5
+ },
+ "world-Q219519": {
+  "qid": "Q219519",
+  "reach": 25
+ },
+ "world-Q94694222": {
+  "qid": "Q94694222",
+  "reach": 3
+ },
+ "world-Q4772496": {
+  "qid": "Q4772496",
+  "reach": 5
+ },
+ "world-Q29269810": {
+  "qid": "Q29269810",
+  "reach": 2
+ },
+ "world-Q439571": {
+  "qid": "Q439571",
+  "reach": 35
+ },
+ "world-Q1252132": {
+  "qid": "Q1252132",
+  "reach": 14
+ },
+ "world-Q15303721": {
+  "qid": "Q15303721",
+  "reach": 20
+ },
+ "world-Q18686185": {
+  "qid": "Q18686185",
+  "reach": 14
+ },
+ "world-Q737866": {
+  "qid": "Q737866",
+  "reach": 55
+ },
+ "world-Q11610125": {
+  "qid": "Q11610125",
+  "reach": 5
+ },
+ "world-Q18415738": {
+  "qid": "Q18415738",
+  "reach": 5
+ },
+ "world-Q95578142": {
+  "qid": "Q95578142",
+  "reach": 13
+ },
+ "world-Q108550738": {
+  "qid": "Q108550738",
+  "reach": 29
+ },
+ "world-Q108419943": {
+  "qid": "Q108419943",
+  "reach": 29
+ },
+ "world-Q115802685": {
+  "qid": "Q115802685",
+  "reach": 29
+ },
+ "world-Q17580532": {
+  "qid": "Q17580532",
+  "reach": 4
+ },
+ "world-Q112247979": {
+  "qid": "Q112247979",
+  "reach": 1
+ },
+ "world-Q7488920": {
+  "qid": "Q7488920",
+  "reach": 5
+ },
+ "world-Q288578": {
+  "qid": "Q288578",
+  "reach": 22
+ },
+ "world-Q112277856": {
+  "qid": "Q112277856",
+  "reach": 5
+ },
+ "world-Q16199520": {
+  "qid": "Q16199520",
+  "reach": 14
+ },
+ "world-Q25442068": {
+  "qid": "Q25442068",
+  "reach": 34
+ },
+ "world-Q56299410": {
+  "qid": "Q56299410",
+  "reach": 2
+ },
+ "world-Q115106298": {
+  "qid": "Q115106298",
+  "reach": 2
+ },
+ "world-Q16209443": {
+  "qid": "Q16209443",
+  "reach": 8
+ },
+ "world-Q27643209": {
+  "qid": "Q27643209",
+  "reach": 50
+ },
+ "world-Q467957": {
+  "qid": "Q467957",
+  "reach": 23
+ },
+ "world-Q22056270": {
+  "qid": "Q22056270",
+  "reach": 11
+ },
+ "screen-Q229254": {
+  "qid": "Q229254",
+  "reach": 64
+ },
+ "screen-Q172678": {
+  "qid": "Q172678",
+  "reach": 99
+ },
+ "screen-Q206659": {
+  "qid": "Q206659",
+  "reach": 57
+ },
+ "screen-Q228852": {
+  "qid": "Q228852",
+  "reach": 60
+ },
+ "screen-Q232511": {
+  "qid": "Q232511",
+  "reach": 33
+ },
+ "screen-Q106481": {
+  "qid": "Q106481",
+  "reach": 93
+ },
+ "screen-Q10359323": {
+  "qid": "Q10359323",
+  "reach": 2
+ },
+ "screen-Q472053": {
+  "qid": "Q472053",
+  "reach": 30
+ },
+ "screen-Q2153305": {
+  "qid": "Q2153305",
+  "reach": 14
+ },
+ "screen-Q15242150": {
+  "qid": "Q15242150",
+  "reach": 15
+ },
+ "screen-Q13817318": {
+  "qid": "Q13817318",
+  "reach": 28
+ },
+ "screen-Q188018": {
+  "qid": "Q188018",
+  "reach": 72
+ },
+ "screen-Q57147": {
+  "qid": "Q57147",
+  "reach": 74
+ },
+ "screen-Q369113": {
+  "qid": "Q369113",
+  "reach": 12
+ },
+ "screen-Q3265596": {
+  "qid": "Q3265596",
+  "reach": 18
+ },
+ "screen-Q8064709": {
+  "qid": "Q8064709",
+  "reach": 23
+ },
+ "screen-Q2734945": {
+  "qid": "Q2734945",
+  "reach": 23
+ },
+ "screen-Q623933": {
+  "qid": "Q623933",
+  "reach": 13
+ },
+ "screen-Q2637984": {
+  "qid": "Q2637984",
+  "reach": 13
+ },
+ "screen-Q510546": {
+  "qid": "Q510546",
+  "reach": 14
+ },
+ "screen-Q229465": {
+  "qid": "Q229465",
+  "reach": 38
+ },
+ "screen-Q931613": {
+  "qid": "Q931613",
+  "reach": 35
+ },
+ "screen-Q701930": {
+  "qid": "Q701930",
+  "reach": 20
+ },
+ "screen-Q215523": {
+  "qid": "Q215523",
+  "reach": 54
+ },
+ "screen-Q259968": {
+  "qid": "Q259968",
+  "reach": 41
+ },
+ "screen-Q470244": {
+  "qid": "Q470244",
+  "reach": 22
+ },
+ "screen-Q2995800": {
+  "qid": "Q2995800",
+  "reach": 44
+ },
+ "screen-Q42574": {
+  "qid": "Q42574",
+  "reach": 120
+ },
+ "screen-Q266179": {
+  "qid": "Q266179",
+  "reach": 24
+ },
+ "screen-Q115541": {
+  "qid": "Q115541",
+  "reach": 87
+ },
+ "screen-Q348066": {
+  "qid": "Q348066",
+  "reach": 39
+ },
+ "screen-Q439314": {
+  "qid": "Q439314",
+  "reach": 76
+ },
+ "screen-Q20973709": {
+  "qid": "Q20973709",
+  "reach": 28
+ },
+ "screen-Q20965633": {
+  "qid": "Q20965633",
+  "reach": 41
+ },
+ "screen-Q18328857": {
+  "qid": "Q18328857",
+  "reach": 13
+ },
+ "screen-Q27917057": {
+  "qid": "Q27917057",
+  "reach": 13
+ },
+ "screen-Q867813": {
+  "qid": "Q867813",
+  "reach": 73
+ },
+ "screen-Q263149": {
+  "qid": "Q263149",
+  "reach": 23
+ },
+ "screen-Q484400": {
+  "qid": "Q484400",
+  "reach": 37
+ },
+ "screen-Q490635": {
+  "qid": "Q490635",
+  "reach": 20
+ },
+ "screen-Q490365": {
+  "qid": "Q490365",
+  "reach": 23
+ },
+ "screen-Q727730": {
+  "qid": "Q727730",
+  "reach": 30
+ },
+ "screen-Q228766": {
+  "qid": "Q228766",
+  "reach": 63
+ },
+ "screen-Q36767": {
+  "qid": "Q36767",
+  "reach": 94
+ },
+ "screen-Q7422787": {
+  "qid": "Q7422787",
+  "reach": 36
+ },
+ "screen-Q1699385": {
+  "qid": "Q1699385",
+  "reach": 55
+ },
+ "screen-Q412342": {
+  "qid": "Q412342",
+  "reach": 23
+ },
+ "screen-Q106275": {
+  "qid": "Q106275",
+  "reach": 85
+ },
+ "screen-Q201927": {
+  "qid": "Q201927",
+  "reach": 64
+ },
+ "screen-Q342549": {
+  "qid": "Q342549",
+  "reach": 56
+ },
+ "screen-Q41422": {
+  "qid": "Q41422",
+  "reach": 89
+ },
+ "screen-Q24000700": {
+  "qid": "Q24000700",
+  "reach": 8
+ },
+ "screen-Q66737132": {
+  "qid": "Q66737132",
+  "reach": 25
+ },
+ "screen-Q59378341": {
+  "qid": "Q59378341",
+  "reach": 15
+ },
+ "screen-Q35332": {
+  "qid": "Q35332",
+  "reach": 149
+ },
+ "screen-Q484575": {
+  "qid": "Q484575",
+  "reach": 34
+ },
+ "screen-Q269742": {
+  "qid": "Q269742",
+  "reach": 37
+ },
+ "screen-Q492701": {
+  "qid": "Q492701",
+  "reach": 27
+ },
+ "screen-Q492243": {
+  "qid": "Q492243",
+  "reach": 12
+ },
+ "screen-Q2789894": {
+  "qid": "Q2789894",
+  "reach": 22
+ },
+ "screen-Q17504174": {
+  "qid": "Q17504174",
+  "reach": 26
+ },
+ "screen-Q497785": {
+  "qid": "Q497785",
+  "reach": 46
+ },
+ "screen-Q18653730": {
+  "qid": "Q18653730",
+  "reach": 12
+ },
+ "screen-Q80563990": {
+  "qid": "Q80563990",
+  "reach": 18
+ },
+ "screen-Q9085587": {
+  "qid": "Q9085587",
+  "reach": 16
+ },
+ "screen-Q113510433": {
+  "qid": "Q113510433",
+  "reach": 8
+ },
+ "screen-Q125156936": {
+  "qid": "Q125156936",
+  "reach": 27
+ },
+ "screen-Q189415": {
+  "qid": "Q189415",
+  "reach": 65
+ },
+ "screen-Q525065": {
+  "qid": "Q525065",
+  "reach": 48
+ },
+ "screen-Q816565": {
+  "qid": "Q816565",
+  "reach": 39
+ },
+ "screen-Q11036795": {
+  "qid": "Q11036795",
+  "reach": 14
+ },
+ "screen-Q296028": {
+  "qid": "Q296028",
+  "reach": 56
+ },
+ "screen-Q19663300": {
+  "qid": "Q19663300",
+  "reach": 9
+ },
+ "screen-Q312380": {
+  "qid": "Q312380",
+  "reach": 44
+ },
+ "screen-Q229013": {
+  "qid": "Q229013",
+  "reach": 53
+ },
+ "screen-Q1370520": {
+  "qid": "Q1370520",
+  "reach": 21
+ },
+ "screen-Q6120300": {
+  "qid": "Q6120300",
+  "reach": 21
+ },
+ "screen-Q56299410": {
+  "qid": "Q56299410",
+  "reach": 2
+ },
+ "screen-Q7488920": {
+  "qid": "Q7488920",
+  "reach": 5
+ },
+ "screen-Q5178572": {
+  "qid": "Q5178572",
+  "reach": 15
+ },
+ "screen-Q5431071": {
+  "qid": "Q5431071",
+  "reach": 4
+ },
+ "screen-Q2003575": {
+  "qid": "Q2003575",
+  "reach": 27
+ },
+ "screen-Q12470448": {
+  "qid": "Q12470448",
+  "reach": 7
+ },
+ "screen-Q1192037": {
+  "qid": "Q1192037",
+  "reach": 17
+ },
+ "screen-Q56660307": {
+  "qid": "Q56660307",
+  "reach": 11
+ },
+ "screen-Q109457297": {
+  "qid": "Q109457297",
+  "reach": 6
+ },
+ "screen-Q126871589": {
+  "qid": "Q126871589",
+  "reach": 5
+ },
+ "screen-Q111961546": {
+  "qid": "Q111961546",
+  "reach": 1
+ },
+ "screen-Q139575185": {
+  "qid": "Q139575185",
+  "reach": 6
+ },
+ "screen-Q8262242": {
+  "qid": "Q8262242",
+  "reach": 3
+ },
+ "screen-Q95946165": {
+  "qid": "Q95946165",
+  "reach": 7
+ },
+ "screen-Q28411033": {
+  "qid": "Q28411033",
+  "reach": 5
+ },
+ "screen-Q119551207": {
+  "qid": "Q119551207",
+  "reach": 1
+ },
+ "screen-Q19414407": {
+  "qid": "Q19414407",
+  "reach": 11
+ },
+ "screen-Q85596971": {
+  "qid": "Q85596971",
+  "reach": 5
+ },
+ "screen-Q67935949": {
+  "qid": "Q67935949",
+  "reach": 9
+ },
+ "screen-Q106478462": {
+  "qid": "Q106478462",
+  "reach": 5
+ },
+ "screen-Q64852987": {
+  "qid": "Q64852987",
+  "reach": 7
+ },
+ "screen-Q9454472": {
+  "qid": "Q9454472",
+  "reach": 11
+ },
+ "screen-Q261748": {
+  "qid": "Q261748",
+  "reach": 24
+ }
+}

@@ -4,6 +4,7 @@ const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const paths = {
+  globe:'<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
   bookmark:'<path class="bookmark-shape" d="M6 3.5h12v17l-6-4-6 4z"/>',
   book:'<path d="M12 5c-3-2-6-2-9-1v14c3-1 6-1 9 1 3-2 6-2 9-1V4c-3-1-6-1-9 1zm0 0v14"/>',
   chevronDown:'<path d="m6 9 6 6 6-6"/>',chevronUp:'<path d="m6 15 6-6 6 6"/>',
@@ -26,32 +27,34 @@ function uniquePeople(groups){
   }
   return people;
 }
-const people=uniquePeople([window.archiveRecords,window.debutRecords||[],window.nobelRecords||[],window.cultureRecords||[]]);
+const people=uniquePeople([window.editorialBreakthroughs||[],window.scienceBreakthroughs||[],window.screenBreakthroughs||[],window.worldBreakthroughs||[]]);
 const byId=new Map(people.map(person=>[person.id,person]));
 const groups=new Map();
 for(const person of people){
-  if(!groups.has(person.age)) groups.set(person.age,[]);
-  groups.get(person.age).push(person);
+  for(let age=person.age; age<=(person.ageMax || person.age); age++){
+    if(!groups.has(age)) groups.set(age,[]);
+    groups.get(age).push(person);
+  }
 }
 const ages=[...groups.keys()].sort((a,b)=>a-b);
 const fields=[...new Set(people.map(p=>p.field))];
 const badImages=new Set();
-const chosen=new Map([[35,'armstrong']]);
-const debutIds=new Set([...(window.archiveRecords||[]),...(window.debutRecords||[])].map(p=>p.id));
+
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
 function portrait(person){
   if(!person) return null;
   const local=window.portraits?.[person.en];
   if(local) return {file:local.file,src:local.file,source:local.url,credit:local.credit,license:local.license,licenseUrl:local.licenseUrl};
-  const other=window.portraitMap?.[person.id]||window.portraitMap?.[person.qid]||window.portraitMap?.[person.en];
+  const listed=window.portraitMap?.[person.portraitKey]||window.portraitMap?.[person.id]||window.portraitMap?.[person.qid]||window.portraitMap?.[person.en];
+  const reviewed=window.reviewedPortraits?.[person.id]||window.screenPortraits?.[person.id];
+  const other=listed?.file ? listed : reviewed || listed;
   if(!other || !(other.file||other.url)) return null;
   return {...other,src:other.file||other.url};
 }
 function preferred(age){
   const members=groups.get(age);
-  const pinned=byId.get(chosen.get(age));
-  if(pinned && !badImages.has(pinned.id)) return pinned;
-  return members.find(p=>portrait(p)?.file && !badImages.has(p.id)) || members.find(p=>portrait(p) && !badImages.has(p.id)) || members[0];
+  const representative=byId.get(window.featuredByAge?.[age]?.id);
+  return members.includes(representative) ? representative : members[0];
 }
 function fullImage(person,asset){return person.id==='armstrong'?'portraits/neil-armstrong-hero.jpg':asset?.src;}
 let savedValues=[];
@@ -70,62 +73,74 @@ function flash(message){
   clearTimeout(noticeTimer);$('#notice').textContent=message;
   noticeTimer=setTimeout(()=>$('#notice').textContent='',1900);
 }
+function saveLabel(p){return tr(saved.has(p.id)?'取消收藏':'收藏')+' '+personName(p);}
 function syncSaved(){
   const count=$('#saved-count');count.textContent=saved.size;count.hidden=!saved.size;
   const control=$('[data-action="save-feature"]');
   control.setAttribute('aria-pressed',String(saved.has(currentPerson.id)));
-  control.setAttribute('aria-label',(saved.has(currentPerson.id)?'取消收藏':'收藏')+currentPerson.name);
+  control.setAttribute('aria-label',saveLabel(currentPerson));
 }
 function toggleSave(person){
   if(saved.has(person.id)) saved.delete(person.id);else saved.add(person.id);
   let stored=true;try{localStorage.setItem('age-atlas.saved',JSON.stringify([...saved]));}catch{stored=false;}
   syncSaved();
-  flash(stored?(saved.has(person.id)?'已加入收藏':'已移出收藏'):'已更新本次浏览的收藏');
+  flash(tr(stored?(saved.has(person.id)?'已加入收藏':'已移出收藏'):'已更新本次浏览的收藏'));
   if($('#drawer').open && openRecord) updateDetailSave(person);
   else if($('#drawer').open && listState) renderRows();
 }
 function heroSentence(person){
   // Artwork and publication titles carry their own punctuation.
-  let text=person.title;
-  if(person.summary && person.id.startsWith('nobel-') && !text.startsWith('凭')){
-    const reason=person.summary.replace(/^获奖理由译文为[「“]|[」”]。?$/g,'').replace(/[。.]$/,'');
-    if(reason && reason.length<=48 && reason!==person.story)text+='。'+reason;
-  }
+  let text=entryText(person).title;
+  if(language==='en')return /[.!?]$/.test(text)?text:text+'.';
   return /[。！？]$/.test(text)?text:text+'。';
 }
 function updateFeature(person){
-  $('#feature-age').textContent=person.age;
-  $('#feature-name').textContent=person.name;
-  $('#feature-name').classList.toggle('long-name',person.name.length>12);
+  $('#feature-age').textContent=recordAge(person);
+  $('#feature-name').textContent=personName(person);
+  $('#feature-name').classList.toggle('long-name',personName(person).length>(language==='en'?23:12));
   $('#feature-en').textContent=person.en;
-  $('#feature-en').hidden=person.en===person.name;
-  $('#feature-field').textContent=person.field;
-  $('#feature-year').textContent=person.year+' 年';
+  $('#feature-en').hidden=language==='en' || person.en===person.name;
+  $('#feature-field').textContent=tr(person.field);
+  $('#feature-year').textContent=localized(person.year+' 年',String(person.year));
   $('#feature-achievement').textContent=heroSentence(person);
-  $('#live').textContent=person.age+' 岁，'+person.name+'，'+person.title;
+  const background=entryText(person).before;
+  const firstSentence=background.match(language==='en'?/^.+?[.!?](?=\s|$)/:/^[^。！？]+[。！？]/)?.[0] || background;
+  $('#feature-before').textContent=firstSentence;
+  $('#live').textContent=[ageText(recordAge(person)),personName(person),entryText(person).title].join(' · ');
   syncSaved();
 }
 function miniPhoto(person,className){
   const asset=portrait(person);
-  if(asset && !badImages.has(person.id)) return '<img class="'+className+'" alt="" src="'+escapeHtml(asset.src)+'" loading="lazy" decoding="async">';
+  if(asset && !badImages.has(person.id)){
+    let preview=asset.src;
+    if(asset.file && asset.file.startsWith('portraits/') && asset.file.endsWith('.jpg')){
+      preview=asset.file.replace('portraits/','thumbs/');
+    }else if(preview.startsWith('https://upload.wikimedia.org/wikipedia/commons/')){
+      const base='https://upload.wikimedia.org/wikipedia/commons/';
+      const path=preview.slice(base.length);
+      if(path.startsWith('thumb/')) preview=preview.replace(/\/\d+px-([^/]+)$/,'/120px-$1');
+      else if(/\.(jpg|jpeg|png)$/i.test(path)) preview=base+'thumb/'+path+'/120px-'+path.split('/').pop();
+    }
+    return '<img class="'+className+'" alt="" width="160" height="200" src="'+escapeHtml(preview)+'" loading="lazy" decoding="async">';
+  }
   return '<span aria-hidden="true" class="'+className+' row-initial">'+person.age+'</span>';
 }
 function syncRuler(){
   const age=ages[currentIndex];
   $('#ruler-current').textContent=age;
   $('#age-seek').setAttribute('aria-valuenow',age);
-  $('#age-seek').setAttribute('aria-valuetext',age+' 岁，共 '+groups.get(age).length+' 位人物');
+  $('#age-seek').setAttribute('aria-valuetext',ageText(age)+' · '+peopleCount(groups.get(age).length));
   $('[data-action="prev"]').disabled=currentIndex===0;
   $('[data-action="next"]').disabled=currentIndex===ages.length-1;
 }
 function updateShelf(){
   const age=ages[currentIndex],members=groups.get(age);
-  const available=members.filter(p=>portrait(p) && !badImages.has(p.id));
+  const available=members.slice().sort((a,b)=>Number(!!portrait(b)?.file)-Number(!!portrait(a)?.file));
   let picks=available.slice(0,4);
   if(!picks.some(p=>p.id===currentPerson.id)) picks=[currentPerson,...picks].slice(0,4);
-  $('#cohort-heading').textContent='同在 '+age+' 岁';
-  $('#cohort-count').textContent=numberFormat.format(members.length)+' 位';
-  $('#companions').innerHTML=picks.map(p=>'<button class="mini-person" data-person="'+p.id+'" aria-label="查看'+escapeHtml(p.name)+'的这一年" aria-pressed="'+(p.id===currentPerson.id)+'">'+miniPhoto(p,'mini-image')+'<span><strong>'+escapeHtml(p.name)+'</strong><small>'+escapeHtml(p.field)+' · '+p.year+'</small></span></button>').join('');
+  $('#cohort-heading').textContent=cohortText(age);
+  $('#cohort-count').textContent=localized(members.length+' 位',String(members.length));
+  $('#companions').innerHTML=picks.map(p=>'<button class="mini-person" data-person="'+p.id+'" aria-label="'+escapeHtml(localized('查看'+p.name+'的这一年','View '+p.en))+'" aria-pressed="'+(p.id===currentPerson.id)+'">'+miniPhoto(p,'mini-image')+'<span><strong>'+escapeHtml(personName(p))+'</strong><small>'+escapeHtml(tr(p.field))+' · '+p.year+'</small></span></button>').join('');
 }
 async function loadImage(url){
   const image=new Image();image.decoding='async';image.alt='';
@@ -140,11 +155,6 @@ async function showScene(person,immediate=false){
     catch{badImages.add(person.id);}
   }
   if(token!==sceneToken) return;
-  if(!image){
-    const alternative=groups.get(person.age).find(p=>p.id!==person.id && portrait(p) && !badImages.has(p.id));
-    // Keep names, stories, and portraits together if a remote image is unavailable.
-    if(alternative){chosen.set(person.age,alternative.id);return showScene(alternative,immediate);}
-  }
   if(!immediate && !reducedMotion.matches){
     $('#feature').classList.add('leaving');
     await new Promise(resolve=>setTimeout(resolve,150));
@@ -165,7 +175,9 @@ async function showScene(person,immediate=false){
   }
   else{
     const type=document.createElement('div');type.className='type-ground';
-    type.textContent=groups.get(person.age).slice(0,20).map(p=>p.en).join('  ·  ');layer.append(type);
+    const year=document.createElement('span'), signature=document.createElement('strong');
+    year.textContent=person.year;signature.textContent=person.en;
+    type.append(year,signature);layer.append(type);
   }
   layer.style.setProperty('--focus',person.id==='armstrong'?'50% 24%':(asset?.position||'50% 28%'));
   layer.style.setProperty('--mobile-focus',person.id==='armstrong'?'58% 0%':(asset?.position||'50% 16%'));
@@ -221,9 +233,9 @@ function measureTrack(){
 }
 function goIndex(index,id){
   const next=Math.min(ages.length-1,Math.max(0,index));
-  if(id) chosen.set(ages[next],id);
+  const pick=id && groups.get(ages[next]).includes(byId.get(id)) ? byId.get(id) : preferred(ages[next]);
   window.scrollTo({top:next*step,behavior:'instant'});
-  currentIndex=next;drawRuler(ages[next]);showScene(preferred(ages[next]));
+  currentIndex=next;drawRuler(ages[next]);showScene(pick);
 }
 function choosePerson(person){
   if(ages[currentIndex]===person.age && currentPerson.id===person.id){detail(person);return;}
@@ -259,7 +271,9 @@ document.addEventListener('keydown',e=>{
   if(delta){e.preventDefault();goIndex(currentIndex+delta);}
 });
 window.addEventListener('pageshow',e=>{if(e.persisted)measureTrack();});
+let dialogView='';
 function dialog(title,kicker,html){
+  dialogView=kicker;
   const box=$('#drawer');$('#dialog-kicker').textContent=kicker;
   $('#drawer-body').innerHTML=html;
   if(!box.open){focusBeforeDialog=document.activeElement;box.showModal();}
@@ -278,64 +292,136 @@ $('#drawer').addEventListener('click',e=>{
 });
 function updateDetailSave(person){
   const button=$('[data-action="save-detail"]');
-  if(button){button.textContent=saved.has(person.id)?'从收藏中移除':'收藏这则档案';button.setAttribute('aria-pressed',String(saved.has(person.id)));}
+  if(button){button.textContent=tr(saved.has(person.id)?'从收藏中移除':'收藏这则档案');button.setAttribute('aria-pressed',String(saved.has(person.id)));}
+}
+function backButton(){
+  return listState ? '<button class="back" data-action="back-list">'+icon('back',14)+tr('返回人物列表')+'</button>' : '';
+}
+function featuredNote(person){
+  const featured=window.featuredByAge?.[ages[currentIndex]]?.id===person.id ? window.featuredByAge[ages[currentIndex]] : window.featuredByAge?.[person.age];
+  if(featured?.id!==person.id) return '';
+  const reason=localized(featured.reasonZh,featured.reasonEn);
+  const link=featured.sourceUrl || featured.url || person.sources[0].url;
+  return '<aside class="featured-note"><h3>'+tr('本岁代表')+' · '+ageText(recordAge(person))+'</h3><p>'+escapeHtml(reason)+'</p>'+sourceLink(tr('来源'),link)+'</aside>';
 }
 function detail(person){
   openRecord=person;
-  const links=person.sources.map(s=>'<li>'+sourceLink(s.label,s.url)+'</li>').join('');
-  const back=listState?'<button class="back" data-action="back-list">'+icon('back',14)+'返回人物列表</button>':'';
-  const extra=person.motivation?'<h3 class="detail-label">官方授奖理由</h3><p class="body-copy" lang="en">'+escapeHtml(person.motivation)+'</p>':'';
-  let content=back+'<div class="dialog-hero">'+miniPhoto(person,'dialog-face')+'<div><small>'+escapeHtml(person.field)+' · '+person.age+' 岁</small><h2 id="drawer-title">'+escapeHtml(person.name)+'</h2>'+(person.en!==person.name?'<p class="dialog-latin" lang="en">'+escapeHtml(person.en)+'</p>':'')+'</div></div>';
-  content+='<h3 class="bio-title">'+escapeHtml(person.title)+'</h3><p class="body-copy">'+escapeHtml(person.story)+'</p>'+extra+'<div class="dates"><span>出生 · '+escapeHtml(person.birth)+'</span><span>事件 · '+escapeHtml(person.date)+'</span></div><h3 class="detail-label">资料出处</h3><ul class="source-list">'+links+'</ul>';
-  const art=portrait(person);if(art)content+='<p class="image-attribution">'+sourceLink('肖像 · '+art.credit,art.source)+'&ensp;'+sourceLink(art.license,art.licenseUrl)+'</p>';
-  content+='<div class="detail-buttons"><button class="primary" data-action="go-detail">进入 '+person.age+' 岁长廊</button><button class="secondary" data-action="save-detail"></button></div>';
-  dialog(person.name,'PERSON ARCHIVE',content);updateDetailSave(person);
+  const record=entryText(person);
+  const name=personName(person);
+  const links=person.sources.map((source,i)=>'<li>'+sourceLink(language==='en' ? record.sourceLabels?.[i] || new URL(source.url).hostname : source.label,source.url)+'</li>').join('');
+  const subtitle=language!=='en' && person.en!==person.name ? '<p class="dialog-latin" lang="en">'+escapeHtml(person.en)+'</p>' : '';
+  let content=backButton()+'<div class="dialog-hero">'+miniPhoto(person,'dialog-face')+'<div><small>'+escapeHtml(tr(person.field))+' · '+ageText(recordAge(person))+'</small><h2 id="drawer-title">'+escapeHtml(name)+'</h2>'+subtitle+'</div></div>';
+  content+='<h3 class="detail-label">'+tr('转折之前')+'</h3><p class="body-copy">'+escapeHtml(record.before)+'</p>';
+  content+='<h3 class="bio-title">'+escapeHtml(record.title)+'</h3><p class="body-copy">'+escapeHtml(record.story)+'</p>';
+  content+='<h3 class="detail-label">'+tr('最早的反响')+'</h3><p class="body-copy">'+escapeHtml(record.breakthroughEvidence)+'</p>'+featuredNote(person);
+  content+='<div class="dates"><span>'+tr('出生')+' · '+escapeHtml(dateText(person.birth))+'</span><span>'+tr('事件')+' · '+escapeHtml(dateText(person.date))+'</span></div><h3 class="detail-label">'+tr('资料出处')+'</h3><ul class="source-list">'+links+'</ul>';
+  const art=portrait(person);
+  if(art)content+='<p class="image-attribution">'+sourceLink(tr('肖像')+' · '+art.credit,art.source)+'&ensp;'+sourceLink(art.license,art.licenseUrl)+'</p>';
+  const go=localized('进入 '+person.age+' 岁长廊','Visit age '+person.age);
+  content+='<div class="detail-buttons"><button class="primary" data-action="go-detail">'+go+'</button><button class="secondary" data-action="save-detail"></button></div>';
+  dialog(name,'PERSON ARCHIVE',content);updateDetailSave(person);
 }
 function openList(scope){
-  listState={scope,age:ages[currentIndex],query:'',field:'',kind:'',page:0};
+  listState={scope,age:ages[currentIndex],query:'',field:'',page:0};
   renderList();
 }
 function renderList(){
   openRecord=null;
   const s=listState;
-  const title=s.scope==='cohort'?'同在 '+s.age+' 岁':s.scope==='saved'?'我的收藏':'人物索引';
-  const options=fields.map(f=>'<option value="'+escapeHtml(f)+'" '+(s.field===f?'selected':'')+'>'+escapeHtml(f)+'</option>').join('');
-  const kindOptions=[['','全部里程碑'],['debut','作品与事业'],['award','首次获奖']].map(([v,label])=>'<option value="'+v+'" '+(s.kind===v?'selected':'')+'>'+label+'</option>').join('');
-  const controls='<div class="dialog-tools"><label class="search-wrap">'+icon('search')+'<input id="search" type="search" aria-label="搜索姓名、作品、事件或年龄" placeholder="搜索姓名、作品、事件或年龄" value="'+escapeHtml(s.query)+'"></label><select id="filter-field" aria-label="按领域筛选"><option value="">全部领域</option>'+options+'</select><select id="filter-kind" aria-label="按里程碑筛选">'+kindOptions+'</select></div>';
-  dialog(title,s.scope==='saved'?'SAVED ARCHIVES':'PERSON INDEX','<h2 id="drawer-title">'+title+'</h2>'+controls+'<p id="tally" class="list-tally" aria-live="polite"></p><div id="rows"></div><div id="pages" class="pager"></div><button class="method-btn" data-action="method">收录与年龄计算说明</button>');
+  const title=s.scope==='cohort'?cohortText(s.age):tr(s.scope==='saved'?'我的收藏':'人物索引');
+  const options=fields.map(f=>'<option value="'+escapeHtml(f)+'" '+(s.field===f?'selected':'')+'>'+escapeHtml(tr(f))+'</option>').join('');
+  const controls='<div class="dialog-tools"><label class="search-wrap">'+icon('search')+'<input id="search" type="search" aria-label="'+tr('搜索姓名、作品、事件或年龄')+'" placeholder="'+tr('搜索姓名、作品、事件或年龄')+'" value="'+escapeHtml(s.query)+'"></label><select id="filter-field" aria-label="'+tr('按领域筛选')+'"><option value="">'+tr('全部领域')+'</option>'+options+'</select></div>';
+  dialog(title,s.scope==='saved'?'SAVED ARCHIVES':'PERSON INDEX','<h2 id="drawer-title">'+title+'</h2>'+controls+'<p id="tally" class="list-tally" aria-live="polite"></p><div id="rows"></div><div id="pages" class="pager"></div><button class="method-btn" data-action="method">'+tr('收录与年龄计算说明')+'</button>');
   renderRows();
   $('#search').oninput=e=>{s.query=e.target.value;s.page=0;renderRows();};
   $('#filter-field').onchange=e=>{s.field=e.target.value;s.page=0;renderRows();};
-  $('#filter-kind').onchange=e=>{s.kind=e.target.value;s.page=0;renderRows();};
 }
-function isAward(person){return !debutIds.has(person.id) || /获.*奖|赢得.*奖/.test(person.title);}
-const searchText=new Map(people.map(p=>[p.id,normalized([p.name,p.en,p.title,p.story,p.field,p.year,...(p.tags||[]),p.id==='jackson'?'MJ':''].join(' '))]));
+const searchText=new Map(people.map(p=>[p.id,normalized([p.name,p.en,p.title,p.story,p.field,p.year,inEnglish(p)?.title,inEnglish(p)?.story,englishLabels[p.field],...(p.tags||[]),p.id==='jackson'?'MJ':''].join(' '))]));
 function renderRows(){
   const s=listState;
-  const words=s.query.trim().replace(/(\d)\s+岁/g,'$1岁').split(/\s+/).filter(Boolean);
+  const words=s.query.trim().replace(/\bage\s+(\d+)/gi,'$1').replace(/(\d)\s+岁/g,'$1岁').split(/\s+/).filter(Boolean);
   const matches=people.filter(p=>{
-    if(s.scope==='cohort' && p.age!==s.age || s.scope==='saved' && !saved.has(p.id)) return false;
-    if(s.field && s.field!==p.field || s.kind && (s.kind==='award')!==isAward(p))return false;
-    return words.every(word=>/^\d{1,3}岁?$/.test(word)?parseInt(word)===p.age:searchText.get(p.id).includes(normalized(word)));
+    if(s.scope==='cohort' && !groups.get(s.age).includes(p) || s.scope==='saved' && !saved.has(p.id)) return false;
+    if(s.field && s.field!==p.field)return false;
+    return words.every(word=>/^\d{1,3}岁?$/.test(word)?(parseInt(word)>=p.age && parseInt(word)<=(p.ageMax||p.age)):searchText.get(p.id).includes(normalized(word)));
   });
   const perPage=20,total=Math.max(1,Math.ceil(matches.length/perPage));s.page=Math.min(s.page,total-1);
-  $('#tally').textContent=numberFormat.format(matches.length)+' 位人物'+(s.scope==='index'?' / 共 '+numberFormat.format(people.length)+' 位':'');
-  $('#rows').innerHTML=matches.slice(s.page*perPage,(s.page+1)*perPage).map(p=>'<div class="list-row"><button class="row-person" data-detail="'+p.id+'">'+miniPhoto(p,'row-portrait')+'<span><strong>'+escapeHtml(p.name)+'</strong><small>'+escapeHtml(p.title)+'</small></span></button><span class="row-age">'+p.age+' 岁</span><button class="row-save" data-save="'+p.id+'" aria-label="'+(saved.has(p.id)?'取消收藏':'收藏')+escapeHtml(p.name)+'" aria-pressed="'+saved.has(p.id)+'">'+icon('bookmark')+'</button></div>').join('') || '<p class="no-results">'+(s.scope==='saved' && !saved.size?'收藏一则档案后，就能在这里重新找到它。':'没有符合条件的档案。可以更换关键词或筛选条件。')+'</p>';
-  $('#pages').innerHTML=total<=1?'':'<button data-page-delta="-1" '+(s.page===0?'disabled':'')+'>上一页</button><small>'+(s.page+1)+' / '+total+'</small><button data-page-delta="1" '+(s.page+1===total?'disabled':'')+'>下一页</button>';
+  $('#tally').textContent=peopleCount(matches.length)+(s.scope==='index'?' / '+localized('共 '+numberFormat.format(people.length)+' 位',numberFormat.format(people.length)+' total'):'');
+  $('#rows').innerHTML=matches.slice(s.page*perPage,(s.page+1)*perPage).map(p=>'<div class="list-row"><button class="row-person" data-detail="'+p.id+'">'+miniPhoto(p,'row-portrait')+'<span><strong>'+escapeHtml(personName(p))+'</strong><small>'+escapeHtml(entryText(p).title)+'</small></span></button><span class="row-age">'+ageText(recordAge(p))+'</span><button class="row-save" data-save="'+p.id+'" aria-label="'+escapeHtml(saveLabel(p))+'" aria-pressed="'+saved.has(p.id)+'">'+icon('bookmark')+'</button></div>').join('') || '<p class="no-results">' +tr(s.scope==='saved' && !saved.size?'收藏一则档案后，就能在这里重新找到它。':'没有符合条件的档案。可以更换关键词或筛选条件。')+'</p>';
+  if(s.scope==='index' && s.query.trim() && !matches.length) $('#rows').innerHTML+='<button class="method-btn" data-action="audit-search">'+localized('在旧版复核记录中查找','Search the review of earlier entries')+'</button>';
+  $('#pages').innerHTML=total<=1?'':'<button data-page-delta="-1" '+(s.page===0?'disabled':'')+'>'+tr('上一页')+'</button><small>'+(s.page+1)+' / '+total+'</small><button data-page-delta="1" '+(s.page+1===total?'disabled':'')+'>'+tr('下一页')+'</button>';
 }
 function showAges(){
   listState=null;openRecord=null;
-  const cells=ages.map(age=>'<button data-jump="'+age+'" aria-current="'+(age===ages[currentIndex])+'"><b>'+age+'</b><small>'+groups.get(age).length+' 人</small></button>').join('');
-  dialog('跳转年龄','AGE DIRECTORY','<h2 id="drawer-title">跳转年龄</h2><p class="sub">每一格都是有档案可读的年纪。选中一个年龄，进入那一年的长廊。</p><div class="age-grid">'+cells+'</div><button class="method-btn" data-action="method">收录与年龄计算说明</button>');
+  const cells=ages.map(age=>'<button data-jump="'+age+'" aria-current="'+(age===ages[currentIndex])+'"><b>'+age+'</b><small>'+localized(groups.get(age).length+' 人',peopleCount(groups.get(age).length))+'</small></button>').join('');
+  dialog(tr('跳转年龄'),'AGE DIRECTORY','<h2 id="drawer-title">'+tr('跳转年龄')+'</h2><p class="sub">'+tr('每一格都是有档案可读的年纪。选中一个年龄，进入那一年的长廊。')+'</p><div class="age-grid">'+cells+'</div><button class="method-btn" data-action="method">'+tr('收录与年龄计算说明')+'</button>');
+}
+let auditQuery='', auditPage=0, auditLoading;
+function auditMatch(old){
+  return byId.get(old.id) || people.find(p=>(old.qid && p.qid===old.qid) || normalized(p.en)===normalized(old.en));
+}
+function renderAuditRows(){
+  const key=normalized(auditQuery);
+  const rows=window.auditLedger.filter(p=>!key || [p.name,p.en].some(v=>normalized(v).includes(key)));
+  const perPage=16, pages=Math.max(1,Math.ceil(rows.length/perPage));
+  auditPage=Math.min(auditPage,pages-1);
+  $('#audit-tally').textContent=peopleCount(rows.length);
+  $('#audit-rows').innerHTML=rows.slice(auditPage*perPage,(auditPage+1)*perPage).map(old=>{
+    const revised=auditMatch(old);
+    const status=revised ? '<button class="method-btn" data-detail="'+escapeHtml(revised.id)+'">'+localized('阅读已复核的起点','Read the revised breakthrough')+' · '+ageText(recordAge(revised))+'</button>' : '<small>'+localized('已撤下 · 尚缺足以确定起点的资料','Withdrawn · Early career evidence needed')+'</small>';
+    const explanation=old.qid==='Q937' ? '<p>'+localized('1905 年他在专利局任职时已发表光电效应论文。此后数年，普朗克等人逐步关注他的工作。现有资料没有把最初的认可限定在一个年龄。','He published his photoelectric paper in 1905 while working at the patent office. Recognition from peers including Max Planck developed over the following years. The sources do not identify one age for that transition.')+' '+sourceLink(localized('牛津学术出版社 · 早期认可','Oxford Academic · Early recognition'),'https://academic.oup.com/book/62264/chapter-abstract/551613168')+'</p>' : old.id==='jackson' ? '<p>'+localized('个人首张专辑前，迈克尔已经以杰克逊五人组主唱身份在选秀舞台和唱片排行榜取得成功。','Jackson had already had success at talent contests and on the record charts as the lead singer of the Jackson 5 before his first solo album.')+' '+sourceLink(localized('沙利文节目档案','Ed Sullivan Show archive'),'https://www.edsullivan.com/artists/jackson-5/')+'</p>' : '';
+    return '<article class="audit-row"><b>'+escapeHtml(personName(old))+'</b><p>'+localized('原节点','Earlier entry')+' · '+ageText(old.age)+' · '+sourceLink(entryTextForAudit(old),old.url)+'</p>'+explanation+status+'</article>';
+  }).join('');
+  $('#audit-pages').innerHTML=pages<2?'':'<button data-audit-delta="-1" '+(auditPage===0?'disabled':'')+'>'+tr('上一页')+'</button><small>'+(auditPage+1)+' / '+pages+'</small><button data-audit-delta="1" '+(auditPage+1===pages?'disabled':'')+'>'+tr('下一页')+'</button>';
+}
+function entryTextForAudit(old){return localized(old.title,old.titleEn);}
+async function showAudit(){
+  openRecord=null;listState=null;
+  const title=localized('原有节点的复核记录','Review of the original milestones');
+  dialog(title,'COLLECTION REVIEW','<h2 id="drawer-title">'+title+'</h2><p class="body-copy">'+localized('这里保留旧版人物及其原来关联的事件，便于查询每个节点的处理结果。','Look up an earlier entry to see its former milestone and whether a revised story is available.')+'</p><label class="search-wrap">'+icon('search')+'<input type="search" id="audit-search" aria-label="'+localized('查找原有人物','Find an original entry')+'" placeholder="'+localized('输入人物姓名','Enter a name')+'" value="'+escapeHtml(auditQuery)+'"></label><p class="list-tally" id="audit-tally"></p><div id="audit-rows"></div><div id="audit-pages" class="pager"></div>');
+  if(!window.auditLedger){
+    auditLoading ||= new Promise((resolve,reject)=>{
+      const script=document.createElement('script');script.src='audit-ledger.js';script.onload=resolve;script.onerror=()=>{script.remove();reject();};document.head.append(script);
+    });
+    try{await auditLoading;}catch{auditLoading=null;if($('#audit-rows')) $('#audit-rows').textContent=localized('复核记录暂时无法载入，请重新打开。','The review could not load. Reopen it to try again.');return;}
+  }
+  if(dialogView!=='COLLECTION REVIEW' || !$('#drawer').open) return;
+  $('#audit-search').oninput=e=>{auditQuery=e.target.value;auditPage=0;renderAuditRows();};
+  renderAuditRows();
 }
 function showMethod(){
   openRecord=null;
-  const back=listState?'<button class="back" data-action="back-list">'+icon('back',14)+'返回人物列表</button>':'';
-  dialog('收录说明','COLLECTION NOTES',back+'<h2 id="drawer-title">收录说明</h2><p class="body-copy">长廊收录 '+numberFormat.format(people.length)+' 位人物，横跨 '+fields.length+' 个领域。每位人物对应一件有资料可查的事，如第一次出版长篇小说、创办品牌、执导电影或首次获得一项奖。</p><h3 class="detail-label">年龄与事件</h3><p class="body-copy">年龄以事件发生时的周岁计算。创作记录采用出版、上映或创办的时间；诺贝尔奖采用官方裁定日期，奥斯卡奖采用颁奖典礼日期。每条记录都附有资料出处。</p><h3 class="detail-label">人物肖像</h3><p class="body-copy">人物肖像取自公共领域与开放授权馆藏。拍摄或绘制的时间可能与事件年份不同。页面按屏幕裁切、缩放并调整色调，图像沿用各自许可。点击长廊的肖像来源或人物档案，可以查看作者和原图。诺奖中文释文的修订来源列在对应档案，沿用 '+sourceLink('CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/')+'。</p><h3 class="detail-label">沿刻度行走</h3><p class="body-copy">上下滚动或滑动即可切换年龄，也可以用方向键逐个查看。点击同龄人物可更换肖像，点击年龄数字旁的下拉键可跳转。收藏保存在当前浏览器。</p>');
+  const count=numberFormat.format(people.length);
+  const intro=localized('这里有 '+count+' 位人物的起步经历。每篇都交代此前的生活、打开局面的那件事，以及谁最早作出了回应。','These '+count+' stories trace the start of a career. Each describes the person’s earlier life, a turning point and the first evidence that others took notice.');
+  const notes=[
+    [localized('怎样判断起点','What qualifies'),localized('读者购买、同行采用、首次引起关注的作品或委任，都可以成为依据。已经成名后的奖项、改行或走向国际，不作为首次突破。','Readers buying a work, peers adopting a discovery, or a first role that drew attention can mark a beginning. A later honor, career change or international expansion after earlier recognition does not qualify.')],
+    [tr('年龄与事件'),localized('年龄按生日计算。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在相邻刻度都可找到同一篇档案。','Ages are completed years at the stated event. Reception can follow months or years later. If the sources establish only a year spanning a birthday, the story displays an age range and appears at both ticks.')],
+    [tr('选择依据'),localized('每个年龄优先展出有确切年龄、且其后作品或贡献影响深远的人物。同龄代表属于编辑选择，档案中可查看依据。','The first portrait at each age is an editorial choice, weighing documented age and the reach of the person’s subsequent contribution. Its entry explains the choice.')],
+    [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')],
+    [tr('人物肖像'),localized('肖像可能摄于人物成名之后。点击图片来源可以查看原图、作者和许可。','Portraits may date from later life. Open the image credit for the original, the photographer or artist, and the license.')],
+    [tr('沿刻度行走'),tr('上下滚动或滑动即可切换年龄，也可以用方向键逐个查看。点击同龄人物可更换肖像，点击年龄数字旁的下拉键可跳转。收藏保存在当前浏览器。')]
+  ];
+  dialog(tr('收录说明'),'COLLECTION NOTES',backButton()+'<h2 id="drawer-title">'+tr('收录说明')+'</h2><p class="body-copy">'+intro+'</p>'+notes.map(([title,body])=>'<h3 class="detail-label">'+title+'</h3><p class="body-copy">'+body+'</p>').join('')+'<button class="method-btn" data-action="audit">'+localized('查询旧版 1,663 位人物的复核记录','Search all 1,663 earlier entries')+'</button>');
 }
 function imageCredit(){
   const a=currentPhoto;if(!a)return;listState=null;openRecord=null;
-  dialog('肖像来源','IMAGE CREDIT','<h2 id="drawer-title">'+escapeHtml(currentPerson.name)+'的肖像</h2><p class="body-copy">'+escapeHtml(a.credit)+'</p><p class="body-copy">长廊对图片进行了尺寸调整、取景裁切与色调处理。署名及许可沿用原档案。</p><div class="detail-buttons">'+sourceLink('查看原图',a.source)+sourceLink(a.license,a.licenseUrl)+'</div>');
+  const title=localized(currentPerson.name+'的肖像','Portrait of '+currentPerson.en);
+  dialog(title,'IMAGE CREDIT','<h2 id="drawer-title">'+escapeHtml(title)+'</h2><p class="body-copy">'+escapeHtml(a.credit)+'</p><p class="body-copy">'+tr('长廊对图片进行了尺寸调整、取景裁切与色调处理。署名及许可沿用原档案。')+'</p><div class="detail-buttons">'+sourceLink(tr('查看原图'),a.source)+sourceLink(a.license,a.licenseUrl)+'</div>');
+}
+function switchLanguage(){
+  language=language==='zh'?'en':'zh';
+  try{localStorage.setItem('age-atlas.language',language);}catch{}
+  try{const url=new URL(location.href);url.searchParams.set('lang',language);history.replaceState(null,'',url);}catch{}
+  applyLanguage();updateFeature(currentPerson);updateShelf();syncRuler();
+  if(!$('#drawer').open)return;
+  switch(dialogView){
+    case 'PERSON ARCHIVE':detail(openRecord);break;
+    case 'PERSON INDEX':case 'SAVED ARCHIVES':renderList();break;
+    case 'AGE DIRECTORY':showAges();break;
+    case 'COLLECTION NOTES':showMethod();break;
+    case 'COLLECTION REVIEW':showAudit();break;
+    case 'IMAGE CREDIT':imageCredit();break;
+  }
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
@@ -344,9 +430,11 @@ document.addEventListener('click',e=>{
   if(d.detail){detail(byId.get(d.detail));return;}
   if(d.save){toggleSave(byId.get(d.save));return;}
   if(d.jump){const age=Number(d.jump);closeDialog();goIndex(ages.indexOf(age));return;}
+  if(d.auditDelta){auditPage+=Number(d.auditDelta);renderAuditRows();$('#drawer').scrollTop=0;return;}
   if(d.pageDelta){listState.page+=Number(d.pageDelta);renderRows();$('#drawer').scrollTop=0;return;}
   switch(d.action){
-    case 'home':chosen.set(35,'armstrong');goIndex(ages.indexOf(35));break;
+    case 'language':switchLanguage();break;
+    case 'home':goIndex(ages.indexOf(35));break;
     case 'prev':goIndex(currentIndex-1);break;
     case 'next':goIndex(currentIndex+1);break;
     case 'jump':showAges();break;
@@ -358,10 +446,10 @@ document.addEventListener('click',e=>{
     case 'save-detail':if(openRecord)toggleSave(openRecord);break;
     case 'go-detail':{
       const person=openRecord;if(!person)break;
-      const photo=portrait(person);
-      closeDialog();goIndex(ages.indexOf(person.age),photo && !badImages.has(person.id)?person.id:undefined);
-      if(!photo)flash('进入 '+person.age+' 岁，同龄肖像展出中');break;
+      closeDialog();goIndex(ages.indexOf(person.age),person.id);break;
     }
+    case 'audit-search':auditQuery=listState?.query.trim()||'';auditPage=0;showAudit();break;
+    case 'audit':auditQuery='';auditPage=0;showAudit();break;
     case 'method':showMethod();break;
     case 'back-list':renderList();break;
   }
@@ -373,5 +461,6 @@ document.addEventListener('error',e=>{
   const person=byId.get(row?.dataset.person||row?.dataset.detail)||openRecord;
   fallback.textContent=person?.age ?? '';fallback.setAttribute('aria-hidden','true');e.target.replaceWith(fallback);
 },true);
+applyLanguage();
 measureTrack();
 showScene(currentPerson,true);

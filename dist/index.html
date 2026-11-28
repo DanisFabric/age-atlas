@@ -5,52 +5,57 @@
 <meta name="page-type" content="software"><meta name="site-kind" content="software">
 <meta name="theme-color" content="#151815">
 <title>年龄图鉴 · 年龄长廊</title>
-<meta name="description" content="沿年龄刻度滚动，走进世界人物第一次创作、探索与获奖的那一年。">
+<meta name="description" content="沿年龄刻度滚动，走进世界人物第一次得到读者、同行或公众认可的那一年。">
 <meta property="og:title" content="年龄图鉴 · 年龄长廊"><meta property="og:description" content="从 35 岁出发，沿着时间走进世界人物的起点。"><meta property="og:type" content="website">
-<meta property="og:image" content="https://age-atlas-danis.builtoatmeal1.chatgpt.site/portraits/neil-armstrong-hero.jpg">
+<meta property="og:image" content="https://age-atlas-danis.builtoatmeal1.chatgpt.site/portraits/austen-cassandra.jpg">
 <meta property="og:url" content="https://age-atlas-danis.builtoatmeal1.chatgpt.site/">
 <link rel="canonical" href="https://age-atlas-danis.builtoatmeal1.chatgpt.site/">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="preload" as="image" href="portraits/neil-armstrong-hero.jpg">
+<link rel="preload" as="image" href="portraits/austen-cassandra.jpg">
 <link rel="stylesheet" href="atlas.css"><link rel="stylesheet" href="assets/motion/motion.css">
-<script defer src="records.js"></script><script defer src="portraits/credits.js"></script>
-<script defer src="debut-records.js"></script><script defer src="nobel-records.js"></script><script defer src="culture-records.js"></script>
-<script defer src="portrait-map.js"></script>
+<script defer src="portraits/credits.js"></script>
+<script defer src="breakthrough-editorial.js"></script>
+<script defer src="breakthrough-science.js"></script>
+<script defer src="breakthrough-screen.js"></script>
+<script defer src="breakthrough-world.js"></script>
+<script defer src="featured.js"></script>
+<script defer src="portrait-map.js"></script><script defer src="reviewed-portraits.js"></script>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script defer src="atlas.js"></script><script type="module" src="assets/motion/motion.js"></script>
+<script defer src="locales.js"></script><script defer src="atlas.js"></script><script type="module" src="assets/motion/motion.js"></script>
 </head>
 <body>
-<a class="skip" href="#read-first">阅读当前人物</a>
+<a class="skip" data-text="阅读当前人物" href="#read-first">阅读当前人物</a>
 <main id="timeline">
-<section id="gallery" class="hero gallery" data-enter aria-label="年龄长廊">
-  <div class="backdrops" aria-hidden="true"><div class="exposure active"><img src="portraits/neil-armstrong-hero.jpg" alt="" fetchpriority="high"></div><div class="exposure"></div></div>
+<section id="gallery" class="hero gallery" data-enter aria-label="年龄长廊" data-label="年龄长廊">
+  <div class="backdrops" aria-hidden="true"><div class="exposure active"><img src="portraits/austen-cassandra.jpg" alt="" fetchpriority="high"></div><div class="exposure"></div></div>
   <header class="nav"><div class="wrap header-inner">
-    <button class="brand" data-action="home" aria-label="年龄图鉴，回到35岁"><img src="mark.svg" width="32" height="32" alt=""><span>年龄图鉴</span><small>AGE ATLAS</small></button>
-    <nav aria-label="主要导航"><button class="nav-current" data-action="jump">年龄长廊</button><button data-action="index">人物索引 <small id="index-size"></small></button><button class="bookmark-nav" data-action="saved" aria-label="我的收藏"><i data-icon="bookmark"></i><span>我的收藏</span><b id="saved-count" hidden></b></button></nav>
+    <button class="brand" data-action="home" aria-label="年龄图鉴，回到35岁" data-label="年龄图鉴，回到35岁"><img src="mark.svg" width="32" height="32" alt=""><span data-text="年龄图鉴">年龄图鉴</span><small>AGE ATLAS</small></button>
+    <nav aria-label="主要导航" data-label="主要导航"><button class="nav-current" data-action="jump" data-text="年龄长廊">年龄长廊</button><button data-action="index"><span data-text="人物索引">人物索引</span> <small id="index-size"></small></button><button class="bookmark-nav" data-action="saved" aria-label="我的收藏" data-label="我的收藏"><i data-icon="bookmark"></i><span data-text="我的收藏">我的收藏</span><b id="saved-count" hidden></b></button><button class="lang-button" data-action="language"><i data-icon="globe"></i><span>EN</span></button></nav>
   </div></header>
   <div class="feature" id="feature">
-    <div class="age-heading"><span class="numeric" id="feature-age">35</span><span class="age-unit">岁</span><button class="jump-age" data-action="jump" aria-label="跳转年龄"><i data-icon="chevronDown"></i></button></div>
-    <div class="metadata"><span id="feature-field">科学</span><em></em><time id="feature-year">1966 年</time></div>
-    <h1 id="feature-name" data-enter-whole>尼尔·阿姆斯特朗</h1>
-    <p class="latin" id="feature-en" lang="en">Neil Armstrong</p>
-    <p class="achievement" id="feature-achievement">首次飞入太空，完成航天器在轨对接。</p>
-    <div class="feature-actions"><button id="read-first" class="read-btn btn" data-action="read"><i data-icon="book"></i>阅读档案</button><button class="feature-bookmark btn" data-action="save-feature" aria-label="收藏当前人物" aria-pressed="false"><i data-icon="bookmark"></i></button></div>
+    <div class="age-heading"><span class="numeric" id="feature-age">35</span><span class="age-unit" data-text="岁">岁</span><button class="jump-age" data-action="jump" aria-label="跳转年龄" data-label="跳转年龄"><i data-icon="chevronDown"></i></button></div>
+    <div class="metadata"><span id="feature-field">文学</span><em></em><time id="feature-year">1811 年</time></div>
+    <h1 id="feature-name" data-enter-whole>简·奥斯汀</h1>
+    <p class="latin" id="feature-en" lang="en">Jane Austen</p>
+    <p class="achievement" id="feature-achievement">以「一位女士」署名出版《理智与情感》。</p>
+    <div class="previous-life"><span data-text="转折前">转折前</span><p id="feature-before">奥斯汀写了十多年的小说，读者主要是家人。</p></div>
+    <div class="feature-actions"><button id="read-first" class="read-btn btn" data-action="read"><i data-icon="book"></i><span data-text="阅读档案">阅读档案</span></button><button class="feature-bookmark btn" data-action="save-feature" aria-label="收藏当前人物" data-label="收藏当前人物" aria-pressed="false"><i data-icon="bookmark"></i></button></div>
   </div>
-  <aside class="timeline-ruler" aria-label="纵向年龄刻度">
-    <button class="ruler-arrow" data-action="prev" aria-label="上一个有记录的年龄"><i data-icon="chevronUp"></i></button>
-    <div class="ruler-window"><div id="ruler-ticks" aria-hidden="true"></div><div class="ruler-pointer" aria-hidden="true"><span id="ruler-current">35</span><i></i></div><div id="age-seek" tabindex="0" role="slider" aria-label="选择年龄" aria-orientation="vertical" aria-valuemin="10" aria-valuemax="97" aria-valuenow="35"></div></div>
-    <button class="ruler-arrow" data-action="next" aria-label="下一个有记录的年龄"><i data-icon="chevronDown"></i></button>
+  <aside class="timeline-ruler" aria-label="纵向年龄刻度" data-label="纵向年龄刻度">
+    <button class="ruler-arrow" data-action="prev" aria-label="上一个有记录的年龄" data-label="上一个有记录的年龄"><i data-icon="chevronUp"></i></button>
+    <div class="ruler-window"><div id="ruler-ticks" aria-hidden="true"></div><div class="ruler-pointer" aria-hidden="true"><span id="ruler-current">35</span><i></i></div><div id="age-seek" tabindex="0" role="slider" aria-label="选择年龄" data-label="选择年龄" aria-orientation="vertical" aria-valuemin="10" aria-valuemax="97" aria-valuenow="35"></div></div>
+    <button class="ruler-arrow" data-action="next" aria-label="下一个有记录的年龄" data-label="下一个有记录的年龄"><i data-icon="chevronDown"></i></button>
   </aside>
-  <div class="scene-bottom"><div class="scroll-hint"><i data-icon="mouse"></i><span class="mouse-hint">上下滚动，探索年龄</span><span class="touch-hint">上下滑动，探索年龄</span></div><button class="image-info" data-action="credit" aria-label="查看当前肖像来源"><i data-icon="image"></i><span id="photo-label">肖像来源</span></button></div>
+  <div class="scene-bottom"><div class="scroll-hint"><i data-icon="mouse"></i><span class="mouse-hint" data-text="上下滚动，探索年龄">上下滚动，探索年龄</span><span class="touch-hint" data-text="上下滑动，探索年龄">上下滑动，探索年龄</span></div><button class="image-info" data-action="credit" aria-label="查看当前肖像来源" data-label="查看当前肖像来源"><i data-icon="image"></i><span id="photo-label" data-text="肖像来源">肖像来源</span></button></div>
   <div class="cohort"><div class="cohort-inner">
     <div class="cohort-title"><span class="smallcaps">AT THIS AGE</span><h2 id="cohort-heading">同在 35 岁</h2></div>
     <div id="companions" class="companions"></div>
-    <button class="cohort-more" data-action="cohort"><span>查看全部</span><small id="cohort-count"></small><i data-icon="more"></i></button>
+    <button class="cohort-more" data-action="cohort"><span data-text="查看全部">查看全部</span><small id="cohort-count"></small><i data-icon="more"></i></button>
   </div></div>
 </section>
 
 </main>
-<dialog id="drawer" aria-labelledby="drawer-title"><div class="dialog-top"><span id="dialog-kicker" class="smallcaps"></span><button class="close-btn" data-action="close" aria-label="关闭窗口"><i data-icon="close"></i></button></div><div id="drawer-body"></div></dialog>
+<dialog id="drawer" aria-labelledby="drawer-title"><div class="dialog-top"><span id="dialog-kicker" class="smallcaps"></span><button class="dialog-lang lang-button" data-action="language"><i data-icon="globe"></i><span>EN</span></button><button class="close-btn" data-action="close" aria-label="关闭窗口" data-label="关闭窗口"><i data-icon="close"></i></button></div><div id="drawer-body"></div></dialog>
 <div id="notice" role="status"></div><p id="live" class="sr-only" aria-live="polite"></p>
 <noscript><p class="noscript">请开启 JavaScript，以滚动年龄刻度并阅读人物档案。</p></noscript>
 </body></html>
