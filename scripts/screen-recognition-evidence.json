@@ -110,32 +110,27 @@
   "commonsFile": "Jane Lynch at the 2016 Willfilm Awards.jpg",
   "name": "简·林奇",
   "en": "Jane Lynch",
-  "when": "2000-09",
+  "when": "1987",
   "copy": {
-   "title": "在《最佳拍档》里扮演训犬师，第一次引起观众注意",
-   "titleEn": "A dog handler in Best in Show",
-   "story": "在克里斯托弗·格斯特的伪纪录片中，她饰演参加犬展的职业训犬师。电影于 2000 年 9 月在多伦多电影节首映。",
-   "storyEn": "Lynch played a professional handler on the dog-show circuit in Christopher Guest’s mockumentary, which premiered in Toronto in September 2000.",
-   "before": "她在芝加哥演即兴喜剧。为格斯特执导的一支早餐麦片广告试镜，给她带来了合作拍电影的机会。",
-   "beforeEn": "She performed improv in Chicago. A breakfast-cereal commercial directed by Guest led to their first film collaboration.",
-   "breakthroughEvidence": "AllMusic 的人物传记把《最佳拍档》列为她最初引起公众注意的表演。此时距离她凭《欢乐合唱团》走红还有九年。",
-   "evidenceEn": "AllMusic traces her first public recognition to Best in Show, nine years before her television role in Glee."
+   "title": "被「第二城」选中，第一次带薪随即兴剧团巡演",
+   "titleEn": "Second City cast her in its paid touring company",
+   "before": "她回到芝加哥后演过小剧场，也临时给深夜购物节目当主持。她给当地专业剧院广寄简历，在公开招考的电话线前一次次重拨。",
+   "beforeEn": "Back in Chicago she acted in small productions and filled in on a late-night home-shopping show. She sent résumés to professional theatres and repeatedly dialled audition lines to get through.",
+   "story": "1987 年，她在芝加哥即兴剧团「第二城」的海选中获得一个巡演席位。新剧团只有两名女演员，她是其中一位。",
+   "storyEn": "At a Second City open call in 1987, she won one of two places for women in a new touring company.",
+   "breakthroughEvidence": "她在回忆录中记述，这份有报酬的工作让她开始巡演。她后来在芝加哥和洛杉矶继续演舞台喜剧，2000 年上映的《宠物狗大赛》才为她带来更广泛的电影观众。",
+   "evidenceEn": "In her memoir she recalls how this paid engagement took her on tour. She continued in stage comedy in Chicago and Los Angeles before Best in Show reached a wider film audience in 2000."
   },
   "sources": [
    {
-    "label": "AllMusic · 公众关注的起点",
-    "labelEn": "AllMusic · Career biography",
-    "url": "https://www.allmusic.com/artist/jane-lynch-mn0001004002"
+    "label": "WBUR · 简·林奇回忆录节选",
+    "labelEn": "WBUR · Excerpt from Lynch’s own memoir",
+    "url": "https://www.wbur.org/onpoint/2011/09/20/jane-lynch"
    },
    {
-    "label": "现场艺术中心 · 本人访谈",
-    "labelEn": "Center for the Performing Arts · Interview",
-    "url": "https://thecenterpresents.org/about/news-media/interviews-and-features-items/jane-lynch-interview/"
-   },
-   {
-    "label": "美国电影学会 · 首映资料",
-    "labelEn": "American Film Institute · Premiere record",
-    "url": "https://catalog.afi.com/Catalog/moviedetails/53883"
+    "label": "Fresh Air · 本人回顾舞台与电影生涯",
+    "labelEn": "Fresh Air · Lynch on her stage and film work",
+    "url": "https://freshairarchive.org/segments/glee-star-jane-lynchs-long-road-fame"
    },
    {
     "label": "维基数据 · 出生日期",
@@ -217,41 +212,51 @@
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q106481#P569"
    }
-  ]
+  ],
+  "withdrawn": {
+   "reason": "The BFI records earlier professional success in his graphic-design partnership before his acting career. The later screen role cannot establish his first breakthrough.",
+   "url": "https://www.bfi.org.uk/sight-and-sound/news/alan-rickman-1946-2016"
+  }
  },
  {
   "qid": "Q10359323",
   "dob": "1924-10-06",
   "name": "雷纳托·科尔特·雷亚尔",
   "en": "Renato Côrte Real",
-  "when": "1960-09",
+  "when": "1953",
   "copy": {
-   "title": "喜剧搭档成为圣保罗电视周刊焦点",
-   "titleEn": "A comedy pairing catches the São Paulo television press’s eye",
-   "story": "他在巴西电视综艺《Grande Show União》中和奈尔·贝洛搭档。1960 年 9 月的《Revista do Rádio》把他们的喜剧短剧选为圣保罗电视节目亮点。",
-   "storyEn": "Côrte Real and Nair Bello performed a comedy sketch on Grande Show União. In September 1960, Revista do Rádio singled out their pairing as a highlight of São Paulo television.",
-   "before": "1954 年他曾参加新人电视节目，模仿电视广告里的女主持人。此后几年，他还在摸索自己的喜剧角色。",
-   "beforeEn": "In 1954 he appeared on a television talent show, impersonating an advertising presenter. He continued developing characters for television.",
-   "breakthroughEvidence": "巴西广播电视博物馆把他在电视喜剧界开始受到重视的时间定为 1960 年。国家图书馆保存的当年 9 月周刊印证了节目和当时的反响，早于他 10 月的生日。",
-   "evidenceEn": "The Brazilian Museum of Radio and Television dates his rise in television comedy to this show in 1960. A September issue preserved by the National Library confirms that his work was attracting press notice before his October birthday."
+   "title": "在电视台新人比赛中获胜，一周后受聘演喜剧",
+   "titleEn": "A talent-show win led to a television contract a week later",
+   "before": "他做过翻译和速记员，用化名报名参加哥哥主持的圣保罗电视台新人节目。",
+   "beforeEn": "He had worked as a translator and stenographer. He entered a TV Paulista talent show run by his brother, using an assumed name.",
+   "story": "他模仿电视广告里的女主持人赢得比赛。据环球电视档案记载，一周后，电视台就聘他在连续剧里出演一位科学家。",
+   "storyEn": "His impersonation of an advertising presenter won the contest. According to the Globo archive, the station hired him within a week to play a scientist in a serial.",
+   "breakthroughEvidence": "环球电视档案把这次转折定在 1953 年，巴西广播电视博物馆把同一次新人演出定在 1954 年，合计可能为 28 至 30 岁。他在 1960 年走红时，已经演了多年电视。",
+   "evidenceEn": "Globo dates his start to 1953, while the Brazilian Museum of Radio and Television dates the same talent-show act to 1954. Together the accounts place him between 28 and 30. He had years of television work behind him by his popular success in 1960."
   },
   "sources": [
+   {
+    "label": "环球电视档案 · 首次比赛获胜与签约",
+    "labelEn": "Globo archive · Talent-show win and first contract",
+    "url": "https://memoriaglobo.globo.com/perfil/renato-corte-real/noticia/renato-corte-real.ghtml"
+   },
    {
     "label": "巴西广播电视博物馆 · 生平",
     "labelEn": "Brazilian Museum of Radio and Television · Biography",
     "url": "https://www.museudatv.com.br/biografia/renato-corte-real/"
    },
    {
-    "label": "巴西国家图书馆 · 1960年《Revista do Rádio》第576期",
-    "labelEn": "National Library of Brazil · Revista do Rádio, issue 576 (1960)",
-    "url": "https://hemeroteca-pdf.bn.gov.br/144428/per144428_1960_00576.pdf"
+    "label": "巴西国家图书馆 · 1965 年职业回顾",
+    "labelEn": "National Library of Brazil · 1965 account of his entry into television",
+    "url": "https://hemeroteca-pdf.bn.gov.br/144428/per144428_1965_00798.pdf"
    },
    {
     "label": "维基数据 · 出生日期",
     "labelEn": "Wikidata · Date of birth",
     "url": "https://www.wikidata.org/wiki/Q10359323#P569"
    }
-  ]
+  ],
+  "until": "1954"
  },
  {
   "qid": "Q412342",
@@ -334,32 +339,27 @@
   "commonsFile": "Zahn McClarnon by Gage Skidmore.jpg",
   "name": "扎恩·迈克拉农",
   "en": "Zahn McClarnon",
-  "when": "2005-06",
+  "when": "1991",
   "copy": {
-   "title": "在迷你剧《西部风云》中扮演“奔狐”",
-   "titleEn": "Running Fox in Into the West",
-   "story": "他在电视迷你剧《西部风云》中饰演奔狐。奥马哈中央高中基金会回顾其生涯时，把这次演出列为他首个重要机会。",
-   "storyEn": "He played Running Fox in the miniseries Into the West. The Central High School Foundation in Omaha describes this as the first major break in his career.",
-   "before": "他从地方剧院开始演戏，搬到洛杉矶后多年接演电视剧里的小角色。",
-   "beforeEn": "He started in regional theatre and spent years taking small television roles after moving to Los Angeles.",
-   "breakthroughEvidence": "他母校的名人堂传记把《西部风云》放在后来的《西镇警魂》《冰血暴》之前，并明确辨认了首次突破。",
-   "evidenceEn": "His school’s Hall of Fame biography identifies Into the West as his first break, before his later recognition in Longmire and Fargo."
+   "title": "《拉科塔之月》给了他第一份能入工会的演出工作",
+   "titleEn": "A television pilot gave him his first union acting job",
+   "before": "他在内布拉斯加州接触表演，后来移居洛杉矶。想接到工会项目通常要先入会，作为新人他还没有资格。",
+   "beforeEn": "After acting in Nebraska he moved to Los Angeles. Many productions wanted union actors, and he was yet to qualify for membership.",
+   "story": "福克斯电视试播剧《拉科塔之月》决定聘用他，并办了使非会员得以参演的手续。他由此第一次取得加入美国演员工会的资格。",
+   "storyEn": "The Fox pilot Lakota Moon hired him and cleared him to work as a non-member. For the first time he qualified to join the Screen Actors Guild.",
+   "breakthroughEvidence": "麦克拉农在演员工会的访谈中亲自说明，1991 年接到这份工作如何打开了职业演出的大门。后来让他受到更广泛关注的《西部风云》在十四年后才播出。",
+   "evidenceEn": "In a guild interview he described how this 1991 job opened access to union productions. Into the West, the part that later brought wider attention, was still fourteen years away."
   },
   "sources": [
    {
-    "label": "奥马哈中央高中名人堂 · 生涯传记",
-    "labelEn": "Central High School Hall of Fame · Career biography",
-    "url": "https://chsfomaha.org/halloffame/zahn-mcclarnon/"
+    "label": "美国演员工会 · 麦克拉农谈第一份工会工作（第63–64页）",
+    "labelEn": "SAG-AFTRA · McClarnon on his first union job (pp. 63–64)",
+    "url": "https://www.worldradiohistory.com/Archive-All-Music/AFTRA/AFTRA-2002-Fall-Winter.pdf"
    },
    {
-    "label": "首集演职员表 · 奔狐",
-    "labelEn": "Opening episode · Running Fox cast credit",
-    "url": "https://www.imdb.com/title/tt1319915/fullcredits/"
-   },
-   {
-    "label": "剧集档案 · 2005年夏季播期",
-    "labelEn": "Series archive · Summer 2005 broadcasts",
-    "url": "https://thetvdb.com/series/into-the-west"
+    "label": "美国电视学院 · 赴洛杉矶前后的经历",
+    "labelEn": "Television Academy · Before and after his move to Los Angeles",
+    "url": "https://www.televisionacademy.com/features/news/online-originals/nahm/moving-forward"
    },
    {
     "label": "维基数据 · 出生日期",

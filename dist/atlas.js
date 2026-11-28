@@ -18,16 +18,7 @@ function icon(name,size=17){return '<svg aria-hidden="true" width="'+size+'" hei
 $$('i[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));
 function sourceLink(label,url){return '<a class="credit-link" href="'+escapeHtml(url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(label)+'</a>';}
 function normalized(value){return (value || '').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');}
-function uniquePeople(groups){
-  const seen=new Set(), people=[];
-  for(const person of groups.flat()){
-    const keys=[person.wikidata||person.qid,'name:'+normalized(person.en)+'@'+person.birth,'name:'+normalized(person.name)+'@'+person.birth].filter(Boolean);
-    if(keys.some(key=>seen.has(key))) continue;
-    keys.forEach(key=>seen.add(key));people.push(person);
-  }
-  return people;
-}
-const people=uniquePeople([window.editorialBreakthroughs||[],window.scienceBreakthroughs||[],window.screenBreakthroughs||[],window.worldBreakthroughs||[]]);
+const people=window.reviewedPeople();
 const byId=new Map(people.map(person=>[person.id,person]));
 const groups=new Map();
 for(const person of people){
@@ -135,8 +126,8 @@ function syncRuler(){
 }
 function updateShelf(){
   const age=ages[currentIndex],members=groups.get(age);
-  const available=members.slice().sort((a,b)=>Number(!!portrait(b)?.file)-Number(!!portrait(a)?.file));
-  let picks=available.slice(0,4);
+  const ranked=window.featuredByAge[age]?.companions;
+  let picks=ranked ? ranked.map(id=>byId.get(id)).filter(Boolean) : members.slice(0,4);
   if(!picks.some(p=>p.id===currentPerson.id)) picks=[currentPerson,...picks].slice(0,4);
   $('#cohort-heading').textContent=cohortText(age);
   $('#cohort-count').textContent=localized(members.length+' 位',String(members.length));
@@ -316,7 +307,7 @@ function detail(person){
   content+='<h3 class="detail-label">'+tr('转折之前')+'</h3><p class="body-copy">'+escapeHtml(record.before)+'</p>';
   content+='<h3 class="bio-title">'+escapeHtml(record.title)+'</h3><p class="body-copy">'+escapeHtml(record.story)+'</p>';
   content+='<h3 class="detail-label">'+tr('最早的反响')+'</h3><p class="body-copy">'+escapeHtml(record.breakthroughEvidence)+'</p>'+featuredNote(person);
-  content+='<div class="dates"><span>'+tr('出生')+' · '+escapeHtml(dateText(person.birth))+'</span><span>'+tr('事件')+' · '+escapeHtml(dateText(person.date))+'</span></div><h3 class="detail-label">'+tr('资料出处')+'</h3><ul class="source-list">'+links+'</ul>';
+  content+='<div class="dates"><span>'+tr('出生')+' · '+escapeHtml((language==='en' && person.birthEn) || dateText(person.birth))+'</span><span>'+tr('事件')+' · '+escapeHtml((language==='en' && person.dateEn) || dateText(person.date))+'</span></div><h3 class="detail-label">'+tr('资料出处')+'</h3><ul class="source-list">'+links+'</ul>';
   const art=portrait(person);
   if(art)content+='<p class="image-attribution">'+sourceLink(tr('肖像')+' · '+art.credit,art.source)+'&ensp;'+sourceLink(art.license,art.licenseUrl)+'</p>';
   const go=localized('在长廊中查看','View in the gallery');
@@ -338,19 +329,28 @@ function renderList(){
   $('#search').oninput=e=>{s.query=e.target.value;s.page=0;renderRows();};
   $('#filter-field').onchange=e=>{s.field=e.target.value;s.page=0;renderRows();};
 }
-const searchText=new Map(people.map(p=>[p.id,normalized([p.name,p.en,p.title,p.story,p.field,p.year,inEnglish(p)?.title,inEnglish(p)?.story,englishLabels[p.field],...(p.tags||[]),p.id==='jackson'?'MJ':''].join(' '))]));
+const searchText=new Map(people.map(p=>[p.id,normalized([p.name,p.en,p.title,p.story,p.field,p.year,inEnglish(p)?.title,inEnglish(p)?.story,englishLabels[p.field],...(p.tags||[])].join(' '))]));
 function renderRows(){
   const s=listState;
   const words=s.query.trim().replace(/\bage\s+(\d+)/gi,'$1').replace(/(\d)\s+岁/g,'$1岁').split(/\s+/).filter(Boolean);
-  const matches=people.filter(p=>{
-    if(s.scope==='cohort' && !groups.get(s.age).includes(p) || s.scope==='saved' && !saved.has(p.id)) return false;
+  const pool=s.scope==='cohort' ? groups.get(s.age) : people;
+  const matches=pool.filter(p=>{
+    if(s.scope==='saved' && !saved.has(p.id)) return false;
     if(s.field && s.field!==p.field)return false;
+    if(words.length===1 && /^m\.?j\.?$/i.test(words[0])) return p.id==='jackson';
     return words.every(word=>/^\d{1,3}岁?$/.test(word)?(parseInt(word)>=p.age && parseInt(word)<=(p.ageMax||p.age)):searchText.get(p.id).includes(normalized(word)));
   });
+  let precision='';
+  if(s.scope==='cohort'){
+    const uncertain=p=>!!p.ageMax && p.ageMax!==p.age;
+    matches.sort((a,b)=>Number(uncertain(a))-Number(uncertain(b)));
+    const ranges=matches.filter(uncertain).length;
+    if(ranges) precision=localized(' · '+(matches.length-ranges)+' 位可确定周岁，'+ranges+' 位落在年龄区间内',' · '+(matches.length-ranges)+' exact, '+ranges+' within a range');
+  }
   const perPage=20,total=Math.max(1,Math.ceil(matches.length/perPage));s.page=Math.min(s.page,total-1);
-  $('#tally').textContent=peopleCount(matches.length)+(s.scope==='index'?' / '+localized('共 '+numberFormat.format(people.length)+' 位',numberFormat.format(people.length)+' total'):'');
+  $('#tally').textContent=peopleCount(matches.length)+(s.scope==='index'?' / '+localized('共 '+numberFormat.format(people.length)+' 位',numberFormat.format(people.length)+' total'):precision);
   $('#rows').innerHTML=matches.slice(s.page*perPage,(s.page+1)*perPage).map(p=>'<div class="list-row"><button class="row-person" data-detail="'+p.id+'">'+miniPhoto(p,'row-portrait')+'<span><strong>'+escapeHtml(personName(p))+'</strong><small>'+escapeHtml(entryText(p).title)+'</small></span></button><span class="row-age">'+ageText(recordAge(p))+'</span><button class="row-save" data-save="'+p.id+'" aria-label="'+escapeHtml(saveLabel(p))+'" aria-pressed="'+saved.has(p.id)+'">'+icon('bookmark')+'</button></div>').join('') || '<p class="no-results">' +tr(s.scope==='saved' && !saved.size?'收藏一则档案后，就能在这里重新找到它。':'没有符合条件的档案。可以更换关键词或筛选条件。')+'</p>';
-  if(s.scope==='index' && s.query.trim() && !matches.length) $('#rows').innerHTML+='<button class="method-btn" data-action="audit-search">'+localized('在旧版复核记录中查找','Search the review of earlier entries')+'</button>';
+  if(s.scope==='index' && s.query.trim()) $('#rows').innerHTML+='<button class="method-btn" data-action="audit-search">'+localized('在旧版复核记录中查找','Search the review of earlier entries')+'</button>';
   $('#pages').innerHTML=total<=1?'':'<button data-page-delta="-1" '+(s.page===0?'disabled':'')+'>'+tr('上一页')+'</button><small>'+(s.page+1)+' / '+total+'</small><button data-page-delta="1" '+(s.page+1===total?'disabled':'')+'>'+tr('下一页')+'</button>';
 }
 function showAges(){
@@ -375,7 +375,7 @@ function renderAuditRows(){
     const revised=auditMatch(old);
     const earlier=old.earlier ? '<div class="prior-evidence"><small>'+localized('此前已有认可','Evidence of earlier recognition')+' · '+old.earlier.year+'</small><p>'+escapeHtml(localized(old.earlier.title,old.earlier.titleEn))+' '+sourceLink(tr('来源'),old.earlier.url)+'</p></div>' : '';
     const status=revised ? '<button class="method-btn" data-detail="'+escapeHtml(revised.id)+'">'+localized('阅读已复核的起点','Read the revised breakthrough')+' · '+ageText(recordAge(revised))+'</button>' : '<small>'+localized('已撤下 · 尚缺足以确定起点的资料','Withdrawn · Early career evidence needed')+'</small>';
-    const explanation=old.qid==='Q937' ? '<p>'+localized('1905 年他在专利局任职时已发表光电效应论文。此后数年，普朗克等人逐步关注他的工作。现有资料没有把最初的认可限定在一个年龄。','He published his photoelectric paper in 1905 while working at the patent office. Recognition from peers including Max Planck developed over the following years. The sources do not identify one age for that transition.')+' '+sourceLink(localized('牛津学术出版社 · 早期认可','Oxford Academic · Early recognition'),'https://academic.oup.com/book/62264/chapter-abstract/551613168')+'</p>' : '';
+    const explanation=old.qid==='Q937' ? '<p>'+localized('1905 年他在专利局任职时已发表光电效应论文。同年，考夫曼公开讨论了他的相对论，普朗克也开始向同行介绍它。详见下方 26 岁档案。','He published his photoelectric paper in 1905 while working at the patent office. Kaufmann cited his relativity paper that year and Planck introduced the theory to colleagues. See the revised record at 26 below.')+' '+sourceLink(localized('牛津学术出版社 · 早期认可','Oxford Academic · Early recognition'),'https://academic.oup.com/book/62264/chapter-abstract/551613168')+'</p>' : '';
     return '<article class="audit-row"><b>'+escapeHtml(personName(old))+'</b><p>'+localized('原节点','Earlier entry')+' · '+ageText(old.age)+' · '+sourceLink(entryTextForAudit(old),old.url)+'</p>'+earlier+explanation+status+'</article>';
   }).join('');
   $('#audit-pages').innerHTML=pages<2?'':'<button data-audit-delta="-1" '+(auditPage===0?'disabled':'')+'>'+tr('上一页')+'</button><small>'+(auditPage+1)+' / '+pages+'</small><button data-audit-delta="1" '+(auditPage+1===pages?'disabled':'')+'>'+tr('下一页')+'</button>';
@@ -404,8 +404,8 @@ function showMethod(){
   const review=window.auditSummary;
   const progress=localized('其中 '+review.revisedOriginal+' 位已有新的起点档案，另有 '+review.awaiting+' 位的首次突破仍待补证。','Of these, '+review.revisedOriginal+' have a revised story and '+review.awaiting+' await evidence.');
   const notes=[
-    [localized('怎样判断起点','What qualifies'),localized('读者购买、同行采用、首次引起关注的作品或委任，都可以成为依据。已经成名后的奖项、改行或走向国际，不作为首次突破。','Readers buying a work, peers adopting a discovery, or a first role that drew attention can mark a beginning. A later honor, career change or international expansion after earlier recognition does not qualify.')],
-    [tr('年龄与事件'),localized('有出生日期时按周岁计算。主办方的同期公告直接记载年龄时，沿用该记录。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在相邻刻度都可找到同一篇档案。','Ages are calculated from birthdays or taken from contemporary records that explicitly give the person’s age. Reception can follow months or years later. If the sources establish only a year spanning a birthday, the story displays an age range and appears at both ticks.')],
+    [localized('怎样判断起点','What qualifies'),localized('先找改变处境的作品、发现、委托或职业机会，再追查此前的经历。对成果与认可相隔多年的发现，有实物或论文可定年时，按成果产生的时间呈现，另写它何时被采用。已经成名后的奖项、改行或走向国际，不作为首次突破。','We trace the work, discovery, commission or opportunity that changed a person’s prospects and check their earlier career. When a surviving object or paper dates a discovery, we distinguish when it was made from when others adopted it. A later honor, career change or international expansion after earlier recognition does not qualify.')],
+    [tr('年龄与事件'),localized('有出生日期时按周岁计算。主办方的同期公告直接记载年龄时，沿用该记录。一个转折可能延续数月或数年；刻度取档案中写明的起始事件，反响另列。资料只能确定年份且跨越生日时，两岁之间用短线连接，在对应的刻度都可找到同一篇档案。','Ages are calculated from birthdays or taken from contemporary records that explicitly give the person’s age. Reception can follow months or years later. When the date is uncertain or accounts disagree, the story gives the possible ages and appears at each corresponding tick.')],
     [tr('选择依据'),localized('每个年龄优先展出有确切年龄、且其后作品或贡献影响深远的人物。同龄代表属于编辑选择，档案中可查看依据。','The first portrait at each age is an editorial choice, weighing documented age and the reach of the person’s subsequent contribution. Its entry explains the choice.')],
     [localized('旧档案如何处理','Review of the earlier collection'),localized('旧版的 1,663 位候选人已全部退出原有时间线。获奖日期只能证实领奖；重新进入长廊须有独立的起步证据。例如，金于 26 岁当选蒙哥马利公交抵制运动组织的主席，35 岁的诺贝尔和平奖属于他后来的生涯。','All 1,663 candidates from the earlier collection had their original milestones withdrawn. Re-entry requires biographical evidence for an early breakthrough. King, for example, was elected to lead the Montgomery bus boycott at 26. The peace prize came at 35.')+' '+progress+' '+localized('复核索引中有 '+review.priorRecognition+' 位附有早于原节点的具体荣誉或事业记录。','For '+review.priorRecognition+' earlier entries, the review cites a documented achievement predating the former milestone.')],
     [tr('人物肖像'),localized('肖像可能摄于人物成名之后。点击图片来源可以查看原图、作者和许可。','Portraits may date from later life. Open the image credit for the original, the photographer or artist, and the license.')],

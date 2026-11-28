@@ -790,5 +790,657 @@
  "world-Q40874": {
   "qid": "Q40874",
   "reach": 135
+ },
+ "history-04-0099-9df301": {
+  "qid": "Q3434598",
+  "reach": 9
+ },
+ "history-01-0755-cf0286": {
+  "qid": "Q240526",
+  "reach": 51
+ },
+ "history-03-1012-4cb0a7": {
+  "qid": "Q333216",
+  "reach": 22
+ },
+ "history-07-0803-32444e": {
+  "qid": "Q953458",
+  "reach": 11
+ },
+ "history-12-0767-420571": {
+  "qid": "Q3990574",
+  "reach": 18
+ },
+ "history-18-0487-88f9cf": {
+  "qid": "Q376090",
+  "reach": 13
+ },
+ "history-22-0985-bc6df4": {
+  "qid": "Q4392090",
+  "reach": 9
+ },
+ "nobel-26": {
+  "qid": "Q937",
+  "reach": 323
+ },
+ "history-mary-somerville": {
+  "qid": "Q268702",
+  "reach": 58
+ },
+ "history-24-0127-bc6df4": {
+  "qid": "Q504621",
+  "reach": 8
+ },
+ "history-24-0502-dd33a0": {
+  "qid": "Q319261",
+  "reach": 44
+ },
+ "book-Q193300": {
+  "qid": "Q193300",
+  "reach": 67
+ },
+ "book-Q317139": {
+  "qid": "Q317139",
+  "reach": 38
+ },
+ "book-Q657432": {
+  "qid": "Q657432",
+  "reach": 14
+ },
+ "book-Q626859": {
+  "qid": "Q626859",
+  "reach": 4
+ },
+ "book-Q5090916": {
+  "qid": "Q5090916",
+  "reach": 7
+ },
+ "book-Q29840786": {
+  "qid": "Q29840786",
+  "reach": 10
+ },
+ "book-Q2550486": {
+  "qid": "Q2550486",
+  "reach": 20
+ },
+ "book-Q348436": {
+  "qid": "Q348436",
+  "reach": 31
+ },
+ "book-Q2010": {
+  "qid": "Q2010",
+  "reach": 60
+ },
+ "book-Q3782468": {
+  "qid": "Q3782468",
+  "reach": 35
+ },
+ "book-Q219948": {
+  "qid": "Q219948",
+  "reach": 50
+ },
+ "book-Q744237": {
+  "qid": "Q744237",
+  "reach": 39
+ },
+ "book-Q5531537": {
+  "qid": "Q5531537",
+  "reach": 14
+ },
+ "book-Q607588": {
+  "qid": "Q607588",
+  "reach": 49
+ },
+ "book-Q23816363": {
+  "qid": "Q23816363",
+  "reach": 14
+ },
+ "book-Q235955": {
+  "qid": "Q235955",
+  "reach": 63
+ },
+ "book-Q732338": {
+  "qid": "Q732338",
+  "reach": 26
+ },
+ "book-Q460857": {
+  "qid": "Q460857",
+  "reach": 21
+ },
+ "book-Q126633": {
+  "qid": "Q126633",
+  "reach": 68
+ },
+ "book-Q125970": {
+  "qid": "Q125970",
+  "reach": 26
+ },
+ "book-Q290021": {
+  "qid": "Q290021",
+  "reach": 15
+ },
+ "book-Q449473": {
+  "qid": "Q449473",
+  "reach": 34
+ },
+ "book-Q266984": {
+  "qid": "Q266984",
+  "reach": 13
+ },
+ "book-Q453377": {
+  "qid": "Q453377",
+  "reach": 20
+ },
+ "book-Q11523472": {
+  "qid": "Q11523472",
+  "reach": 31
+ },
+ "book-Q3247979": {
+  "qid": "Q3247979",
+  "reach": 9
+ },
+ "performer-Q270817": {
+  "qid": "Q270817",
+  "reach": 22
+ },
+ "performer-Q953172": {
+  "qid": "Q953172",
+  "reach": 17
+ },
+ "performer-Q58168": {
+  "qid": "Q58168",
+  "reach": 39
+ },
+ "performer-Q6370860": {
+  "qid": "Q6370860",
+  "reach": 5
+ },
+ "performer-Q59268413": {
+  "qid": "Q59268413",
+  "reach": 8
+ },
+ "performer-Q6810448": {
+  "qid": "Q6810448",
+  "reach": 9
+ },
+ "performer-Q4272960": {
+  "qid": "Q4272960",
+  "reach": 12
+ },
+ "performer-Q5751528": {
+  "qid": "Q5751528",
+  "reach": 15
+ },
+ "performer-Q3543666": {
+  "qid": "Q3543666",
+  "reach": 10
+ },
+ "performer-Q2330139": {
+  "qid": "Q2330139",
+  "reach": 10
+ },
+ "performer-Q2725555": {
+  "qid": "Q2725555",
+  "reach": 78
+ },
+ "performer-Q717861": {
+  "qid": "Q717861",
+  "reach": 13
+ },
+ "performer-Q689968": {
+  "qid": "Q689968",
+  "reach": 36
+ },
+ "performer-Q519441": {
+  "qid": "Q519441",
+  "reach": 24
+ },
+ "performer-Q1141581": {
+  "qid": "Q1141581",
+  "reach": 13
+ },
+ "performer-Q6484320": {
+  "qid": "Q6484320",
+  "reach": 5
+ },
+ "performer-Q62342": {
+  "qid": "Q62342",
+  "reach": 14
+ },
+ "performer-Q78518": {
+  "qid": "Q78518",
+  "reach": 36
+ },
+ "public-Q423186": {
+  "qid": "Q423186",
+  "reach": 5
+ },
+ "public-Q1168954": {
+  "qid": "Q1168954",
+  "reach": 6
+ },
+ "public-Q6138442": {
+  "qid": "Q6138442",
+  "reach": 4
+ },
+ "public-Q1702220": {
+  "qid": "Q1702220",
+  "reach": 3
+ },
+ "public-Q2426167": {
+  "qid": "Q2426167",
+  "reach": 5
+ },
+ "public-Q919353": {
+  "qid": "Q919353",
+  "reach": 8
+ },
+ "public-Q1507470": {
+  "qid": "Q1507470",
+  "reach": 8
+ },
+ "public-Q1148969": {
+  "qid": "Q1148969",
+  "reach": 5
+ },
+ "public-Q6279": {
+  "qid": "Q6279",
+  "reach": 278
+ },
+ "public-Q334155": {
+  "qid": "Q334155",
+  "reach": 86
+ },
+ "public-Q264766": {
+  "qid": "Q264766",
+  "reach": 149
+ },
+ "public-Q19863151": {
+  "qid": "Q19863151",
+  "reach": 31
+ },
+ "public-Q3453615": {
+  "qid": "Q3453615",
+  "reach": 6
+ },
+ "history-03-0256-420571": {
+  "qid": "Q314306",
+  "reach": 38
+ },
+ "history-23-0774-dd33a0": {
+  "qid": "Q93841",
+  "reach": 41
+ },
+ "history-michael-faraday": {
+  "qid": "Q8750",
+  "reach": 182
+ },
+ "history-17-0267-dd33a0": {
+  "qid": "Q1276720",
+  "reach": 16
+ },
+ "history-17-0224-dd33a0": {
+  "qid": "Q1573568",
+  "reach": 12
+ },
+ "jackson": {
+  "qid": "Q2831",
+  "reach": 324
+ },
+ "history-william-kamkwamba": {
+  "qid": "Q448964",
+  "reach": 29
+ },
+ "history-22-0695-420571": {
+  "qid": "Q525713",
+  "reach": 28
+ },
+ "history-17-0203-420571": {
+  "qid": "Q686719",
+  "reach": 6
+ },
+ "book-Q461675": {
+  "qid": "Q461675",
+  "reach": 47
+ },
+ "book-Q2386229": {
+  "qid": "Q2386229",
+  "reach": 5
+ },
+ "book-Q269123": {
+  "qid": "Q269123",
+  "reach": 30
+ },
+ "book-Q55767": {
+  "qid": "Q55767",
+  "reach": 120
+ },
+ "book-Q105994": {
+  "qid": "Q105994",
+  "reach": 66
+ },
+ "book-Q336445": {
+  "qid": "Q336445",
+  "reach": 9
+ },
+ "book-Q333719": {
+  "qid": "Q333719",
+  "reach": 43
+ },
+ "book-Q6003643": {
+  "qid": "Q6003643",
+  "reach": 22
+ },
+ "book-Q230962": {
+  "qid": "Q230962",
+  "reach": 39
+ },
+ "book-Q60144192": {
+  "qid": "Q60144192",
+  "reach": 8
+ },
+ "book-Q718916": {
+  "qid": "Q718916",
+  "reach": 23
+ },
+ "book-Q2296116": {
+  "qid": "Q2296116",
+  "reach": 19
+ },
+ "book-Q34660": {
+  "qid": "Q34660",
+  "reach": 184
+ },
+ "book-Q605322": {
+  "qid": "Q605322",
+  "reach": 11
+ },
+ "performer-Q1631": {
+  "qid": "Q1631",
+  "reach": 147
+ },
+ "performer-Q5105": {
+  "qid": "Q5105",
+  "reach": 163
+ },
+ "performer-Q36844": {
+  "qid": "Q36844",
+  "reach": 159
+ },
+ "performer-Q29564107": {
+  "qid": "Q29564107",
+  "reach": 127
+ },
+ "performer-Q15442354": {
+  "qid": "Q15442354",
+  "reach": 20
+ },
+ "performer-Q34086": {
+  "qid": "Q34086",
+  "reach": 181
+ },
+ "performer-Q17198340": {
+  "qid": "Q17198340",
+  "reach": 72
+ },
+ "performer-Q461256": {
+  "qid": "Q461256",
+  "reach": 23
+ },
+ "performer-Q701532": {
+  "qid": "Q701532",
+  "reach": 11
+ },
+ "performer-Q16209979": {
+  "qid": "Q16209979",
+  "reach": 18
+ },
+ "performer-Q216450": {
+  "qid": "Q216450",
+  "reach": 53
+ },
+ "performer-Q465877": {
+  "qid": "Q465877",
+  "reach": 41
+ },
+ "performer-Q13476301": {
+  "qid": "Q13476301",
+  "reach": 44
+ },
+ "performer-Q12240786": {
+  "qid": "Q12240786",
+  "reach": 18
+ },
+ "performer-Q2352901": {
+  "qid": "Q2352901",
+  "reach": 16
+ },
+ "performer-Q43370794": {
+  "qid": "Q43370794",
+  "reach": 4
+ },
+ "public-Q509273": {
+  "qid": "Q509273",
+  "reach": 12
+ },
+ "public-Q1395649": {
+  "qid": "Q1395649",
+  "reach": 12
+ },
+ "public-Q1552470": {
+  "qid": "Q1552470",
+  "reach": 6
+ },
+ "public-Q6138531": {
+  "qid": "Q6138531",
+  "reach": 4
+ },
+ "public-Q1534082": {
+  "qid": "Q1534082",
+  "reach": 6
+ },
+ "public-Q1741474": {
+  "qid": "Q1741474",
+  "reach": 7
+ },
+ "public-Q6712377": {
+  "qid": "Q6712377",
+  "reach": 4
+ },
+ "inventor-Q1488960": {
+  "qid": "Q1488960",
+  "reach": 22
+ },
+ "inventor-Q468452": {
+  "qid": "Q468452",
+  "reach": 29
+ },
+ "inventor-Q497429": {
+  "qid": "Q497429",
+  "reach": 18
+ },
+ "inventor-Q722643": {
+  "qid": "Q722643",
+  "reach": 12
+ },
+ "inventor-Q6674724": {
+  "qid": "Q6674724",
+  "reach": 5
+ },
+ "athlete-Q312595": {
+  "qid": "Q312595",
+  "reach": 46
+ },
+ "athlete-Q1365862": {
+  "qid": "Q1365862",
+  "reach": 18
+ },
+ "athlete-Q3567230": {
+  "qid": "Q3567230",
+  "reach": 6
+ },
+ "athlete-Q709924": {
+  "qid": "Q709924",
+  "reach": 17
+ },
+ "athlete-Q4934606": {
+  "qid": "Q4934606",
+  "reach": 12
+ },
+ "athlete-Q23883298": {
+  "qid": "Q23883298",
+  "reach": 35
+ },
+ "athlete-Q4569023": {
+  "qid": "Q4569023",
+  "reach": 9
+ },
+ "athlete-Q117930": {
+  "qid": "Q117930",
+  "reach": 16
+ },
+ "design-Q76716": {
+  "qid": "Q76716",
+  "reach": 83
+ },
+ "design-Q313607": {
+  "qid": "Q313607",
+  "reach": 41
+ },
+ "design-Q729418": {
+  "qid": "Q729418",
+  "reach": 14
+ },
+ "design-Q454927": {
+  "qid": "Q454927",
+  "reach": 37
+ },
+ "design-Q755465": {
+  "qid": "Q755465",
+  "reach": 16
+ },
+ "design-Q464023": {
+  "qid": "Q464023",
+  "reach": 37
+ },
+ "design-Q234147": {
+  "qid": "Q234147",
+  "reach": 44
+ },
+ "design-Q466241": {
+  "qid": "Q466241",
+  "reach": 15
+ },
+ "design-Q6779990": {
+  "qid": "Q6779990",
+  "reach": 9
+ },
+ "design-Q334412": {
+  "qid": "Q334412",
+  "reach": 34
+ },
+ "design-Q438129": {
+  "qid": "Q438129",
+  "reach": 34
+ },
+ "design-Q99416": {
+  "qid": "Q99416",
+  "reach": 32
+ },
+ "inventor-Q40224": {
+  "qid": "Q40224",
+  "reach": 112
+ },
+ "inventor-Q6138572": {
+  "qid": "Q6138572",
+  "reach": 6
+ },
+ "inventor-Q137727": {
+  "qid": "Q137727",
+  "reach": 35
+ },
+ "inventor-Q2149367": {
+  "qid": "Q2149367",
+  "reach": 8
+ },
+ "inventor-Q71001": {
+  "qid": "Q71001",
+  "reach": 24
+ },
+ "athlete-Q4569094": {
+  "qid": "Q4569094",
+  "reach": 9
+ },
+ "athlete-Q131182145": {
+  "qid": "Q131182145",
+  "reach": 1
+ },
+ "athlete-Q4697032": {
+  "qid": "Q4697032",
+  "reach": 5
+ },
+ "athlete-Q6688960": {
+  "qid": "Q6688960",
+  "reach": 2
+ },
+ "athlete-Q201608": {
+  "qid": "Q201608",
+  "reach": 62
+ },
+ "athlete-Q16236673": {
+  "qid": "Q16236673",
+  "reach": 19
+ },
+ "athlete-Q3278584": {
+  "qid": "Q3278584",
+  "reach": 18
+ },
+ "athlete-Q2917073": {
+  "qid": "Q2917073",
+  "reach": 13
+ },
+ "athlete-Q29861227": {
+  "qid": "Q29861227",
+  "reach": 15
+ },
+ "athlete-Q123210681": {
+  "qid": "Q123210681",
+  "reach": 17
+ },
+ "athlete-Q288305": {
+  "qid": "Q288305",
+  "reach": 29
+ },
+ "athlete-Q550313": {
+  "qid": "Q550313",
+  "reach": 24
+ },
+ "design-Q697096": {
+  "qid": "Q697096",
+  "reach": 35
+ },
+ "design-Q225283": {
+  "qid": "Q225283",
+  "reach": 52
+ },
+ "design-Q699145": {
+  "qid": "Q699145",
+  "reach": 23
+ },
+ "design-Q27451427": {
+  "qid": "Q27451427",
+  "reach": 18
+ },
+ "design-Q745233": {
+  "qid": "Q745233",
+  "reach": 12
+ },
+ "design-Q6551674": {
+  "qid": "Q6551674",
+  "reach": 4
+ },
+ "design-Q1258918": {
+  "qid": "Q1258918",
+  "reach": 15
  }
 }
