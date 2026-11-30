@@ -8,9 +8,9 @@ try {
 } catch { /* Default to the gallery's original language if storage is restricted. */ }
 
 const englishLabels = {
-  '年龄图鉴':'Age Atlas','年龄长廊':'Gallery','人物索引':'People','我的收藏':'Saved',
+  '起点索引':'Origin Index','年龄长廊':'Gallery','人物索引':'People','我的收藏':'Saved',
   '阅读档案':'Read story','上一个有记录的年龄':'Previous recorded age','下一个有记录的年龄':'Next recorded age',
-  '年龄图鉴，回到35岁':'Age Atlas, return to age 35','主要导航':'Main navigation','纵向年龄刻度':'Vertical age scale',
+  '起点索引，回到35岁':'Origin Index, return to age 35','主要导航':'Main navigation','纵向年龄刻度':'Vertical age scale',
   '选择年龄':'Choose an age','跳转年龄':'Jump to an age','阅读当前人物':'Read this story','关闭窗口':'Close',
   '上下滚动，探索年龄':'Scroll to explore the ages','上下滑动，探索年龄':'Swipe to explore the ages',
   '查看当前肖像来源':'View portrait credit','肖像来源':'Image credit','查看全部':'View all','岁':'years',
@@ -57,7 +57,7 @@ function dateText(value) {
 }
 function applyLanguage(){
   document.documentElement.lang=language==='en'?'en':'zh-CN';
-  document.title=localized('年龄图鉴 · 年龄长廊','Age Atlas · The Age Gallery');
+  document.title=localized('起点索引 · 年龄长廊','Origin Index · The Age Gallery');
   document.querySelectorAll('[data-text]').forEach(el=>el.textContent=tr(el.dataset.text));
   document.querySelectorAll('[data-label]').forEach(el=>el.setAttribute('aria-label',tr(el.dataset.label)));
   document.querySelectorAll('[data-action="language"]').forEach(button=>{
